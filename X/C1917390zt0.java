@@ -1,0 +1,27 @@
+package X;
+
+import com.bytedance.locallife.cube.api.i.IPoiLynxKitDelegate;
+import com.bytedance.locallife.cube.api.model.CubeInternalSchemaModel;
+import java.util.Map;
+import kotlin.jvm.internal.Intrinsics;
+
+/* renamed from: X.0zt0, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes32.dex */
+public final class C1917390zt0 {
+    public static void LIZ(boolean z, IPoiLynxKitDelegate iPoiLynxKitDelegate, CubeInternalSchemaModel schemaModel, Map data, Map globalProps) {
+        Intrinsics.checkNotNullParameter(schemaModel, "schemaModel");
+        Intrinsics.checkNotNullParameter(data, "data");
+        Intrinsics.checkNotNullParameter(globalProps, "globalProps");
+        if (z) {
+            if (iPoiLynxKitDelegate != null) {
+                IPoiLynxKitDelegate.DefaultImpls.updateDataWithGlobalProps$default(iPoiLynxKitDelegate, schemaModel, data, null, globalProps, 4, null);
+            }
+        } else {
+            if (iPoiLynxKitDelegate == null) {
+                return;
+            }
+            iPoiLynxKitDelegate.updateGlobalProps(globalProps, schemaModel);
+            IPoiLynxKitDelegate.DefaultImpls.updateData$default(iPoiLynxKitDelegate, schemaModel, data, null, 4, null);
+        }
+    }
+}

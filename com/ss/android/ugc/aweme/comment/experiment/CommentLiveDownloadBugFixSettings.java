@@ -1,0 +1,12 @@
+package com.ss.android.ugc.aweme.comment.experiment;
+
+import com.bytedance.ies.abmock.settings.SettingsKey;
+import kotlin.Lazy;
+import kotlin.LazyKt__LazyJVMKt;
+import kotlin.jvm.internal.AFLambdaS337S0000000_39;
+
+@SettingsKey("comment_live_download_settings")
+/* loaded from: classes35.dex */
+public final class CommentLiveDownloadBugFixSettings {
+    public static final Lazy LIZ = LazyKt__LazyJVMKt.lazy(AFLambdaS337S0000000_39.get$arr$(395));
+}

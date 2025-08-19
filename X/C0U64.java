@@ -1,0 +1,95 @@
+package X;
+
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import com.ss.android.ugc.aweme.note.NoteStage;
+import com.ss.android.ugc.aweme.note.TemplateStage;
+
+/* renamed from: X.0U64, reason: invalid class name */
+/* loaded from: classes11.dex */
+public /* synthetic */ class C0U64 {
+    public static final /* synthetic */ int[] LIZ;
+    public static final /* synthetic */ int[] LIZIZ;
+
+    static {
+        int[] iArr = new int[NoteStage.values().length];
+        try {
+            iArr[NoteStage.CLICK_NOTE.ordinal()] = 1;
+        } catch (NoSuchFieldError e) {
+            CatcherTrace.reportThrowable(e, "c.s.a.u.aw.note.NoteMobUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[NoteStage.ENTER_EDIT.ordinal()] = 2;
+        } catch (NoSuchFieldError e2) {
+            CatcherTrace.reportThrowable(e2, "c.s.a.u.aw.note.NoteMobUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[NoteStage.EDIT_FIRST_FRAME.ordinal()] = 3;
+        } catch (NoSuchFieldError e3) {
+            CatcherTrace.reportThrowable(e3, "c.s.a.u.aw.note.NoteMobUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[NoteStage.START_LOAD_TEMPLATE_LIST.ordinal()] = 4;
+        } catch (NoSuchFieldError e4) {
+            CatcherTrace.reportThrowable(e4, "c.s.a.u.aw.note.NoteMobUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[NoteStage.LOAD_TEMPLATE_LIST_FINISH.ordinal()] = 5;
+        } catch (NoSuchFieldError e5) {
+            CatcherTrace.reportThrowable(e5, "c.s.a.u.aw.note.NoteMobUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        LIZ = iArr;
+        int[] iArr2 = new int[TemplateStage.values().length];
+        try {
+            iArr2[TemplateStage.CHOOSE.ordinal()] = 1;
+        } catch (NoSuchFieldError e6) {
+            CatcherTrace.reportThrowable(e6, "c.s.a.u.aw.note.NoteMobUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr2[TemplateStage.CANCEL.ordinal()] = 2;
+        } catch (NoSuchFieldError e7) {
+            CatcherTrace.reportThrowable(e7, "c.s.a.u.aw.note.NoteMobUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr2[TemplateStage.START_LOAD_COVER.ordinal()] = 3;
+        } catch (NoSuchFieldError e8) {
+            CatcherTrace.reportThrowable(e8, "c.s.a.u.aw.note.NoteMobUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr2[TemplateStage.LOAD_COVER_FINISH.ordinal()] = 4;
+        } catch (NoSuchFieldError e9) {
+            CatcherTrace.reportThrowable(e9, "c.s.a.u.aw.note.NoteMobUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr2[TemplateStage.START_DOWNLOAD_TEMPLATE.ordinal()] = 5;
+        } catch (NoSuchFieldError e10) {
+            CatcherTrace.reportThrowable(e10, "c.s.a.u.aw.note.NoteMobUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr2[TemplateStage.DOWNLOAD_TEMPLATE_FINISH.ordinal()] = 6;
+        } catch (NoSuchFieldError e11) {
+            CatcherTrace.reportThrowable(e11, "c.s.a.u.aw.note.NoteMobUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr2[TemplateStage.START_PREPROCESS.ordinal()] = 7;
+        } catch (NoSuchFieldError e12) {
+            CatcherTrace.reportThrowable(e12, "c.s.a.u.aw.note.NoteMobUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr2[TemplateStage.PREPROCESS_FINISH.ordinal()] = 8;
+        } catch (NoSuchFieldError e13) {
+            CatcherTrace.reportThrowable(e13, "c.s.a.u.aw.note.NoteMobUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr2[TemplateStage.START_APPLY.ordinal()] = 9;
+        } catch (NoSuchFieldError e14) {
+            CatcherTrace.reportThrowable(e14, "c.s.a.u.aw.note.NoteMobUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr2[TemplateStage.APPLY_FINISH.ordinal()] = 10;
+        } catch (NoSuchFieldError e15) {
+            CatcherTrace.reportThrowable(e15, "c.s.a.u.aw.note.NoteMobUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        LIZIZ = iArr2;
+    }
+}

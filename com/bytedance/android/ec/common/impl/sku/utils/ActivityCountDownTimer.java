@@ -1,0 +1,45 @@
+package com.bytedance.android.ec.common.impl.sku.utils;
+
+import com.bytedance.android.ec.core.utils.SecKillCountDownTimer;
+import java.util.concurrent.TimeUnit;
+import kotlin.Lazy;
+import kotlin.LazyKt__LazyJVMKt;
+import kotlin.LazyThreadSafetyMode;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.AFLambdaS303S0000000_7;
+import kotlin.jvm.internal.Intrinsics;
+
+/* loaded from: classes53.dex */
+public final class ActivityCountDownTimer {
+    public static final Lazy<ActivityCountDownTimer> LIZJ = LazyKt__LazyJVMKt.lazy(LazyThreadSafetyMode.SYNCHRONIZED, (Function0) AFLambdaS303S0000000_7.get$arr$(8));
+    public int LIZ;
+    public SecKillCountDownTimer LIZIZ;
+
+    public final void LIZIZ() {
+        this.LIZ = 0;
+        SecKillCountDownTimer secKillCountDownTimer = this.LIZIZ;
+        if (secKillCountDownTimer != null) {
+            secKillCountDownTimer.cancel();
+        }
+        this.LIZIZ = null;
+    }
+
+    public final void LIZ(long j, long j2, SecKillCountDownTimer.CountDownTimerListener listener) {
+        Intrinsics.checkNotNullParameter(listener, "listener");
+        if (this.LIZ == 0) {
+            LIZIZ();
+            this.LIZ++;
+            TimeUnit timeUnit = TimeUnit.SECONDS;
+            SecKillCountDownTimer secKillCountDownTimer = new SecKillCountDownTimer(timeUnit.toMillis(j2 - j), timeUnit.toMillis(1L), listener);
+            this.LIZIZ = secKillCountDownTimer;
+            secKillCountDownTimer.start();
+            return;
+        }
+        SecKillCountDownTimer secKillCountDownTimer2 = this.LIZIZ;
+        if (secKillCountDownTimer2 == null || listener == secKillCountDownTimer2.getCountDownTimerListener() || secKillCountDownTimer2.getCountDownTimerListeners().contains(listener)) {
+            return;
+        }
+        this.LIZ++;
+        secKillCountDownTimer2.addCountDownTimerListener(listener);
+    }
+}

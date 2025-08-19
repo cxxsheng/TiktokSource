@@ -1,0 +1,268 @@
+package com.ss.android.ugc.aweme.feed.long_press_panel.panelconfig.model;
+
+import com.coremedia.iso.boxes.AuthorBox;
+import kotlin.enums.EnumEntries;
+import kotlin.enums.EnumEntriesKt;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* loaded from: classes18.dex */
+public final class LPPConfigModuleId {
+    public static final /* synthetic */ EnumEntries $ENTRIES;
+    public static final /* synthetic */ LPPConfigModuleId[] $VALUES;
+    public static final LPPConfigModuleId ADD_TO_CUSTOM;
+    public static final LPPConfigModuleId AUTH;
+    public static final LPPConfigModuleId AUTO_FEED;
+    public static final LPPConfigModuleId AUTO_FEED_PAD;
+    public static final LPPConfigModuleId BATCH_CACHE;
+    public static final LPPConfigModuleId BATCH_MODIFY;
+    public static final LPPConfigModuleId BG_PLAY;
+    public static final LPPConfigModuleId BG_PLAY_AUDIO;
+    public static final LPPConfigModuleId BG_PLAY_SETTINGS;
+    public static final LPPConfigModuleId BLOCK;
+    public static final LPPConfigModuleId BLOCK_POST;
+    public static final LPPConfigModuleId BUBBLE;
+    public static final LPPConfigModuleId CACHE_VIDEO;
+    public static final LPPConfigModuleId CAST;
+    public static final LPPConfigModuleId CLEAN_MODE;
+    public static final LPPConfigModuleId COMMENT_MANAGER;
+    public static final LPPConfigModuleId COPY;
+    public static final LPPConfigModuleId CREATE_GROUP_SHARE;
+    public static final LPPConfigModuleId CREATE_MIX;
+    public static final LPPConfigModuleId CREATOR_COURSE_FEEDBACK;
+    public static final LPPConfigModuleId DANMAKU_MANAGER;
+    public static final LPPConfigModuleId DANMAKU_SETTING;
+    public static final LPPConfigModuleId DANMAKU_SWITCH;
+    public static final LPPConfigModuleId DEBUG_CLEAR_CACHED;
+    public static final LPPConfigModuleId DEBUG_TOOL;
+    public static final LPPConfigModuleId DIGG;
+    public static final LPPConfigModuleId DISLIKE;
+    public static final LPPConfigModuleId DOU_PLUS;
+    public static final LPPConfigModuleId DOU_SHOP;
+    public static final LPPConfigModuleId DOWNLOAD;
+    public static final LPPConfigModuleId DUET;
+    public static final LPPConfigModuleId EFFCECT_PIN;
+    public static final LPPConfigModuleId EFFECT_COVER;
+    public static final LPPConfigModuleId EFFECT_COVER_REMOVE;
+    public static final LPPConfigModuleId EFFECT_HIDE;
+    public static final LPPConfigModuleId FAMILIAR_RECOMMEND;
+    public static final LPPConfigModuleId HOMEPAGE_HOT_SHORT_CUT;
+    public static final LPPConfigModuleId IM_CHAT_ALBUM_REPORT;
+    public static final LPPConfigModuleId IM_FRIENDS_ALBUM;
+    public static final LPPConfigModuleId IM_GROUP_COLLECT;
+    public static final LPPConfigModuleId IM_MEDIA_MESSAGE_INDEX_TO_POSITION;
+    public static final LPPConfigModuleId IN_TODAY_PUBLISH;
+    public static final LPPConfigModuleId LISTEN_LATER;
+    public static final LPPConfigModuleId LOCAL_PROMOTION;
+    public static final LPPConfigModuleId MEDIA_EDIT;
+    public static final LPPConfigModuleId MORE_SHARE;
+    public static final LPPConfigModuleId NOT_RELATIVE;
+    public static final LPPConfigModuleId ORDER_FEEDBACK;
+    public static final LPPConfigModuleId PADPIP;
+    public static final LPPConfigModuleId PHONEPIP;
+    public static final LPPConfigModuleId PICTURE_SEARCH;
+    public static final LPPConfigModuleId QR_CODE;
+    public static final LPPConfigModuleId RECOMMEND_USER_CARD_DISLIKE;
+    public static final LPPConfigModuleId REEDIT;
+    public static final LPPConfigModuleId REPORT;
+    public static final LPPConfigModuleId RESOLUTION;
+    public static final LPPConfigModuleId REWARD;
+    public static final LPPConfigModuleId SAVE;
+    public static final LPPConfigModuleId SEVER;
+    public static final LPPConfigModuleId SPECIAL_FOLLOW;
+    public static final LPPConfigModuleId SPEED;
+    public static final LPPConfigModuleId SUBTITLE_AND_TRANS;
+    public static final LPPConfigModuleId TEMPLATE_HIDE;
+    public static final LPPConfigModuleId TEMPLATE_PIN;
+    public static final LPPConfigModuleId TIMING_CLOSE;
+    public static final LPPConfigModuleId TOGETHER;
+    public static final LPPConfigModuleId TOP;
+    public static final LPPConfigModuleId TO_FRIEND;
+    public static final LPPConfigModuleId TO_STORY;
+    public static final LPPConfigModuleId UNFOLLOW;
+    public static final LPPConfigModuleId UNKNOWN;
+    public static final LPPConfigModuleId VIDEO_PICTURE_SEARCH;
+    public static final LPPConfigModuleId VIDEO_SYNCPLAY;
+    public static final LPPConfigModuleId VISUAL_SPEECH;
+    public static final LPPConfigModuleId WATCH_LATER;
+    public static final LPPConfigModuleId WHY_SHOW_RECOMMEND;
+    public final String id;
+
+    public static EnumEntries<LPPConfigModuleId> getEntries() {
+        return $ENTRIES;
+    }
+
+    public String getId() {
+        return this.id;
+    }
+
+    public static LPPConfigModuleId[] values() {
+        return (LPPConfigModuleId[]) $VALUES.clone();
+    }
+
+    static {
+        LPPConfigModuleId lPPConfigModuleId = new LPPConfigModuleId("TO_FRIEND", 0, "2_friend");
+        TO_FRIEND = lPPConfigModuleId;
+        LPPConfigModuleId lPPConfigModuleId2 = new LPPConfigModuleId("IN_TODAY_PUBLISH", 1, "in_today_publish");
+        IN_TODAY_PUBLISH = lPPConfigModuleId2;
+        LPPConfigModuleId lPPConfigModuleId3 = new LPPConfigModuleId("FAMILIAR_RECOMMEND", 2, "familiar_recommend");
+        FAMILIAR_RECOMMEND = lPPConfigModuleId3;
+        LPPConfigModuleId lPPConfigModuleId4 = new LPPConfigModuleId("TO_STORY", 3, "2_story");
+        TO_STORY = lPPConfigModuleId4;
+        LPPConfigModuleId lPPConfigModuleId5 = new LPPConfigModuleId("MORE_SHARE", 4, "more_share");
+        MORE_SHARE = lPPConfigModuleId5;
+        LPPConfigModuleId lPPConfigModuleId6 = new LPPConfigModuleId("ORDER_FEEDBACK", 5, "order_feedback");
+        ORDER_FEEDBACK = lPPConfigModuleId6;
+        LPPConfigModuleId lPPConfigModuleId7 = new LPPConfigModuleId("WHY_SHOW_RECOMMEND", 6, "why_show_recommend");
+        WHY_SHOW_RECOMMEND = lPPConfigModuleId7;
+        LPPConfigModuleId lPPConfigModuleId8 = new LPPConfigModuleId("RECOMMEND_USER_CARD_DISLIKE", 7, "recommend_user_card_dislike");
+        RECOMMEND_USER_CARD_DISLIKE = lPPConfigModuleId8;
+        LPPConfigModuleId lPPConfigModuleId9 = new LPPConfigModuleId("DISLIKE", 8, "dislike");
+        DISLIKE = lPPConfigModuleId9;
+        LPPConfigModuleId lPPConfigModuleId10 = new LPPConfigModuleId("NOT_RELATIVE", 9, "not_relative");
+        NOT_RELATIVE = lPPConfigModuleId10;
+        LPPConfigModuleId lPPConfigModuleId11 = new LPPConfigModuleId("SPEED", 10, "speed");
+        SPEED = lPPConfigModuleId11;
+        LPPConfigModuleId lPPConfigModuleId12 = new LPPConfigModuleId("SAVE", 11, "save");
+        SAVE = lPPConfigModuleId12;
+        LPPConfigModuleId lPPConfigModuleId13 = new LPPConfigModuleId("PICTURE_SEARCH", 12, "picture_search");
+        PICTURE_SEARCH = lPPConfigModuleId13;
+        LPPConfigModuleId lPPConfigModuleId14 = new LPPConfigModuleId("VIDEO_PICTURE_SEARCH", 13, "video_picture_search");
+        VIDEO_PICTURE_SEARCH = lPPConfigModuleId14;
+        LPPConfigModuleId lPPConfigModuleId15 = new LPPConfigModuleId("WATCH_LATER", 14, "watch_later");
+        WATCH_LATER = lPPConfigModuleId15;
+        LPPConfigModuleId lPPConfigModuleId16 = new LPPConfigModuleId("REPORT", 15, "report");
+        REPORT = lPPConfigModuleId16;
+        LPPConfigModuleId lPPConfigModuleId17 = new LPPConfigModuleId("VIDEO_SYNCPLAY", 16, "video_syncplay");
+        VIDEO_SYNCPLAY = lPPConfigModuleId17;
+        LPPConfigModuleId lPPConfigModuleId18 = new LPPConfigModuleId("CLEAN_MODE", 17, "clean_mode");
+        CLEAN_MODE = lPPConfigModuleId18;
+        LPPConfigModuleId lPPConfigModuleId19 = new LPPConfigModuleId("BG_PLAY_SETTINGS", 18, "bg_play_settings");
+        BG_PLAY_SETTINGS = lPPConfigModuleId19;
+        LPPConfigModuleId lPPConfigModuleId20 = new LPPConfigModuleId("BG_PLAY_AUDIO", 19, "bg_play_audio");
+        BG_PLAY_AUDIO = lPPConfigModuleId20;
+        LPPConfigModuleId lPPConfigModuleId21 = new LPPConfigModuleId("PHONEPIP", 20, "phonepip");
+        PHONEPIP = lPPConfigModuleId21;
+        LPPConfigModuleId lPPConfigModuleId22 = new LPPConfigModuleId("PADPIP", 21, "padpip");
+        PADPIP = lPPConfigModuleId22;
+        LPPConfigModuleId lPPConfigModuleId23 = new LPPConfigModuleId("CAST", 22, "cast");
+        CAST = lPPConfigModuleId23;
+        LPPConfigModuleId lPPConfigModuleId24 = new LPPConfigModuleId("CREATE_GROUP_SHARE", 23, "create_group_share");
+        CREATE_GROUP_SHARE = lPPConfigModuleId24;
+        LPPConfigModuleId lPPConfigModuleId25 = new LPPConfigModuleId("AUTO_FEED", 24, "auto_feed");
+        AUTO_FEED = lPPConfigModuleId25;
+        LPPConfigModuleId lPPConfigModuleId26 = new LPPConfigModuleId("AUTO_FEED_PAD", 25, "auto_feed_pad");
+        AUTO_FEED_PAD = lPPConfigModuleId26;
+        LPPConfigModuleId lPPConfigModuleId27 = new LPPConfigModuleId("CREATE_MIX", 26, "create_mix");
+        CREATE_MIX = lPPConfigModuleId27;
+        LPPConfigModuleId lPPConfigModuleId28 = new LPPConfigModuleId("TEMPLATE_PIN", 27, "template_pin");
+        TEMPLATE_PIN = lPPConfigModuleId28;
+        LPPConfigModuleId lPPConfigModuleId29 = new LPPConfigModuleId("TEMPLATE_HIDE", 28, "template_hide");
+        TEMPLATE_HIDE = lPPConfigModuleId29;
+        LPPConfigModuleId lPPConfigModuleId30 = new LPPConfigModuleId("EFFCECT_PIN", 29, "effcect_pin");
+        EFFCECT_PIN = lPPConfigModuleId30;
+        LPPConfigModuleId lPPConfigModuleId31 = new LPPConfigModuleId("EFFECT_HIDE", 30, "effect_hide");
+        EFFECT_HIDE = lPPConfigModuleId31;
+        LPPConfigModuleId lPPConfigModuleId32 = new LPPConfigModuleId("EFFECT_COVER", 31, "effect_cover");
+        EFFECT_COVER = lPPConfigModuleId32;
+        LPPConfigModuleId lPPConfigModuleId33 = new LPPConfigModuleId("EFFECT_COVER_REMOVE", 32, "effect_cover_remove");
+        EFFECT_COVER_REMOVE = lPPConfigModuleId33;
+        LPPConfigModuleId lPPConfigModuleId34 = new LPPConfigModuleId("VISUAL_SPEECH", 33, "visual_speech");
+        VISUAL_SPEECH = lPPConfigModuleId34;
+        LPPConfigModuleId lPPConfigModuleId35 = new LPPConfigModuleId("HOMEPAGE_HOT_SHORT_CUT", 34, "homepagehot_shortcut");
+        HOMEPAGE_HOT_SHORT_CUT = lPPConfigModuleId35;
+        LPPConfigModuleId lPPConfigModuleId36 = new LPPConfigModuleId("DANMAKU_SWITCH", 35, "danmaku_switch");
+        DANMAKU_SWITCH = lPPConfigModuleId36;
+        LPPConfigModuleId lPPConfigModuleId37 = new LPPConfigModuleId("DANMAKU_SETTING", 36, "danmaku_setting");
+        DANMAKU_SETTING = lPPConfigModuleId37;
+        LPPConfigModuleId lPPConfigModuleId38 = new LPPConfigModuleId("ADD_TO_CUSTOM", 37, "add_to_custom");
+        ADD_TO_CUSTOM = lPPConfigModuleId38;
+        LPPConfigModuleId lPPConfigModuleId39 = new LPPConfigModuleId("QR_CODE", 38, "qr_code");
+        QR_CODE = lPPConfigModuleId39;
+        LPPConfigModuleId lPPConfigModuleId40 = new LPPConfigModuleId("DUET", 39, "duet");
+        DUET = lPPConfigModuleId40;
+        LPPConfigModuleId lPPConfigModuleId41 = new LPPConfigModuleId("BATCH_MODIFY", 40, "batch_modify");
+        BATCH_MODIFY = lPPConfigModuleId41;
+        LPPConfigModuleId lPPConfigModuleId42 = new LPPConfigModuleId("BG_PLAY", 41, "bg_play");
+        BG_PLAY = lPPConfigModuleId42;
+        LPPConfigModuleId lPPConfigModuleId43 = new LPPConfigModuleId("TOGETHER", 42, "together");
+        TOGETHER = lPPConfigModuleId43;
+        LPPConfigModuleId lPPConfigModuleId44 = new LPPConfigModuleId("REWARD", 43, "reward");
+        REWARD = lPPConfigModuleId44;
+        LPPConfigModuleId lPPConfigModuleId45 = new LPPConfigModuleId("DOU_PLUS", 44, "dou_plus");
+        DOU_PLUS = lPPConfigModuleId45;
+        LPPConfigModuleId lPPConfigModuleId46 = new LPPConfigModuleId("DOU_SHOP", 45, "dou_shop");
+        DOU_SHOP = lPPConfigModuleId46;
+        LPPConfigModuleId lPPConfigModuleId47 = new LPPConfigModuleId("LOCAL_PROMOTION", 46, "local_promotion");
+        LOCAL_PROMOTION = lPPConfigModuleId47;
+        LPPConfigModuleId lPPConfigModuleId48 = new LPPConfigModuleId("SPECIAL_FOLLOW", 47, "special_follow");
+        SPECIAL_FOLLOW = lPPConfigModuleId48;
+        LPPConfigModuleId lPPConfigModuleId49 = new LPPConfigModuleId("BLOCK", 48, "block");
+        BLOCK = lPPConfigModuleId49;
+        LPPConfigModuleId lPPConfigModuleId50 = new LPPConfigModuleId("BLOCK_POST", 49, "block_post");
+        BLOCK_POST = lPPConfigModuleId50;
+        LPPConfigModuleId lPPConfigModuleId51 = new LPPConfigModuleId("UNFOLLOW", 50, "unfollow");
+        UNFOLLOW = lPPConfigModuleId51;
+        LPPConfigModuleId lPPConfigModuleId52 = new LPPConfigModuleId("SEVER", 51, "sever");
+        SEVER = lPPConfigModuleId52;
+        LPPConfigModuleId lPPConfigModuleId53 = new LPPConfigModuleId("AUTH", 52, AuthorBox.TYPE);
+        AUTH = lPPConfigModuleId53;
+        LPPConfigModuleId lPPConfigModuleId54 = new LPPConfigModuleId("BUBBLE", 53, "bubble");
+        BUBBLE = lPPConfigModuleId54;
+        LPPConfigModuleId lPPConfigModuleId55 = new LPPConfigModuleId("MEDIA_EDIT", 54, "media_edit");
+        MEDIA_EDIT = lPPConfigModuleId55;
+        LPPConfigModuleId lPPConfigModuleId56 = new LPPConfigModuleId("LISTEN_LATER", 55, "listen_later");
+        LISTEN_LATER = lPPConfigModuleId56;
+        LPPConfigModuleId lPPConfigModuleId57 = new LPPConfigModuleId("IM_MEDIA_MESSAGE_INDEX_TO_POSITION", 56, "im_media_message_index_to_position");
+        IM_MEDIA_MESSAGE_INDEX_TO_POSITION = lPPConfigModuleId57;
+        LPPConfigModuleId lPPConfigModuleId58 = new LPPConfigModuleId("IM_CHAT_ALBUM_REPORT", 57, "im_chat_album_report");
+        IM_CHAT_ALBUM_REPORT = lPPConfigModuleId58;
+        LPPConfigModuleId lPPConfigModuleId59 = new LPPConfigModuleId("CACHE_VIDEO", 58, "cache_video");
+        CACHE_VIDEO = lPPConfigModuleId59;
+        LPPConfigModuleId lPPConfigModuleId60 = new LPPConfigModuleId("RESOLUTION", 59, "resolution");
+        RESOLUTION = lPPConfigModuleId60;
+        LPPConfigModuleId lPPConfigModuleId61 = new LPPConfigModuleId("REEDIT", 60, "reedit");
+        REEDIT = lPPConfigModuleId61;
+        LPPConfigModuleId lPPConfigModuleId62 = new LPPConfigModuleId("COPY", 61, "copy");
+        COPY = lPPConfigModuleId62;
+        LPPConfigModuleId lPPConfigModuleId63 = new LPPConfigModuleId("TOP", 62, "top");
+        TOP = lPPConfigModuleId63;
+        LPPConfigModuleId lPPConfigModuleId64 = new LPPConfigModuleId("COMMENT_MANAGER", 63, "comment_manager");
+        COMMENT_MANAGER = lPPConfigModuleId64;
+        LPPConfigModuleId lPPConfigModuleId65 = new LPPConfigModuleId("DANMAKU_MANAGER", 64, "danmaku_manager");
+        DANMAKU_MANAGER = lPPConfigModuleId65;
+        LPPConfigModuleId lPPConfigModuleId66 = new LPPConfigModuleId("BATCH_CACHE", 65, "batch_cache");
+        BATCH_CACHE = lPPConfigModuleId66;
+        LPPConfigModuleId lPPConfigModuleId67 = new LPPConfigModuleId("TIMING_CLOSE", 66, "timing_close");
+        TIMING_CLOSE = lPPConfigModuleId67;
+        LPPConfigModuleId lPPConfigModuleId68 = new LPPConfigModuleId("SUBTITLE_AND_TRANS", 67, "subtitle_and_translation");
+        SUBTITLE_AND_TRANS = lPPConfigModuleId68;
+        LPPConfigModuleId lPPConfigModuleId69 = new LPPConfigModuleId("CREATOR_COURSE_FEEDBACK", 68, "creator_course_feedback");
+        CREATOR_COURSE_FEEDBACK = lPPConfigModuleId69;
+        LPPConfigModuleId lPPConfigModuleId70 = new LPPConfigModuleId("UNKNOWN", 69, "unknown");
+        UNKNOWN = lPPConfigModuleId70;
+        LPPConfigModuleId lPPConfigModuleId71 = new LPPConfigModuleId("DEBUG_TOOL", 70, "debug_tool");
+        DEBUG_TOOL = lPPConfigModuleId71;
+        LPPConfigModuleId lPPConfigModuleId72 = new LPPConfigModuleId("DEBUG_CLEAR_CACHED", 71, "debug_clear_cached");
+        DEBUG_CLEAR_CACHED = lPPConfigModuleId72;
+        LPPConfigModuleId lPPConfigModuleId73 = new LPPConfigModuleId("IM_FRIENDS_ALBUM", 72, "im_friends_album");
+        IM_FRIENDS_ALBUM = lPPConfigModuleId73;
+        LPPConfigModuleId lPPConfigModuleId74 = new LPPConfigModuleId("IM_GROUP_COLLECT", 73, "im_group_collect");
+        IM_GROUP_COLLECT = lPPConfigModuleId74;
+        LPPConfigModuleId lPPConfigModuleId75 = new LPPConfigModuleId("DOWNLOAD", 74, "download");
+        DOWNLOAD = lPPConfigModuleId75;
+        LPPConfigModuleId lPPConfigModuleId76 = new LPPConfigModuleId("DIGG", 75, "digg");
+        DIGG = lPPConfigModuleId76;
+        LPPConfigModuleId[] lPPConfigModuleIdArr = {lPPConfigModuleId, lPPConfigModuleId2, lPPConfigModuleId3, lPPConfigModuleId4, lPPConfigModuleId5, lPPConfigModuleId6, lPPConfigModuleId7, lPPConfigModuleId8, lPPConfigModuleId9, lPPConfigModuleId10, lPPConfigModuleId11, lPPConfigModuleId12, lPPConfigModuleId13, lPPConfigModuleId14, lPPConfigModuleId15, lPPConfigModuleId16, lPPConfigModuleId17, lPPConfigModuleId18, lPPConfigModuleId19, lPPConfigModuleId20, lPPConfigModuleId21, lPPConfigModuleId22, lPPConfigModuleId23, lPPConfigModuleId24, lPPConfigModuleId25, lPPConfigModuleId26, lPPConfigModuleId27, lPPConfigModuleId28, lPPConfigModuleId29, lPPConfigModuleId30, lPPConfigModuleId31, lPPConfigModuleId32, lPPConfigModuleId33, lPPConfigModuleId34, lPPConfigModuleId35, lPPConfigModuleId36, lPPConfigModuleId37, lPPConfigModuleId38, lPPConfigModuleId39, lPPConfigModuleId40, lPPConfigModuleId41, lPPConfigModuleId42, lPPConfigModuleId43, lPPConfigModuleId44, lPPConfigModuleId45, lPPConfigModuleId46, lPPConfigModuleId47, lPPConfigModuleId48, lPPConfigModuleId49, lPPConfigModuleId50, lPPConfigModuleId51, lPPConfigModuleId52, lPPConfigModuleId53, lPPConfigModuleId54, lPPConfigModuleId55, lPPConfigModuleId56, lPPConfigModuleId57, lPPConfigModuleId58, lPPConfigModuleId59, lPPConfigModuleId60, lPPConfigModuleId61, lPPConfigModuleId62, lPPConfigModuleId63, lPPConfigModuleId64, lPPConfigModuleId65, lPPConfigModuleId66, lPPConfigModuleId67, lPPConfigModuleId68, lPPConfigModuleId69, lPPConfigModuleId70, lPPConfigModuleId71, lPPConfigModuleId72, lPPConfigModuleId73, lPPConfigModuleId74, lPPConfigModuleId75, lPPConfigModuleId76};
+        $VALUES = lPPConfigModuleIdArr;
+        $ENTRIES = EnumEntriesKt.enumEntries(lPPConfigModuleIdArr);
+    }
+
+    public static LPPConfigModuleId valueOf(String str) {
+        return (LPPConfigModuleId) Enum.valueOf(LPPConfigModuleId.class, str);
+    }
+
+    public LPPConfigModuleId(String str, int i, String str2) {
+        this.id = str2;
+    }
+}

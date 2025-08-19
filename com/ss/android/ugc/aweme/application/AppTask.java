@@ -1,0 +1,234 @@
+package com.ss.android.ugc.aweme.application;
+
+import kotlin.enums.EnumEntries;
+import kotlin.enums.EnumEntriesKt;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* loaded from: classes21.dex */
+public final class AppTask {
+    public static final /* synthetic */ EnumEntries $ENTRIES;
+    public static final /* synthetic */ AppTask[] $VALUES;
+    public static final AppTask AB_TEST_SDK_INIT_TASK;
+    public static final AppTask ADD_NITA_VIEW_RUNNABLE;
+    public static final AppTask APP_LOG_SET_PRE_INSTALL_CALLBACK_RUNNABLE;
+    public static final AppTask CAST_UI_INIT_TASK;
+    public static final AppTask COLD_BOOT_LIGHT_LOCATE_BLOCK;
+    public static final AppTask COMMUNITY_SMART_CLIENT_INIT_TASK;
+    public static final AppTask CONFIG_AD_SERVICE_TASK;
+    public static final AppTask DUX_DYNAMIC_COVERAGE_TASK_BLOCK;
+    public static final AppTask EBPF_UPLOADER_TASK_BLOCK;
+    public static final AppTask ECMall_TAB_KIT_OPT_TASK;
+    public static final AppTask EC_SDK_PRE_INIT_TASK;
+    public static final AppTask E_IM_SERVICE_INIT_TASK;
+    public static final AppTask FAMILIAR_MAIN_PAGE_APP_LAUNCH_BLOCK;
+    public static final AppTask FAST_EVENT_BUS_CONFIG_TASK;
+    public static final AppTask FEED_PRELOAD_CHECK_TASK;
+    public static final AppTask FIX_OPPO_MTK_ARC_DISPATCHER_TASK;
+    public static final AppTask FRESCO_TASK;
+    public static final AppTask HOME_SIDE_BAR_DATA_INIT_TASK;
+    public static final AppTask HOME_TAB_TASK_OPT_BLOCK;
+    public static final AppTask INIT_APPLOG_TASK;
+    public static final AppTask INIT_BTM_TASK;
+    public static final AppTask INIT_LIVE_SERVICE_TASK_CREATOR;
+    public static final AppTask INIT_OBEY_TASK;
+    public static final AppTask INIT_RULER_HARD_CODE_TASK;
+    public static final AppTask INIT_SKIN_TASK;
+    public static final AppTask INIT_SPLASH_AD_TASK;
+    public static final AppTask INIT_WIDGET_TASK;
+    public static final AppTask LIVE_ADVANCED_INIT_TASK;
+    public static final AppTask LIVE_LAUNCH_INIT_TASK;
+    public static final AppTask LUCKY_DOG_REGISTER_TASK;
+    public static final AppTask LYNX_ENV_INIT_TASK;
+    public static final AppTask LYNX_SERVICE_INIT_TASK;
+    public static final AppTask MAIN_ACTIVITY_PRELOAD_BLOCK;
+    public static final AppTask MATERIAL_SCHEMA_LAUNCHER_TASK;
+    public static final AppTask MAY_DAY_INIT_TASK;
+    public static final AppTask MIRA_PLUGIN_SERVICE_INIT_TASK;
+    public static final AppTask MOBILE_FLOW_TASK;
+    public static final AppTask NATIVE_LIBRARY_PRELOAD_TASK;
+    public static final AppTask NUNKI_TASK;
+    public static final AppTask PLAYER_SOURCE_PRELOAD_TASK;
+    public static final AppTask PRELOAD_CITY_TASK;
+    public static final AppTask PRELOAD_EMOJI_TASK;
+    public static final AppTask PRELOAD_FEED_PARAMS_TASK;
+    public static final AppTask PRELOAD_FEED_REQUEST_TASK;
+    public static final AppTask PRELOAD_INSTANCE_TASK;
+    public static final AppTask REWARDED_AD_SDK_INIT_PROXY_TASK_BACKGROUND;
+    public static final AppTask REWARDED_AD_SDK_INIT_PROXY_TASK_BOOT_FINISH;
+    public static final AppTask RX_SCHEDULER_PURGE_OPTIMIZE_TASK;
+    public static final AppTask SCALPEL_CONFIG_INIT_TASK;
+    public static final AppTask SCALPEL_SLOW_LAUNCH_TASK;
+    public static final AppTask SCALPEL_TASK;
+    public static final AppTask SEND_UDP_ADDRESS_REQUEST_TASK;
+    public static final AppTask SHARE_PREFERENCE_PRELOAD_BLOCK;
+    public static final AppTask SPLASH_AD_CACHE_PICK_TASK;
+    public static final AppTask SPLASH_AD_MANAGER_DEPEND_PRELOAD_TASK;
+    public static final AppTask SPLASH_AD_MANAGER_PRELOAD_TASK;
+    public static final AppTask SPLASH_BG_INFLATE_TASK;
+    public static final AppTask SPLASH_DOWNLOAD_OR_REQUEST_NON_UI_TASK;
+    public static final AppTask TIMON_BASIC_TASK;
+    public static final AppTask TRAFFIC_DETERIORATION_TASK;
+    public static final AppTask TT_NET_SO_PRELOAD_TASK;
+    public static final AppTask TT_NET_WRAP_TASK;
+    public static final AppTask TT_WEB_WARM_UP_TASK;
+    public static final AppTask UG_DESKTOP_APP_LAUNCHER_OPT_TASK;
+    public static final AppTask UG_USER_POPUP_MONITOR_TASK;
+    public static final AppTask WARLOCK_SDK_INIT_TASK;
+    public static final AppTask X_RTC_FIRST_INIT_TASK;
+
+    public static EnumEntries<AppTask> getEntries() {
+        return $ENTRIES;
+    }
+
+    public static AppTask[] values() {
+        return (AppTask[]) $VALUES.clone();
+    }
+
+    static {
+        AppTask appTask = new AppTask("SCALPEL_SLOW_LAUNCH_TASK", 0);
+        SCALPEL_SLOW_LAUNCH_TASK = appTask;
+        AppTask appTask2 = new AppTask("TT_NET_SO_PRELOAD_TASK", 1);
+        TT_NET_SO_PRELOAD_TASK = appTask2;
+        AppTask appTask3 = new AppTask("SEND_UDP_ADDRESS_REQUEST_TASK", 2);
+        SEND_UDP_ADDRESS_REQUEST_TASK = appTask3;
+        AppTask appTask4 = new AppTask("EC_SDK_PRE_INIT_TASK", 3);
+        EC_SDK_PRE_INIT_TASK = appTask4;
+        AppTask appTask5 = new AppTask("LIVE_LAUNCH_INIT_TASK", 4);
+        LIVE_LAUNCH_INIT_TASK = appTask5;
+        AppTask appTask6 = new AppTask("SPLASH_AD_MANAGER_DEPEND_PRELOAD_TASK", 5);
+        SPLASH_AD_MANAGER_DEPEND_PRELOAD_TASK = appTask6;
+        AppTask appTask7 = new AppTask("NUNKI_TASK", 6);
+        NUNKI_TASK = appTask7;
+        AppTask appTask8 = new AppTask("HOME_SIDE_BAR_DATA_INIT_TASK", 7);
+        HOME_SIDE_BAR_DATA_INIT_TASK = appTask8;
+        AppTask appTask9 = new AppTask("APP_LOG_SET_PRE_INSTALL_CALLBACK_RUNNABLE", 8);
+        APP_LOG_SET_PRE_INSTALL_CALLBACK_RUNNABLE = appTask9;
+        AppTask appTask10 = new AppTask("FAST_EVENT_BUS_CONFIG_TASK", 9);
+        FAST_EVENT_BUS_CONFIG_TASK = appTask10;
+        AppTask appTask11 = new AppTask("SCALPEL_CONFIG_INIT_TASK", 10);
+        SCALPEL_CONFIG_INIT_TASK = appTask11;
+        AppTask appTask12 = new AppTask("NATIVE_LIBRARY_PRELOAD_TASK", 11);
+        NATIVE_LIBRARY_PRELOAD_TASK = appTask12;
+        AppTask appTask13 = new AppTask("SPLASH_AD_MANAGER_PRELOAD_TASK", 12);
+        SPLASH_AD_MANAGER_PRELOAD_TASK = appTask13;
+        AppTask appTask14 = new AppTask("PRELOAD_INSTANCE_TASK", 13);
+        PRELOAD_INSTANCE_TASK = appTask14;
+        AppTask appTask15 = new AppTask("MATERIAL_SCHEMA_LAUNCHER_TASK", 14);
+        MATERIAL_SCHEMA_LAUNCHER_TASK = appTask15;
+        AppTask appTask16 = new AppTask("FIX_OPPO_MTK_ARC_DISPATCHER_TASK", 15);
+        FIX_OPPO_MTK_ARC_DISPATCHER_TASK = appTask16;
+        AppTask appTask17 = new AppTask("MAY_DAY_INIT_TASK", 16);
+        MAY_DAY_INIT_TASK = appTask17;
+        AppTask appTask18 = new AppTask("SCALPEL_TASK", 17);
+        SCALPEL_TASK = appTask18;
+        AppTask appTask19 = new AppTask("PRELOAD_FEED_PARAMS_TASK", 18);
+        PRELOAD_FEED_PARAMS_TASK = appTask19;
+        AppTask appTask20 = new AppTask("X_RTC_FIRST_INIT_TASK", 19);
+        X_RTC_FIRST_INIT_TASK = appTask20;
+        AppTask appTask21 = new AppTask("PRELOAD_CITY_TASK", 20);
+        PRELOAD_CITY_TASK = appTask21;
+        AppTask appTask22 = new AppTask("MOBILE_FLOW_TASK", 21);
+        MOBILE_FLOW_TASK = appTask22;
+        AppTask appTask23 = new AppTask("PRELOAD_EMOJI_TASK", 22);
+        PRELOAD_EMOJI_TASK = appTask23;
+        AppTask appTask24 = new AppTask("INIT_BTM_TASK", 23);
+        INIT_BTM_TASK = appTask24;
+        AppTask appTask25 = new AppTask("REWARDED_AD_SDK_INIT_PROXY_TASK_BACKGROUND", 24);
+        REWARDED_AD_SDK_INIT_PROXY_TASK_BACKGROUND = appTask25;
+        AppTask appTask26 = new AppTask("UG_USER_POPUP_MONITOR_TASK", 25);
+        UG_USER_POPUP_MONITOR_TASK = appTask26;
+        AppTask appTask27 = new AppTask("LYNX_ENV_INIT_TASK", 26);
+        LYNX_ENV_INIT_TASK = appTask27;
+        AppTask appTask28 = new AppTask("LYNX_SERVICE_INIT_TASK", 27);
+        LYNX_SERVICE_INIT_TASK = appTask28;
+        AppTask appTask29 = new AppTask("INIT_SPLASH_AD_TASK", 28);
+        INIT_SPLASH_AD_TASK = appTask29;
+        AppTask appTask30 = new AppTask("INIT_RULER_HARD_CODE_TASK", 29);
+        INIT_RULER_HARD_CODE_TASK = appTask30;
+        AppTask appTask31 = new AppTask("TIMON_BASIC_TASK", 30);
+        TIMON_BASIC_TASK = appTask31;
+        AppTask appTask32 = new AppTask("TT_NET_WRAP_TASK", 31);
+        TT_NET_WRAP_TASK = appTask32;
+        AppTask appTask33 = new AppTask("UG_DESKTOP_APP_LAUNCHER_OPT_TASK", 32);
+        UG_DESKTOP_APP_LAUNCHER_OPT_TASK = appTask33;
+        AppTask appTask34 = new AppTask("LUCKY_DOG_REGISTER_TASK", 33);
+        LUCKY_DOG_REGISTER_TASK = appTask34;
+        AppTask appTask35 = new AppTask("PRELOAD_FEED_REQUEST_TASK", 34);
+        PRELOAD_FEED_REQUEST_TASK = appTask35;
+        AppTask appTask36 = new AppTask("INIT_APPLOG_TASK", 35);
+        INIT_APPLOG_TASK = appTask36;
+        AppTask appTask37 = new AppTask("INIT_WIDGET_TASK", 36);
+        INIT_WIDGET_TASK = appTask37;
+        AppTask appTask38 = new AppTask("CAST_UI_INIT_TASK", 37);
+        CAST_UI_INIT_TASK = appTask38;
+        AppTask appTask39 = new AppTask("TRAFFIC_DETERIORATION_TASK", 38);
+        TRAFFIC_DETERIORATION_TASK = appTask39;
+        AppTask appTask40 = new AppTask("SPLASH_DOWNLOAD_OR_REQUEST_NON_UI_TASK", 39);
+        SPLASH_DOWNLOAD_OR_REQUEST_NON_UI_TASK = appTask40;
+        AppTask appTask41 = new AppTask("WARLOCK_SDK_INIT_TASK", 40);
+        WARLOCK_SDK_INIT_TASK = appTask41;
+        AppTask appTask42 = new AppTask("RX_SCHEDULER_PURGE_OPTIMIZE_TASK", 41);
+        RX_SCHEDULER_PURGE_OPTIMIZE_TASK = appTask42;
+        AppTask appTask43 = new AppTask("TT_WEB_WARM_UP_TASK", 42);
+        TT_WEB_WARM_UP_TASK = appTask43;
+        AppTask appTask44 = new AppTask("E_IM_SERVICE_INIT_TASK", 43);
+        E_IM_SERVICE_INIT_TASK = appTask44;
+        AppTask appTask45 = new AppTask("REWARDED_AD_SDK_INIT_PROXY_TASK_BOOT_FINISH", 44);
+        REWARDED_AD_SDK_INIT_PROXY_TASK_BOOT_FINISH = appTask45;
+        AppTask appTask46 = new AppTask("HOME_TAB_TASK_OPT_BLOCK", 45);
+        HOME_TAB_TASK_OPT_BLOCK = appTask46;
+        AppTask appTask47 = new AppTask("SHARE_PREFERENCE_PRELOAD_BLOCK", 46);
+        SHARE_PREFERENCE_PRELOAD_BLOCK = appTask47;
+        AppTask appTask48 = new AppTask("COLD_BOOT_LIGHT_LOCATE_BLOCK", 47);
+        COLD_BOOT_LIGHT_LOCATE_BLOCK = appTask48;
+        AppTask appTask49 = new AppTask("MAIN_ACTIVITY_PRELOAD_BLOCK", 48);
+        MAIN_ACTIVITY_PRELOAD_BLOCK = appTask49;
+        AppTask appTask50 = new AppTask("FAMILIAR_MAIN_PAGE_APP_LAUNCH_BLOCK", 49);
+        FAMILIAR_MAIN_PAGE_APP_LAUNCH_BLOCK = appTask50;
+        AppTask appTask51 = new AppTask("EBPF_UPLOADER_TASK_BLOCK", 50);
+        EBPF_UPLOADER_TASK_BLOCK = appTask51;
+        AppTask appTask52 = new AppTask("DUX_DYNAMIC_COVERAGE_TASK_BLOCK", 51);
+        DUX_DYNAMIC_COVERAGE_TASK_BLOCK = appTask52;
+        AppTask appTask53 = new AppTask("CONFIG_AD_SERVICE_TASK", 52);
+        CONFIG_AD_SERVICE_TASK = appTask53;
+        AppTask appTask54 = new AppTask("ADD_NITA_VIEW_RUNNABLE", 53);
+        ADD_NITA_VIEW_RUNNABLE = appTask54;
+        AppTask appTask55 = new AppTask("INIT_OBEY_TASK", 54);
+        INIT_OBEY_TASK = appTask55;
+        AppTask appTask56 = new AppTask("FEED_PRELOAD_CHECK_TASK", 55);
+        FEED_PRELOAD_CHECK_TASK = appTask56;
+        AppTask appTask57 = new AppTask("PLAYER_SOURCE_PRELOAD_TASK", 56);
+        PLAYER_SOURCE_PRELOAD_TASK = appTask57;
+        AppTask appTask58 = new AppTask("LIVE_ADVANCED_INIT_TASK", 57);
+        LIVE_ADVANCED_INIT_TASK = appTask58;
+        AppTask appTask59 = new AppTask("COMMUNITY_SMART_CLIENT_INIT_TASK", 58);
+        COMMUNITY_SMART_CLIENT_INIT_TASK = appTask59;
+        AppTask appTask60 = new AppTask("ECMall_TAB_KIT_OPT_TASK", 59);
+        ECMall_TAB_KIT_OPT_TASK = appTask60;
+        AppTask appTask61 = new AppTask("INIT_LIVE_SERVICE_TASK_CREATOR", 60);
+        INIT_LIVE_SERVICE_TASK_CREATOR = appTask61;
+        AppTask appTask62 = new AppTask("SPLASH_AD_CACHE_PICK_TASK", 61);
+        SPLASH_AD_CACHE_PICK_TASK = appTask62;
+        AppTask appTask63 = new AppTask("SPLASH_BG_INFLATE_TASK", 62);
+        SPLASH_BG_INFLATE_TASK = appTask63;
+        AppTask appTask64 = new AppTask("MIRA_PLUGIN_SERVICE_INIT_TASK", 63);
+        MIRA_PLUGIN_SERVICE_INIT_TASK = appTask64;
+        AppTask appTask65 = new AppTask("AB_TEST_SDK_INIT_TASK", 64);
+        AB_TEST_SDK_INIT_TASK = appTask65;
+        AppTask appTask66 = new AppTask("FRESCO_TASK", 65);
+        FRESCO_TASK = appTask66;
+        AppTask appTask67 = new AppTask("INIT_SKIN_TASK", 66);
+        INIT_SKIN_TASK = appTask67;
+        AppTask[] appTaskArr = {appTask, appTask2, appTask3, appTask4, appTask5, appTask6, appTask7, appTask8, appTask9, appTask10, appTask11, appTask12, appTask13, appTask14, appTask15, appTask16, appTask17, appTask18, appTask19, appTask20, appTask21, appTask22, appTask23, appTask24, appTask25, appTask26, appTask27, appTask28, appTask29, appTask30, appTask31, appTask32, appTask33, appTask34, appTask35, appTask36, appTask37, appTask38, appTask39, appTask40, appTask41, appTask42, appTask43, appTask44, appTask45, appTask46, appTask47, appTask48, appTask49, appTask50, appTask51, appTask52, appTask53, appTask54, appTask55, appTask56, appTask57, appTask58, appTask59, appTask60, appTask61, appTask62, appTask63, appTask64, appTask65, appTask66, appTask67};
+        $VALUES = appTaskArr;
+        $ENTRIES = EnumEntriesKt.enumEntries(appTaskArr);
+    }
+
+    public static AppTask valueOf(String str) {
+        return (AppTask) Enum.valueOf(AppTask.class, str);
+    }
+
+    public AppTask(String str, int i) {
+    }
+}

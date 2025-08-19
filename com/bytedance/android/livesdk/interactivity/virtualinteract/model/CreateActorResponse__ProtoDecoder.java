@@ -1,0 +1,69 @@
+package com.bytedance.android.livesdk.interactivity.virtualinteract.model;
+
+import X.C0A2Z;
+import X.C21247617yh;
+import X.C21247717yi;
+import X.C21247917yk;
+import X.C260330A2a;
+import X.C260360A2d;
+import X.C260390A2g;
+import X.C261780A7p;
+import X.C261790A7q;
+import X.InterfaceC21248117ym;
+import X.InterfaceC21252217zR;
+import com.bytedance.android.tools.pbadapter.runtime.IProtoDecoder;
+import com.bytedance.android.tools.pbadapter.runtime.ProtoReader;
+import com.bytedance.tools.kcp.modelx.runtime.FlexDataNode;
+import java.util.ArrayList;
+import kotlin.jvm.internal.AFLambdaS301S0000000_5;
+import kotlin.jvm.internal.Intrinsics;
+
+/* loaded from: classes51.dex */
+public final class CreateActorResponse__ProtoDecoder implements IProtoDecoder<C261790A7q> {
+    public static final C261780A7p Companion;
+    public static final InterfaceC21248117ym<C261790A7q> META;
+    public static final InterfaceC21252217zR meta_actor_id;
+    public static final InterfaceC21252217zR meta_display_text;
+    public static final InterfaceC21252217zR meta_fail_reason;
+    public static final InterfaceC21252217zR meta_fail_to_create;
+    public static final InterfaceC21252217zR meta_status;
+    public final long __Kcp__timeStamp = 1754645421275L;
+
+    static {
+        C261780A7p c261780A7p = new C261780A7p();
+        Companion = c261780A7p;
+        C21247917yk c21247917yk = new C21247917yk("display_text", 3, new C21247617yh("webcast.data.Text"), AFLambdaS301S0000000_5.get$arr$(1124));
+        meta_display_text = c21247917yk;
+        C21247917yk c21247917yk2 = new C21247917yk("status", 1, C260330A2a.LIZJ, null);
+        meta_status = c21247917yk2;
+        C21247917yk c21247917yk3 = new C21247917yk("fail_reason", 5, C260390A2g.LIZJ, null);
+        meta_fail_reason = c21247917yk3;
+        C21247917yk c21247917yk4 = new C21247917yk("fail_to_create", 4, C260360A2d.LIZJ, null);
+        meta_fail_to_create = c21247917yk4;
+        C21247917yk c21247917yk5 = new C21247917yk("actor_id", 2, C0A2Z.LIZJ, null);
+        meta_actor_id = c21247917yk5;
+        int i = 0;
+        InterfaceC21252217zR[] interfaceC21252217zRArr = {c21247917yk4, c21247917yk5, c21247917yk3, c21247917yk, c21247917yk2};
+        CreateActorResponse__ProtoDecoder$Companion$META$1 createActorResponse__ProtoDecoder$Companion$META$1 = new CreateActorResponse__ProtoDecoder$Companion$META$1(c261780A7p);
+        C21247617yh c21247617yh = new C21247617yh("webcast.api.anchor.VirtualGameCreateActorResponse.Data");
+        ArrayList arrayList = new ArrayList();
+        do {
+            InterfaceC21252217zR interfaceC21252217zR = interfaceC21252217zRArr[i];
+            if (interfaceC21252217zR instanceof C21247917yk) {
+                arrayList.add(interfaceC21252217zR);
+            }
+            i++;
+        } while (i < 5);
+        META = new C21247717yi(C261790A7q.class, c21247617yh, arrayList, createActorResponse__ProtoDecoder$Companion$META$1);
+    }
+
+    /* JADX WARN: Can't rename method to resolve collision */
+    @Override // com.bytedance.android.tools.pbadapter.runtime.IProtoDecoder
+    public C261790A7q decode(ProtoReader reader) {
+        Companion.getClass();
+        Intrinsics.checkNotNullParameter(reader, "reader");
+        FlexDataNode flexDataNode = new FlexDataNode();
+        flexDataNode.initWith(reader, META);
+        return C261780A7p.LIZ(flexDataNode);
+    }
+}

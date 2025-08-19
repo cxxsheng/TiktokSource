@@ -1,0 +1,34 @@
+package com.ss.android.ugc.aweme.tools.infini.applytemplate.business.custominfo;
+
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.jvm.internal.ContinuationImpl;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+
+@DebugMetadata(c = "com.ss.android.ugc.aweme.tools.infini.applytemplate.business.custominfo.BaseStringValueInfoHandler", f = "ITemplateCustomInfoHandler.kt", i = {0, 0, 0, 0, 0, 0, 0, 0}, l = {85}, m = "format$suspendImpl", n = {"$this", "text", "customSlotInfo", "noMoreMatchesForReplIndex", "replaceIndex", "buf", "searchLength", "textIndex"}, s = {"L$0", "L$1", "L$2", "L$3", "L$4", "L$5", "I$0", "I$1"})
+/* loaded from: classes5.dex */
+public final class BaseStringValueInfoHandler$format$1 extends ContinuationImpl {
+    public int I$0;
+    public int I$1;
+    public Object L$0;
+    public Object L$1;
+    public Object L$2;
+    public Object L$3;
+    public Object L$4;
+    public Object L$5;
+    public int label;
+    public /* synthetic */ Object result;
+    public final /* synthetic */ BaseStringValueInfoHandler this$0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public BaseStringValueInfoHandler$format$1(BaseStringValueInfoHandler baseStringValueInfoHandler, Continuation<? super BaseStringValueInfoHandler$format$1> continuation) {
+        super(continuation);
+        this.this$0 = baseStringValueInfoHandler;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        this.result = obj;
+        this.label |= Integer.MIN_VALUE;
+        return BaseStringValueInfoHandler.LIZIZ(this.this$0, null, null, this);
+    }
+}

@@ -1,0 +1,26 @@
+package X;
+
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import com.ss.android.ugc.aweme.discover.mixfeed.ui.widget.ComposerType;
+
+/* renamed from: X.0UKp, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes13.dex */
+public /* synthetic */ class C774760UKp {
+    public static final /* synthetic */ int[] LIZ;
+
+    static {
+        int[] iArr = new int[ComposerType.values().length];
+        try {
+            iArr[ComposerType.ALBUM_TYPE.ordinal()] = 1;
+        } catch (NoSuchFieldError e) {
+            CatcherTrace.reportThrowable(e, "c.s.a.u.aw.top6.sea.bo.SearchMixChallengeBottomBarNew$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[ComposerType.VIDEO_TYPE.ordinal()] = 2;
+        } catch (NoSuchFieldError e2) {
+            CatcherTrace.reportThrowable(e2, "c.s.a.u.aw.top6.sea.bo.SearchMixChallengeBottomBarNew$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        LIZ = iArr;
+    }
+}

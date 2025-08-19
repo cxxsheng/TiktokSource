@@ -1,0 +1,9 @@
+package X;
+
+import com.bytedance.bdp.appbase.base.entity.SandboxJsonObject;
+
+/* renamed from: X.0wxo, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes30.dex */
+public final class C1805050wxo {
+    public final SandboxJsonObject LIZ = new SandboxJsonObject();
+}

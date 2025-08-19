@@ -1,0 +1,19 @@
+package com.bytedance.android.xr.fusion.view;
+
+import kotlin.Unit;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.Lambda;
+
+/* loaded from: classes31.dex */
+public final class IXrSceneDispatcher$addMember$1 extends Lambda implements Function0<Unit> {
+    public static final IXrSceneDispatcher$addMember$1 INSTANCE = new IXrSceneDispatcher$addMember$1();
+
+    public IXrSceneDispatcher$addMember$1() {
+        super(0);
+    }
+
+    @Override // kotlin.jvm.functions.Function0
+    public /* bridge */ /* synthetic */ Unit invoke() {
+        return Unit.INSTANCE;
+    }
+}

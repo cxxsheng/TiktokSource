@@ -1,0 +1,9 @@
+package X;
+
+import java.util.List;
+
+/* renamed from: X.0gAl, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes19.dex */
+public interface InterfaceC1159600gAl {
+    List<String> LIZ();
+}

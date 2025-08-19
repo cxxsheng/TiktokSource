@@ -1,0 +1,16 @@
+package com.ss.android.ugc.aweme.search.tag.network.model.response;
+
+import com.google.gson.annotations.SerializedName;
+import com.ss.android.ugc.aweme.search.visualsearch.searchvtag.SearchVTagInfo;
+import java.io.Serializable;
+import java.util.List;
+
+/* loaded from: classes20.dex */
+public final class SearchVTagResponse implements Serializable {
+
+    @SerializedName("extra_info")
+    public String extraInfo;
+
+    @SerializedName("tag_infos")
+    public List<SearchVTagInfo> tags;
+}

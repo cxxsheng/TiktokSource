@@ -1,0 +1,6 @@
+package X;
+
+/* renamed from: X.1A8Z, reason: invalid class name */
+/* loaded from: classes41.dex */
+public interface C1A8Z {
+}

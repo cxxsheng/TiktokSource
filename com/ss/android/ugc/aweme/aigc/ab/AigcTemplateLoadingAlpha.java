@@ -1,0 +1,12 @@
+package com.ss.android.ugc.aweme.aigc.ab;
+
+import com.bytedance.ies.abmock.annotations.ABKey;
+import kotlin.Lazy;
+import kotlin.LazyKt__LazyJVMKt;
+import kotlin.jvm.internal.AFLambdaS305S0000000_9;
+
+@ABKey("template_support_unify_aigc_edit_loading_alpha")
+/* loaded from: classes2.dex */
+public final class AigcTemplateLoadingAlpha {
+    public static final Lazy LIZ = LazyKt__LazyJVMKt.lazy(AFLambdaS305S0000000_9.get$arr$(94));
+}

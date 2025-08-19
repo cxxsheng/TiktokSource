@@ -1,0 +1,47 @@
+package com.ss.bytertc.engine.video;
+
+import com.ss.bytertc.engine.data.VirtualBackgroundSource;
+import java.util.List;
+
+/* loaded from: classes31.dex */
+public abstract class IVideoEffect {
+    public abstract int appendEffectNodes(List<String> list);
+
+    public abstract int applyStickerEffect(String str);
+
+    public abstract int disableFaceDetection();
+
+    public abstract int disableVideoEffect();
+
+    public abstract int disableVirtualBackground();
+
+    public abstract int enableFaceDetection(IFaceDetectionObserver iFaceDetectionObserver, int i, String str);
+
+    public abstract int enableVideoEffect();
+
+    public abstract int enableVirtualBackground(String str, VirtualBackgroundSource virtualBackgroundSource);
+
+    public abstract int getGestureRegistered(EffectTouchGesture effectTouchGesture);
+
+    public abstract int getSuspendGestureRecognizer(EffectTouchGesture effectTouchGesture, boolean z);
+
+    public abstract long getVideoEffectHandle();
+
+    public abstract int initCVResource(String str, String str2);
+
+    public abstract int removeEffectNodes(List<String> list);
+
+    public abstract int setAlgoModelResourceFinder(long j, long j2);
+
+    public abstract int setColorFilter(String str);
+
+    public abstract int setColorFilterIntensity(float f);
+
+    public abstract int setEffectNodes(List<String> list);
+
+    public abstract int setVideoEffectExpressionDetect(VideoEffectExpressionConfig videoEffectExpressionConfig);
+
+    public abstract int setVideoEffectTouchEvent(int i, float f, float f2, float f3, float f4, EffectTouchType effectTouchType, int i2);
+
+    public abstract int updateEffectNode(String str, String str2, float f);
+}

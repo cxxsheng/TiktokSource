@@ -1,0 +1,200 @@
+package com.bytedance.im.core.proto;
+
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import com.squareup.wire.FieldEncoding;
+import com.squareup.wire.Message;
+import com.squareup.wire.ProtoAdapter;
+import com.squareup.wire.ProtoReader;
+import com.squareup.wire.ProtoWriter;
+import com.squareup.wire.WireField;
+import com.squareup.wire.internal.Internal;
+import java.util.Map;
+import okio.ByteString;
+
+/* loaded from: classes37.dex */
+public final class AckApplyEntry extends Message<AckApplyEntry, Builder> {
+    public static final ProtoAdapter<AckApplyEntry> ADAPTER = new ProtoAdapter_AckApplyEntry();
+    public static final Long DEFAULT_APPLY_ID = 0L;
+    public static final ApplyStatusCode DEFAULT_APPLY_STATUS = ApplyStatusCode.APPLYING;
+    public static final long serialVersionUID = 0;
+
+    @WireField(adapter = "com.squareup.wire.ProtoAdapter#INT64", tag = 1)
+    public final Long apply_id;
+
+    @WireField(adapter = "com.bytedance.im.core.proto.ApplyStatusCode#ADAPTER", tag = 2)
+    public final ApplyStatusCode apply_status;
+
+    @WireField(adapter = "com.squareup.wire.ProtoAdapter#STRING", keyAdapter = "com.squareup.wire.ProtoAdapter#STRING", tag = 3)
+    public final Map<String, String> bizExt;
+
+    public static final class Builder extends Message.Builder<AckApplyEntry, Builder> {
+        public Long apply_id;
+        public ApplyStatusCode apply_status;
+        public Map<String, String> bizExt = Internal.newMutableMap();
+
+        @Override // com.squareup.wire.Message.Builder
+        public AckApplyEntry build() {
+            return new AckApplyEntry(this.apply_id, this.apply_status, this.bizExt, buildUnknownFields());
+        }
+
+        public Builder apply_id(Long l) {
+            this.apply_id = l;
+            return this;
+        }
+
+        public Builder apply_status(ApplyStatusCode applyStatusCode) {
+            this.apply_status = applyStatusCode;
+            return this;
+        }
+
+        public Builder bizExt(Map<String, String> map) {
+            Internal.checkElementsNotNull(map);
+            this.bizExt = map;
+            return this;
+        }
+    }
+
+    public static final class ProtoAdapter_AckApplyEntry extends ProtoAdapter<AckApplyEntry> {
+        public final ProtoAdapter<Map<String, String>> bizExt;
+
+        public ProtoAdapter_AckApplyEntry() {
+            super(FieldEncoding.LENGTH_DELIMITED, AckApplyEntry.class);
+            ProtoAdapter<String> protoAdapter = ProtoAdapter.STRING;
+            this.bizExt = ProtoAdapter.newMapAdapter(protoAdapter, protoAdapter);
+        }
+
+        @Override // com.squareup.wire.ProtoAdapter
+        public AckApplyEntry redact(AckApplyEntry ackApplyEntry) {
+            Builder builderNewBuilder = ackApplyEntry.newBuilder();
+            builderNewBuilder.clearUnknownFields();
+            return builderNewBuilder.build();
+        }
+
+        @Override // com.squareup.wire.ProtoAdapter
+        public int encodedSize(AckApplyEntry ackApplyEntry) {
+            return ProtoAdapter.INT64.encodedSizeWithTag(1, ackApplyEntry.apply_id) + ApplyStatusCode.ADAPTER.encodedSizeWithTag(2, ackApplyEntry.apply_status) + this.bizExt.encodedSizeWithTag(3, ackApplyEntry.bizExt) + ackApplyEntry.unknownFields().size();
+        }
+
+        /* JADX WARN: Can't rename method to resolve collision */
+        @Override // com.squareup.wire.ProtoAdapter
+        public AckApplyEntry decode(ProtoReader protoReader) {
+            Builder builder = new Builder();
+            long jBeginMessage = protoReader.beginMessage();
+            while (true) {
+                int iNextTag = protoReader.nextTag();
+                if (iNextTag != -1) {
+                    if (iNextTag != 1) {
+                        if (iNextTag != 2) {
+                            if (iNextTag != 3) {
+                                FieldEncoding fieldEncodingPeekFieldEncoding = protoReader.peekFieldEncoding();
+                                builder.addUnknownField(iNextTag, fieldEncodingPeekFieldEncoding, fieldEncodingPeekFieldEncoding.rawProtoAdapter().decode(protoReader));
+                            } else {
+                                builder.bizExt.putAll(this.bizExt.decode(protoReader));
+                            }
+                        } else {
+                            try {
+                                builder.apply_status(ApplyStatusCode.ADAPTER.decode(protoReader));
+                            } catch (ProtoAdapter.EnumConstantNotFoundException e) {
+                                CatcherTrace.reportThrowable(e, "c.b.i.co.pro2.ack", "dec", "com/squareup/wire/ProtoAdapter$EnumConstantNotFoundException", ProfileManager.VERSION);
+                                builder.addUnknownField(iNextTag, FieldEncoding.VARINT, Long.valueOf(e.value));
+                            }
+                        }
+                    } else {
+                        builder.apply_id(ProtoAdapter.INT64.decode(protoReader));
+                    }
+                } else {
+                    protoReader.endMessage(jBeginMessage);
+                    return builder.build();
+                }
+            }
+        }
+
+        @Override // com.squareup.wire.ProtoAdapter
+        public void encode(ProtoWriter protoWriter, AckApplyEntry ackApplyEntry) {
+            ProtoAdapter.INT64.encodeWithTag(protoWriter, 1, ackApplyEntry.apply_id);
+            ApplyStatusCode.ADAPTER.encodeWithTag(protoWriter, 2, ackApplyEntry.apply_status);
+            this.bizExt.encodeWithTag(protoWriter, 3, ackApplyEntry.bizExt);
+            protoWriter.writeBytes(ackApplyEntry.unknownFields());
+        }
+    }
+
+    @Override // com.squareup.wire.Message
+    public Builder newBuilder() {
+        Builder builder = new Builder();
+        builder.apply_id = this.apply_id;
+        builder.apply_status = this.apply_status;
+        builder.bizExt = Internal.copyOf("bizExt", this.bizExt);
+        builder.addUnknownFields(unknownFields());
+        return builder;
+    }
+
+    public int hashCode() {
+        int iHashCode;
+        int i = this.hashCode;
+        if (i == 0) {
+            int iHashCode2 = unknownFields().hashCode() * 37;
+            Long l = this.apply_id;
+            int iHashCode3 = 0;
+            if (l != null) {
+                iHashCode = l.hashCode();
+            } else {
+                iHashCode = 0;
+            }
+            int i2 = (iHashCode2 + iHashCode) * 37;
+            ApplyStatusCode applyStatusCode = this.apply_status;
+            if (applyStatusCode != null) {
+                iHashCode3 = applyStatusCode.hashCode();
+            }
+            int iHashCode4 = ((i2 + iHashCode3) * 37) + this.bizExt.hashCode();
+            this.hashCode = iHashCode4;
+            return iHashCode4;
+        }
+        return i;
+    }
+
+    @Override // com.squareup.wire.Message
+    public String toString() {
+        StringBuilder sb = new StringBuilder();
+        if (this.apply_id != null) {
+            sb.append(", apply_id=");
+            sb.append(this.apply_id);
+        }
+        if (this.apply_status != null) {
+            sb.append(", apply_status=");
+            sb.append(this.apply_status);
+        }
+        if (!this.bizExt.isEmpty()) {
+            sb.append(", bizExt=");
+            sb.append(this.bizExt);
+        }
+        sb.replace(0, 2, "AckApplyEntry{");
+        sb.append('}');
+        return sb.toString();
+    }
+
+    public boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof AckApplyEntry)) {
+            return false;
+        }
+        AckApplyEntry ackApplyEntry = (AckApplyEntry) obj;
+        if (unknownFields().equals(ackApplyEntry.unknownFields()) && Internal.equals(this.apply_id, ackApplyEntry.apply_id) && Internal.equals(this.apply_status, ackApplyEntry.apply_status) && this.bizExt.equals(ackApplyEntry.bizExt)) {
+            return true;
+        }
+        return false;
+    }
+
+    public AckApplyEntry(Long l, ApplyStatusCode applyStatusCode, Map<String, String> map) {
+        this(l, applyStatusCode, map, ByteString.EMPTY);
+    }
+
+    public AckApplyEntry(Long l, ApplyStatusCode applyStatusCode, Map<String, String> map, ByteString byteString) {
+        super(ADAPTER, byteString);
+        this.apply_id = l;
+        this.apply_status = applyStatusCode;
+        this.bizExt = Internal.immutableCopyOf("bizExt", map);
+    }
+}

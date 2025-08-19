@@ -1,0 +1,12 @@
+package com.ss.android.ugc.aweme.discover;
+
+import com.bytedance.ies.abmock.settings.SettingsKey;
+import kotlin.Lazy;
+import kotlin.LazyKt__LazyJVMKt;
+import kotlin.jvm.internal.AFLambdaS319S0000000_21;
+
+@SettingsKey("fix_search_list_crash")
+/* loaded from: classes15.dex */
+public final class FixSearchListCrashSettings {
+    public static final Lazy LIZ = LazyKt__LazyJVMKt.lazy(AFLambdaS319S0000000_21.get$arr$(56));
+}

@@ -1,0 +1,6 @@
+package X;
+
+/* renamed from: X.0IBq, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes3.dex */
+public interface InterfaceC466670IBq {
+}

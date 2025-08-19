@@ -1,0 +1,21 @@
+package X;
+
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import com.ss.android.ugc.aweme.feedliveshare.screen.fragment.FlsFragmentTab;
+
+/* renamed from: X.0G74, reason: invalid class name */
+/* loaded from: classes2.dex */
+public /* synthetic */ class C0G74 {
+    public static final /* synthetic */ int[] LIZ;
+
+    static {
+        int[] iArr = new int[FlsFragmentTab.values().length];
+        try {
+            iArr[FlsFragmentTab.Recommend.ordinal()] = 1;
+        } catch (NoSuchFieldError e) {
+            CatcherTrace.reportThrowable(e, "c.s.a.u.aw.fee4.scr1.fra.FlsProfileAwemeListFragment$flsFuncClickListener$1$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        LIZ = iArr;
+    }
+}

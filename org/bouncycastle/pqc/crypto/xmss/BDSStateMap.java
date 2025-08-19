@@ -1,0 +1,109 @@
+package org.bouncycastle.pqc.crypto.xmss;
+
+import java.io.IOException;
+import java.io.ObjectInputStream;
+import java.io.ObjectOutputStream;
+import java.io.Serializable;
+import java.util.Map;
+import java.util.TreeMap;
+import org.bouncycastle.asn1.ASN1ObjectIdentifier;
+import org.bouncycastle.pqc.crypto.xmss.OTSHashAddress;
+import org.bouncycastle.util.Integers;
+
+/* loaded from: classes41.dex */
+public class BDSStateMap implements Serializable {
+    public static final long serialVersionUID = -3464451825208522308L;
+    public final Map<Integer, BDS> bdsState = new TreeMap();
+    public transient long maxIndex;
+
+    public BDSStateMap(long j) {
+        this.maxIndex = j;
+    }
+
+    public BDSStateMap(BDSStateMap bDSStateMap, long j) {
+        for (Integer num : bDSStateMap.bdsState.keySet()) {
+            this.bdsState.put(num, new BDS(bDSStateMap.bdsState.get(num)));
+        }
+        this.maxIndex = j;
+    }
+
+    public BDSStateMap(XMSSMTParameters xMSSMTParameters, long j, byte[] bArr, byte[] bArr2) {
+        this.maxIndex = (1 << xMSSMTParameters.getHeight()) - 1;
+        for (long j2 = 0; j2 < j; j2++) {
+            updateState(xMSSMTParameters, j2, bArr, bArr2);
+        }
+    }
+
+    private void readObject(ObjectInputStream objectInputStream) throws ClassNotFoundException, IOException {
+        objectInputStream.defaultReadObject();
+        this.maxIndex = objectInputStream.available() != 0 ? objectInputStream.readLong() : 0L;
+    }
+
+    private void writeObject(ObjectOutputStream objectOutputStream) throws IOException {
+        objectOutputStream.defaultWriteObject();
+        objectOutputStream.writeLong(this.maxIndex);
+    }
+
+    public BDS get(int i) {
+        return this.bdsState.get(Integers.valueOf(i));
+    }
+
+    public long getMaxIndex() {
+        return this.maxIndex;
+    }
+
+    public boolean isEmpty() {
+        return this.bdsState.isEmpty();
+    }
+
+    public void put(int i, BDS bds) {
+        this.bdsState.put(Integers.valueOf(i), bds);
+    }
+
+    public BDS update(int i, byte[] bArr, byte[] bArr2, OTSHashAddress oTSHashAddress) {
+        return this.bdsState.put(Integers.valueOf(i), this.bdsState.get(Integers.valueOf(i)).getNextState(bArr, bArr2, oTSHashAddress));
+    }
+
+    public void updateState(XMSSMTParameters xMSSMTParameters, long j, byte[] bArr, byte[] bArr2) {
+        XMSSParameters xMSSParameters = xMSSMTParameters.getXMSSParameters();
+        int height = xMSSParameters.getHeight();
+        long treeIndex = XMSSUtil.getTreeIndex(j, height);
+        int leafIndex = XMSSUtil.getLeafIndex(j, height);
+        OTSHashAddress.Builder builder = new OTSHashAddress.Builder();
+        builder.withTreeAddress(treeIndex);
+        OTSHashAddress.Builder builder2 = builder;
+        builder2.withOTSAddress(leafIndex);
+        OTSHashAddress oTSHashAddress = (OTSHashAddress) builder2.build();
+        int i = (1 << height) - 1;
+        if (leafIndex < i) {
+            if (get(0) == null || leafIndex == 0) {
+                put(0, new BDS(xMSSParameters, bArr, bArr2, oTSHashAddress));
+            }
+            update(0, bArr, bArr2, oTSHashAddress);
+        }
+        for (int i2 = 1; i2 < xMSSMTParameters.getLayers(); i2++) {
+            int leafIndex2 = XMSSUtil.getLeafIndex(treeIndex, height);
+            treeIndex = XMSSUtil.getTreeIndex(treeIndex, height);
+            OTSHashAddress.Builder builder3 = new OTSHashAddress.Builder();
+            builder3.withLayerAddress(i2);
+            builder3.withTreeAddress(treeIndex);
+            OTSHashAddress.Builder builder4 = builder3;
+            builder4.withOTSAddress(leafIndex2);
+            OTSHashAddress oTSHashAddress2 = (OTSHashAddress) builder4.build();
+            if (this.bdsState.get(Integer.valueOf(i2)) == null || XMSSUtil.isNewBDSInitNeeded(j, height, i2)) {
+                this.bdsState.put(Integer.valueOf(i2), new BDS(xMSSParameters, bArr, bArr2, oTSHashAddress2));
+            }
+            if (leafIndex2 < i && XMSSUtil.isNewAuthenticationPathNeeded(j, height, i2)) {
+                update(i2, bArr, bArr2, oTSHashAddress2);
+            }
+        }
+    }
+
+    public BDSStateMap withWOTSDigest(ASN1ObjectIdentifier aSN1ObjectIdentifier) {
+        BDSStateMap bDSStateMap = new BDSStateMap(this.maxIndex);
+        for (Integer num : this.bdsState.keySet()) {
+            bDSStateMap.bdsState.put(num, this.bdsState.get(num).withWOTSDigest(aSN1ObjectIdentifier));
+        }
+        return bDSStateMap;
+    }
+}

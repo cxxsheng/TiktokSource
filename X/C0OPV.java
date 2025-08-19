@@ -1,0 +1,26 @@
+package X;
+
+import com.bytedance.android.livesdk.livecommerce.promotion.card.UpdateType;
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+
+/* renamed from: X.0OPV, reason: invalid class name */
+/* loaded from: classes7.dex */
+public /* synthetic */ class C0OPV {
+    public static final /* synthetic */ int[] LIZ;
+
+    static {
+        int[] iArr = new int[UpdateType.values().length];
+        try {
+            iArr[UpdateType.UPDATE_ALL.ordinal()] = 1;
+        } catch (NoSuchFieldError e) {
+            CatcherTrace.reportThrowable(e, "c.b.a.li.liv.pro17.car.pre.ListItemTopPresenter$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[UpdateType.VIEW_RECYCLED.ordinal()] = 2;
+        } catch (NoSuchFieldError e2) {
+            CatcherTrace.reportThrowable(e2, "c.b.a.li.liv.pro17.car.pre.ListItemTopPresenter$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        LIZ = iArr;
+    }
+}

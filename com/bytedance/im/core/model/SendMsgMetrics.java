@@ -1,0 +1,120 @@
+package com.bytedance.im.core.model;
+
+import com.bytedance.im.core.model.metrics.SendMsgNetDetailMetrics;
+import com.bytedance.memoryx.StringBuilderCache;
+
+/* loaded from: classes29.dex */
+public class SendMsgMetrics {
+    public volatile long LIZ;
+    public volatile long LIZIZ;
+    public volatile long LIZJ;
+    public volatile long LIZLLL;
+    public volatile long LJ;
+    public volatile long LJFF;
+    public volatile boolean LJI;
+    public volatile long LJII;
+    public volatile long LJIIIIZZ;
+    public volatile long LJIIIZ;
+    public volatile long LJIIJ;
+    public volatile long LJIIJJI;
+    public volatile long LJIIL;
+    public volatile long LJIILIIL;
+    public volatile long LJIILJJIL;
+    public volatile long LJIILL;
+    public volatile long LJIILLIIL;
+    public volatile boolean LJIIZILJ;
+    public volatile boolean LJIJ;
+    public volatile boolean LJIJI;
+    public volatile SendMsgNetDetailMetrics LJIJJ = new SendMsgNetDetailMetrics();
+    public volatile boolean LJIJJLI;
+    public volatile boolean is_ws;
+    public volatile long sdk_cost_time;
+
+    public final String LIZ() {
+        StringBuilder sb = StringBuilderCache.get();
+        sb.append("SendMsgMetrics:{bs_save_switch_thread_cost_time=");
+        sb.append(0L);
+        sb.append(", bs_save_switch_thread_cost_time_2=");
+        sb.append(this.LIZJ);
+        sb.append(", bs_save_cost_time=");
+        sb.append(this.LIZLLL);
+        sb.append(", bs_notify_conversation_cost_time=");
+        sb.append(this.LJ);
+        sb.append(", bs_has_fetch_conversation_info=");
+        sb.append(this.LJI);
+        sb.append(", bs_fetch_conversation_info_cost_time=");
+        sb.append(this.LJII);
+        sb.append(", bs_cost_time=");
+        sb.append(this.LJIIIIZZ);
+        sb.append(", handler_send_request_cost_time=");
+        sb.append(this.LJIIJJI);
+        sb.append(", afs_switch_thread_cost_time=");
+        sb.append(this.LJIIL);
+        sb.append(", afs_update_msg_cost_time=");
+        sb.append(this.LJIILIIL);
+        sb.append(", afs_notify_conversation_cost_time=");
+        sb.append(this.LJIILJJIL);
+        sb.append(", afs_cost_time=");
+        sb.append(this.LJIILL);
+        sb.append(", sdk_cost_time=");
+        sb.append(this.sdk_cost_time);
+        sb.append(", push_before_response=");
+        sb.append(this.LJIIZILJ);
+        sb.append(", from_push");
+        sb.append(this.LJIJ);
+        sb.append(", is_ws");
+        sb.append(this.is_ws);
+        sb.append("}");
+        return StringBuilderCache.release(sb);
+    }
+
+    public final String toString() {
+        StringBuilder sb = StringBuilderCache.get();
+        sb.append("SendMsgMetrics:{sdk_start_time=");
+        sb.append(this.LIZ);
+        sb.append(", bs_save_switch_thread_cost_time=");
+        sb.append(0L);
+        sb.append(", bs_db_operation_finish_time");
+        sb.append(this.LIZIZ);
+        sb.append(", bs_save_switch_thread_cost_time_2=");
+        sb.append(this.LIZJ);
+        sb.append(", bs_save_cost_time=");
+        sb.append(this.LIZLLL);
+        sb.append(", bs_notify_conversation_cost_time=");
+        sb.append(this.LJ);
+        sb.append(", bs_notify_msg_sending_start_time=");
+        sb.append(this.LJFF);
+        sb.append(", bs_has_fetch_conversation_info=");
+        sb.append(this.LJI);
+        sb.append(", bs_fetch_conversation_info_cost_time=");
+        sb.append(this.LJII);
+        sb.append(", bs_cost_time=");
+        sb.append(this.LJIIIIZZ);
+        sb.append(", handler_send_request_start_time=");
+        sb.append(this.LJIIIZ);
+        sb.append(", handler_response_start_time=");
+        sb.append(this.LJIIJ);
+        sb.append(", handler_send_request_cost_time=");
+        sb.append(this.LJIIJJI);
+        sb.append(", afs_switch_thread_cost_time=");
+        sb.append(this.LJIIL);
+        sb.append(", afs_update_msg_cost_time=");
+        sb.append(this.LJIILIIL);
+        sb.append(", afs_notify_conversation_cost_time=");
+        sb.append(this.LJIILJJIL);
+        sb.append(", afs_cost_time=");
+        sb.append(this.LJIILL);
+        sb.append(", sdk_end_time=");
+        sb.append(this.LJIILLIIL);
+        sb.append(", sdk_cost_time=");
+        sb.append(this.sdk_cost_time);
+        sb.append(", push_before_response=");
+        sb.append(this.LJIIZILJ);
+        sb.append(", from_push=");
+        sb.append(this.LJIJ);
+        sb.append(", is_ws=");
+        sb.append(this.is_ws);
+        sb.append("}");
+        return StringBuilderCache.release(sb);
+    }
+}

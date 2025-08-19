@@ -1,0 +1,396 @@
+package com.ss.android.downloadlib.addownload.compliance;
+
+import X.C0WN4;
+import X.C0XNL;
+import X.C1261510ip8;
+import X.C1261570ipE;
+import android.app.Activity;
+import android.content.Intent;
+import android.net.Uri;
+import android.os.Bundle;
+import android.text.TextUtils;
+import android.view.KeyEvent;
+import android.view.View;
+import android.webkit.RenderProcessGoneDetail;
+import android.webkit.WebResourceRequest;
+import android.webkit.WebSettings;
+import android.webkit.WebView;
+import android.webkit.WebViewClient;
+import android.widget.ImageView;
+import com.GlobalProxyLancet;
+import com.bytedance.android.btm.api.BtmSDK;
+import com.bytedance.android.replay.ReplayContext;
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.ies.security.SecurityServiceImpl;
+import com.bytedance.ies.security.processor.IWebApiProcessorV2;
+import com.bytedance.ies.security.settings.MultiPlatformSafeSettings;
+import com.bytedance.ies.security.web.safe.SecLinkProcessorStub;
+import com.bytedance.ies.ugc.appcontext.ApplicationHolder;
+import com.bytedance.memoryx.StringBuilderCache;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import com.bytedance.sysoptimizer.EnterTransitionCrashOptimizer;
+import com.example.webviewclient_hook_library.WebViewClientUtils;
+import com.ss.android.agilelogger.ALog;
+import com.ss.android.downloadlib.addownload.compliance.ComplianceResult;
+import com.ss.android.socialbase.appdownloader.AppDownloadUtils;
+import com.ss.android.ugc.aweme.R;
+import com.ss.android.ugc.aweme.bullet.experiments.HostLancetType;
+import com.ss.android.ugc.aweme.juggle.log.OperateMonitor;
+import com.ss.android.ugc.aweme.lancet.jarvis.UserActionLancet;
+import com.ss.android.ugc.aweme.pad_impl.common.PadCommonServiceImpl;
+import com.ss.android.ugc.aweme.preinstall.PreinstallUtils;
+import com.ss.android.ugc.aweme.teen.api.TeenInnerServiceProxy;
+import com.ss.android.ugc.route_monitor.impl.ViewEventTracker;
+import defpackage.v2;
+import org.json.JSONException;
+
+/* loaded from: classes35.dex */
+public class AppPrivacyPolicyActivity extends Activity {
+    public long cid;
+    public long infoId;
+    public ImageView ivBack;
+    public String privacyPolicyUrl;
+    public WebView webView;
+
+    public boolean com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity__onKeyDown$___twin___(int i, KeyEvent keyEvent) {
+        return super.onKeyDown(i, keyEvent);
+    }
+
+    public void com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity__onResume$___twin___() {
+        super.onResume();
+    }
+
+    public void com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity__onStart$___twin___() {
+        super.onStart();
+    }
+
+    public void com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity__onStop$___twin___() {
+        super.onStop();
+    }
+
+    @Override // android.app.Activity, android.view.KeyEvent.Callback
+    public boolean onKeyDown(int i, KeyEvent keyEvent) {
+        return com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity_com_ss_android_ugc_aweme_lancet_jarvis_UserActionLancet_onKeyDown(this, i, keyEvent);
+    }
+
+    @Override // android.app.Activity
+    public void onResume() {
+        com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity_com_ss_android_ugc_aweme_lancet_BstHook_onResume(this);
+    }
+
+    @Override // android.app.Activity
+    public void onStart() {
+        com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity_com_ss_android_ugc_aweme_lancet_BstHook_onStart(this);
+    }
+
+    @Override // android.app.Activity
+    public void onStop() {
+        com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity_com_ss_android_ugc_aweme_lancet_ActivityEnterTransitionCoordinatorLancet_onStop(this);
+    }
+
+    @Override // android.app.Activity
+    public void onBackPressed() {
+        EventSender.sendDialogClickEvent("lp_app_privacy_click_close", this.cid);
+        super.onBackPressed();
+    }
+
+    private boolean initData() {
+        boolean z;
+        if (getIntent().getIntExtra("app_show_compliance_dialog_scene", 0) > 0) {
+            z = true;
+        } else {
+            z = false;
+        }
+        this.infoId = getIntent().getLongExtra("app_info_id", 0L);
+        if (z) {
+            this.cid = getIntent().getLongExtra("feed_compliance_cid", 0L);
+            String stringExtra = getIntent().getStringExtra("compliance_privacy_url");
+            this.privacyPolicyUrl = stringExtra;
+            if (TextUtils.isEmpty(stringExtra)) {
+                return false;
+            }
+        } else {
+            ComplianceResult.AuthInfo authInfo = ComplianceResultCache.getInstance().getAuthInfo(this.infoId);
+            if (authInfo == null || TextUtils.isEmpty(authInfo.getPolicyUrl())) {
+                return false;
+            }
+            this.cid = ComplianceResultCache.getInstance().getCId(this.infoId);
+            this.privacyPolicyUrl = authInfo.getPolicyUrl();
+        }
+        return true;
+    }
+
+    private void initView() throws JSONException {
+        this.ivBack = (ImageView) GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ActivityLancet_findViewById(this, R.id.ndi);
+        this.webView = (WebView) GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ActivityLancet_findViewById(this, R.id.uoo);
+        GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_jarvis_UserActionLancet_setOnClickListener_com_ss_android_ugc_aweme_lancet_ViewClickLancet_setOnClickListener_com_ss_android_ugc_aweme_lancet_AdViewClickLancet_setOnClickListener_com_bytedance_timon_scenecontext_lancet_SceneContextLancet$ViewLancet_setOnClickListener(this.ivBack, new View.OnClickListener() { // from class: com.ss.android.downloadlib.addownload.compliance.AppPrivacyPolicyActivity.1
+            @Override // android.view.View.OnClickListener
+            public void onClick(View view) {
+                ViewEventTracker.onViewClick(view);
+                com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$1_com_ss_android_ugc_aweme_lancet_view_OperateLancet_onClick(this, view);
+            }
+
+            public void com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$1__onClick$___twin___(View view) {
+                EventSender.sendDialogClickEvent("lp_app_privacy_click_close", AppPrivacyPolicyActivity.this.cid);
+                AppPrivacyPolicyActivity.this.finish();
+            }
+
+            public static void com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$1_com_ss_android_ugc_aweme_lancet_view_OperateLancet_onClick(AnonymousClass1 anonymousClass1, View view) {
+                if (PreinstallUtils.LIZIZ(ApplicationHolder.getApplication())) {
+                    com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$1_com_bytedance_android_replay_business_touch_TouchEventLancet_onClick(anonymousClass1, view);
+                } else {
+                    OperateMonitor.onClick(view, anonymousClass1.getClass().getName());
+                    com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$1_com_bytedance_android_replay_business_touch_TouchEventLancet_onClick(anonymousClass1, view);
+                }
+            }
+
+            public static void com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$1_com_bytedance_android_replay_business_touch_TouchEventLancet_onClick(AnonymousClass1 anonymousClass1, View view) {
+                String simpleName;
+                anonymousClass1.com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$1__onClick$___twin___(view);
+                try {
+                    if (ReplayContext.LJFF.LIZIZ && C0XNL.LIZLLL.LIZIZ()) {
+                        String strLIZ = v2.LIZ();
+                        StringBuilder sb = new StringBuilder();
+                        sb.append(System.currentTimeMillis());
+                        sb.append(",2,");
+                        sb.append(anonymousClass1.toString());
+                        sb.append(',');
+                        if (view == null) {
+                            simpleName = null;
+                        } else {
+                            simpleName = view.getClass().getSimpleName();
+                        }
+                        sb.append(simpleName);
+                        sb.append(',');
+                        sb.append(strLIZ);
+                        C0XNL.LIZJ.LIZ(sb.toString());
+                    }
+                } catch (Exception e) {
+                    CatcherTrace.reportThrowable(e, "c.s.a.dow1.add1.com6.AppPrivacyPolicyActivity$1", "com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$1_com_bytedance_android_replay_business_touch_TouchEventLancet_onClick", "java/lang/Exception", ProfileManager.VERSION);
+                }
+            }
+        });
+        WebSettings settings = this.webView.getSettings();
+        settings.setDefaultFontSize(16);
+        settings.setCacheMode(-1);
+        settings.setJavaScriptEnabled(true);
+        settings.setDomStorageEnabled(true);
+        settings.setMixedContentMode(0);
+        settings.setLoadWithOverviewMode(true);
+        settings.setUseWideViewPort(true);
+        settings.setSupportZoom(true);
+        settings.setBuiltInZoomControls(true);
+        settings.setDisplayZoomControls(false);
+        settings.setSavePassword(false);
+        settings.setAllowFileAccess(false);
+        GlobalProxyLancet.com_ss_android_ugc_aweme_bullet_lancet_SSWebViewLancet_setNoNullWebViewClient_com_bytedance_ies_security_lancet_web_WebViewCSRFLancet_setWebViewClient(this.webView, new WebViewClient() { // from class: com.ss.android.downloadlib.addownload.compliance.AppPrivacyPolicyActivity.2
+            @Override // android.webkit.WebViewClient
+            public boolean shouldOverrideUrlLoading(WebView webView, WebResourceRequest webResourceRequest) {
+                return com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2_com_ss_android_ugc_aweme_security_web_MultiPlatformSecurityLancet_shouldOverrideUrlLoading(this, webView, webResourceRequest);
+            }
+
+            @Override // android.webkit.WebViewClient
+            public boolean shouldOverrideUrlLoading(WebView webView, String str) {
+                return com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2_com_ss_android_ugc_aweme_security_web_WebviewLancet_shouldOverrideUrlLoading(this, webView, str);
+            }
+
+            private boolean shouldOverrideUrlLoading(Uri uri) {
+                String scheme = uri.getScheme();
+                if (!"http".equals(scheme) && !"https".equals(scheme)) {
+                    return true;
+                }
+                return false;
+            }
+
+            @Override // android.webkit.WebViewClient
+            public boolean onRenderProcessGone(WebView webView, RenderProcessGoneDetail renderProcessGoneDetail) {
+                super.onRenderProcessGone(webView, renderProcessGoneDetail);
+                return WebViewClientUtils.insertActionInMethod(webView, renderProcessGoneDetail);
+            }
+
+            public boolean com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2__shouldOverrideUrlLoading$___twin___(WebView webView, WebResourceRequest webResourceRequest) {
+                return shouldOverrideUrlLoading(webResourceRequest.getUrl());
+            }
+
+            public boolean com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2__shouldOverrideUrlLoading$___twin___(WebView webView, String str) {
+                return shouldOverrideUrlLoading(Uri.parse(str));
+            }
+
+            public static boolean com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2_com_bytedance_ies_security_lancet_web_SecLinkLancet_shouldOverrideUrlLoading(AnonymousClass2 anonymousClass2, WebView webView, String str) {
+                if (C0WN4.LIZIZ(webView, HostLancetType.SecLinkLancet)) {
+                    return anonymousClass2.com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2__shouldOverrideUrlLoading$___twin___(webView, str);
+                }
+                if (!MultiPlatformSafeSettings.INSTANCE.enableMultiPlatform()) {
+                    System.nanoTime();
+                    boolean zShouldOverrideUrlLoading = SecLinkProcessorStub.INSTANCE.shouldOverrideUrlLoading(webView, str);
+                    System.nanoTime();
+                    if (zShouldOverrideUrlLoading) {
+                        return true;
+                    }
+                }
+                return anonymousClass2.com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2__shouldOverrideUrlLoading$___twin___(webView, str);
+            }
+
+            public static boolean com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2_com_ss_android_ugc_aweme_security_web_WebviewLancet_shouldOverrideUrlLoading(AnonymousClass2 anonymousClass2, WebView webView, String str) {
+                if (C0WN4.LIZIZ(webView, HostLancetType.WebViewLancet)) {
+                    return com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2_com_ss_android_ugc_aweme_security_web_MultiPlatformSecurityLancet_shouldOverrideUrlLoading(anonymousClass2, webView, str);
+                }
+                boolean zCom_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2_com_ss_android_ugc_aweme_security_web_MultiPlatformSecurityLancet_shouldOverrideUrlLoading = com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2_com_ss_android_ugc_aweme_security_web_MultiPlatformSecurityLancet_shouldOverrideUrlLoading(anonymousClass2, webView, str);
+                if (zCom_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2_com_ss_android_ugc_aweme_security_web_MultiPlatformSecurityLancet_shouldOverrideUrlLoading) {
+                    return true;
+                }
+                try {
+                    return SecurityServiceImpl.LJIIIIZZ().businessLegacyMonitorProcessor().shouldOverrideUrlLoading(webView, str);
+                } catch (Throwable th) {
+                    CatcherTrace.reportThrowable(th, "c.s.a.dow1.add1.com6.AppPrivacyPolicyActivity$2", "com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2_com_ss_android_ugc_aweme_security_web_WebviewLancet_shouldOverrideUrlLoading", "java/lang/Throwable", ProfileManager.VERSION);
+                    return zCom_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2_com_ss_android_ugc_aweme_security_web_MultiPlatformSecurityLancet_shouldOverrideUrlLoading;
+                }
+            }
+
+            public static boolean com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2_com_ss_android_ugc_aweme_security_web_MultiPlatformSecurityLancet_shouldOverrideUrlLoading(AnonymousClass2 anonymousClass2, WebView webView, WebResourceRequest webResourceRequest) {
+                String string;
+                if (C0WN4.LIZIZ(webView, HostLancetType.MultiPlatformLancet)) {
+                    return anonymousClass2.com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2__shouldOverrideUrlLoading$___twin___(webView, webResourceRequest);
+                }
+                IWebApiProcessorV2 iWebApiProcessorV2BusinessMutiPlatformSafeCall = SecurityServiceImpl.LJIIIIZZ().businessMutiPlatformSafeCall();
+                Uri url = webResourceRequest.getUrl();
+                if (url != null) {
+                    string = url.toString();
+                } else {
+                    string = null;
+                }
+                boolean zShouldOverrideUrlLoading = iWebApiProcessorV2BusinessMutiPlatformSafeCall.shouldOverrideUrlLoading(webView, string);
+                StringBuilder sb = StringBuilderCache.get();
+                sb.append(anonymousClass2.getClass().getCanonicalName());
+                sb.append("@");
+                sb.append(anonymousClass2.hashCode());
+                StringBuilderCache.release(sb);
+                StringBuilder sb2 = StringBuilderCache.get();
+                sb2.append("MultiPlatformSecurityLancet.shouldOverrideUrlLoading: permit=");
+                sb2.append(!zShouldOverrideUrlLoading);
+                sb2.append(" originUrl: ");
+                sb2.append(url);
+                StringBuilderCache.release(sb2);
+                if (zShouldOverrideUrlLoading) {
+                    return true;
+                }
+                if (url != null && TeenInnerServiceProxy.INSTANCE.shouldOverrideUrlLoading(webView, url.toString())) {
+                    return true;
+                }
+                return anonymousClass2.com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2__shouldOverrideUrlLoading$___twin___(webView, webResourceRequest);
+            }
+
+            public static boolean com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2_com_ss_android_ugc_aweme_security_web_MultiPlatformSecurityLancet_shouldOverrideUrlLoading(AnonymousClass2 anonymousClass2, WebView webView, String str) {
+                if (C0WN4.LIZIZ(webView, HostLancetType.MultiPlatformLancet)) {
+                    return com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2_com_bytedance_ies_security_lancet_web_SecLinkLancet_shouldOverrideUrlLoading(anonymousClass2, webView, str);
+                }
+                boolean zShouldOverrideUrlLoading = SecurityServiceImpl.LJIIIIZZ().businessMutiPlatformSafeCall().shouldOverrideUrlLoading(webView, str);
+                StringBuilder sb = StringBuilderCache.get();
+                sb.append(anonymousClass2.getClass().getCanonicalName());
+                sb.append("@");
+                sb.append(anonymousClass2.hashCode());
+                StringBuilderCache.release(sb);
+                StringBuilder sb2 = StringBuilderCache.get();
+                sb2.append("MultiPlatformSecurityLancet.shouldOverrideUrlLoading: permit=");
+                sb2.append(!zShouldOverrideUrlLoading);
+                sb2.append(" url: ");
+                sb2.append(str);
+                StringBuilderCache.release(sb2);
+                if (zShouldOverrideUrlLoading || TeenInnerServiceProxy.INSTANCE.shouldOverrideUrlLoading(webView, str)) {
+                    return true;
+                }
+                return com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity$2_com_bytedance_ies_security_lancet_web_SecLinkLancet_shouldOverrideUrlLoading(anonymousClass2, webView, str);
+            }
+        });
+        removeJavascriptInterfacesSafe(this.webView);
+        this.webView.setScrollBarStyle(0);
+        GlobalProxyLancet.com_ss_android_ugc_aweme_security_web_WebviewLancet_loadUrl_com_ss_android_ugc_aweme_security_web_MultiPlatformSecurityLancet_loadUrl_com_ss_android_ugc_aweme_lancet_H5UrlCheckLancet_loadUrl_com_bytedance_ies_security_lancet_web_WebViewLancet_loadUrl_com_bytedance_ies_security_lancet_web_SecLinkLancet_loadUrl(this.webView, this.privacyPolicyUrl);
+    }
+
+    public static void com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity_com_ss_android_ugc_aweme_lancet_ActivityEnterTransitionCoordinatorLancet_onStop(AppPrivacyPolicyActivity appPrivacyPolicyActivity) {
+        com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity_com_bytedance_sysoptimizer_EnterTransitionLancet_onStop(appPrivacyPolicyActivity);
+        try {
+            GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_DecorViewLancet_getDecorView(appPrivacyPolicyActivity.getWindow()).getViewTreeObserver().dispatchOnPreDraw();
+        } catch (Throwable th) {
+            CatcherTrace.reportThrowable(th, "c.s.a.dow1.add1.com6.AppPrivacyPolicyActivity", "com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity_com_ss_android_ugc_aweme_lancet_ActivityEnterTransitionCoordinatorLancet_onStop", "java/lang/Throwable", ProfileManager.VERSION);
+        }
+    }
+
+    public static void com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity_com_ss_android_ugc_aweme_lancet_BstHook_onResume(AppPrivacyPolicyActivity appPrivacyPolicyActivity) {
+        BtmSDK.INSTANCE.getService().getActivityLifeCycleAopListener().onActivityPreResumeAop(appPrivacyPolicyActivity);
+        appPrivacyPolicyActivity.com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity__onResume$___twin___();
+    }
+
+    public static void com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity_com_ss_android_ugc_aweme_lancet_BstHook_onStart(AppPrivacyPolicyActivity appPrivacyPolicyActivity) {
+        BtmSDK.INSTANCE.getService().getActivityLifeCycleAopListener().onActivityPreStartAop(appPrivacyPolicyActivity);
+        appPrivacyPolicyActivity.com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity__onStart$___twin___();
+    }
+
+    private void removeJavascriptInterfacesSafe(WebView webView) {
+        try {
+            webView.removeJavascriptInterface("searchBoxJavaBridge_");
+            webView.removeJavascriptInterface("accessibility");
+            webView.removeJavascriptInterface("accessibilityTraversal");
+        } catch (Throwable th) {
+            CatcherTrace.reportThrowable(th, "c.s.a.dow1.add1.com6.AppPrivacyPolicyActivity", "removeJavascriptInterfacesSafe", "java/lang/Throwable", ProfileManager.VERSION);
+        }
+    }
+
+    @Override // android.app.Activity
+    public void onCreate(Bundle bundle) throws JSONException {
+        INVOKESPECIAL_com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity_com_ss_android_ugc_aweme_lancet_pad_PadLancet_onCreate(this, bundle);
+        GlobalProxyLancet.com_bytedance_timon_scenecontext_lancet_SceneContextLancet$ActivityLancet_setContentView(this, R.layout.__res_0x7f0d378a);
+        if (initData()) {
+            initView();
+        } else {
+            AppDownloadUtils.safeFinish(this);
+        }
+    }
+
+    public static void com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity_com_bytedance_sysoptimizer_EnterTransitionLancet_onStop(AppPrivacyPolicyActivity appPrivacyPolicyActivity) {
+        appPrivacyPolicyActivity.com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity__onStop$___twin___();
+        if (EnterTransitionCrashOptimizer.getContext() != null) {
+            try {
+                GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_DecorViewLancet_getDecorView(appPrivacyPolicyActivity.getWindow()).getViewTreeObserver().dispatchOnPreDraw();
+            } catch (Throwable th) {
+                CatcherTrace.reportThrowable(th, "c.s.a.dow1.add1.com6.AppPrivacyPolicyActivity", "com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity_com_bytedance_sysoptimizer_EnterTransitionLancet_onStop", "java/lang/Throwable", ProfileManager.VERSION);
+            }
+        }
+    }
+
+    public static void start(Activity activity, long j) {
+        Intent intent = new Intent(activity, (Class<?>) AppPrivacyPolicyActivity.class);
+        intent.putExtra("app_info_id", j);
+        GlobalProxyLancet.com_ss_android_ugc_aweme_legoImp_task_permissionkeeperpagercontainer_ListenPercentFragmentLancet_startActivity_com_ss_android_ugc_aweme_splash_hook_StartLaunchActivityLancet_startActivity_com_ss_android_ugc_aweme_lancet_ContextLancet_startActivityLancet_com_ss_android_ugc_aweme_app_tea_deeplink_track_ContextLancet_startActivity_com_bytedance_ies_security_lancet_ContextLancet_startActivitySelf(activity, intent);
+    }
+
+    public static void INVOKESPECIAL_com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity_com_ss_android_ugc_aweme_lancet_pad_PadLancet_onCreate(Activity activity, Bundle bundle) {
+        super.onCreate(bundle);
+        if (PreinstallUtils.LIZIZ(ApplicationHolder.getApplication())) {
+            return;
+        }
+        try {
+            PadCommonServiceImpl.LIZJ().setOrientationForBehind(activity, activity.getResources().getConfiguration());
+        } catch (ClassCastException e) {
+            CatcherTrace.reportThrowable(e, "c.s.a.dow1.add1.com6.AppPrivacyPolicyActivity", "INVOKESPECIAL_com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity_com_ss_android_ugc_aweme_lancet_pad_PadLancet_onCreate", "java/lang/ClassCastException", ProfileManager.VERSION);
+            ALog.e("PadLancet", "setOrientationForBehind error:can't cast to Activity");
+        }
+    }
+
+    public static boolean com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity_com_ss_android_ugc_aweme_lancet_jarvis_UserActionLancet_onKeyDown(AppPrivacyPolicyActivity appPrivacyPolicyActivity, int i, KeyEvent keyEvent) {
+        long interactionEventType = UserActionLancet.getInteractionEventType(i);
+        if (C1261570ipE.LIZIZ() && interactionEventType > 0 && C1261510ip8.LIZ) {
+            C1261570ipE.LJ(interactionEventType, System.currentTimeMillis(), appPrivacyPolicyActivity.getClass().getName(), null);
+        }
+        return appPrivacyPolicyActivity.com_ss_android_downloadlib_addownload_compliance_AppPrivacyPolicyActivity__onKeyDown$___twin___(i, keyEvent);
+    }
+
+    public static void start(Activity activity, String str, long j, long j2, int i) {
+        Intent intent = new Intent(activity, (Class<?>) AppPrivacyPolicyActivity.class);
+        intent.putExtra("app_info_id", j2);
+        intent.putExtra("compliance_privacy_url", str);
+        intent.putExtra("feed_compliance_cid", j);
+        intent.putExtra("app_show_compliance_dialog_scene", i);
+        GlobalProxyLancet.com_ss_android_ugc_aweme_legoImp_task_permissionkeeperpagercontainer_ListenPercentFragmentLancet_startActivity_com_ss_android_ugc_aweme_splash_hook_StartLaunchActivityLancet_startActivity_com_ss_android_ugc_aweme_lancet_ContextLancet_startActivityLancet_com_ss_android_ugc_aweme_app_tea_deeplink_track_ContextLancet_startActivity_com_bytedance_ies_security_lancet_ContextLancet_startActivitySelf(activity, intent);
+    }
+}

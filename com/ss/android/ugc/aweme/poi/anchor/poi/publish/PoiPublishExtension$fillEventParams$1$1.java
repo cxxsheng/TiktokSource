@@ -1,0 +1,64 @@
+package com.ss.android.ugc.aweme.poi.anchor.poi.publish;
+
+import com.GlobalProxyLancet;
+import java.util.HashMap;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.BaseContinuationImpl;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function2;
+import kotlinx.coroutines.BuildersKt;
+import kotlinx.coroutines.CoroutineDispatcher;
+import kotlinx.coroutines.CoroutineScope;
+
+@DebugMetadata(c = "com.ss.android.ugc.aweme.poi.anchor.poi.publish.PoiPublishExtension$fillEventParams$1$1", f = "PoiPublishExtension.kt", i = {}, l = {1009}, m = "invokeSuspend", n = {}, s = {})
+/* loaded from: classes45.dex */
+public final class PoiPublishExtension$fillEventParams$1$1 extends SuspendLambda implements Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+    public final /* synthetic */ String $this_apply;
+    public int label;
+    public final /* synthetic */ PoiPublishExtension this$0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public PoiPublishExtension$fillEventParams$1$1(PoiPublishExtension poiPublishExtension, String str, Continuation<? super PoiPublishExtension$fillEventParams$1$1> continuation) {
+        super(2, continuation);
+        this.this$0 = poiPublishExtension;
+        this.$this_apply = str;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+        return new PoiPublishExtension$fillEventParams$1$1(this.this$0, this.$this_apply, continuation);
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(CoroutineScope coroutineScope, Continuation<? super Unit> continuation) {
+        return ((BaseContinuationImpl) create(coroutineScope, continuation)).invokeSuspend(Unit.INSTANCE);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        Object coroutine_suspended = IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        int i = this.label;
+        if (i != 0) {
+            if (i == 1) {
+                ResultKt.throwOnFailure(obj);
+            } else {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+        } else {
+            ResultKt.throwOnFailure(obj);
+            CoroutineDispatcher coroutineDispatcherCom_ss_android_ugc_aweme_lancet_DispatcherLancet_hookIO = GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_DispatcherLancet_hookIO();
+            PoiPublishExtension$fillEventParams$1$1$trackInfoMap$1 poiPublishExtension$fillEventParams$1$1$trackInfoMap$1 = new PoiPublishExtension$fillEventParams$1$1$trackInfoMap$1(this.$this_apply, null);
+            this.label = 1;
+            obj = BuildersKt.withContext(coroutineDispatcherCom_ss_android_ugc_aweme_lancet_DispatcherLancet_hookIO, poiPublishExtension$fillEventParams$1$1$trackInfoMap$1, this);
+            if (obj == coroutine_suspended) {
+                return coroutine_suspended;
+            }
+        }
+        this.this$0.LIZ((HashMap) obj);
+        return Unit.INSTANCE;
+    }
+}

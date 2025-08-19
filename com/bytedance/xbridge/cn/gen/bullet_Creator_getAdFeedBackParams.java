@@ -1,0 +1,12 @@
+package com.bytedance.xbridge.cn.gen;
+
+import X.C522500KUj;
+import com.bytedance.ies.bullet.core.kit.bridge.BridgeMethod;
+import com.bytedance.ies.bullet.core.model.context.ContextProviderFactory;
+
+/* loaded from: classes5.dex */
+public class bullet_Creator_getAdFeedBackParams {
+    public static BridgeMethod create(ContextProviderFactory contextProviderFactory) {
+        return new C522500KUj(contextProviderFactory);
+    }
+}

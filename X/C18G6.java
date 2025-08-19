@@ -1,0 +1,6 @@
+package X;
+
+/* renamed from: X.18G6, reason: invalid class name */
+/* loaded from: classes40.dex */
+public final class C18G6 {
+}

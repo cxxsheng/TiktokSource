@@ -1,0 +1,87 @@
+package com.ss.android.ugc.aweme.miniapp.views;
+
+import X.C0XNL;
+import android.content.Context;
+import android.content.res.TypedArray;
+import android.graphics.Canvas;
+import android.graphics.Path;
+import android.util.AttributeSet;
+import android.view.MotionEvent;
+import android.widget.RelativeLayout;
+import com.bytedance.android.replay.ReplayContext;
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import com.ss.android.ugc.aweme.R;
+import defpackage.v2;
+
+/* loaded from: classes12.dex */
+public class RoundedRelativeLayout extends RelativeLayout {
+    public Path mPath;
+    public int mRadius;
+
+    public boolean com_ss_android_ugc_aweme_miniapp_views_RoundedRelativeLayout__onTouchEvent$___twin___(MotionEvent motionEvent) {
+        return super.onTouchEvent(motionEvent);
+    }
+
+    @Override // android.view.View
+    public boolean onTouchEvent(MotionEvent motionEvent) {
+        return com_ss_android_ugc_aweme_miniapp_views_RoundedRelativeLayout_com_bytedance_android_replay_business_touch_TouchEventLancet_onTouchEvent(this, motionEvent);
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public void dispatchDraw(Canvas canvas) {
+        super.dispatchDraw(canvas);
+    }
+
+    public void setBorderRadius(int i) {
+        this.mRadius = i;
+        invalidate();
+    }
+
+    public RoundedRelativeLayout(Context context) {
+        this(context, null);
+    }
+
+    public RoundedRelativeLayout(Context context, AttributeSet attributeSet) {
+        this(context, attributeSet, 0);
+    }
+
+    private void setRadius(int i, int i2) {
+        if (this.mRadius > 0) {
+            setClipToOutline(true);
+            setOutlineProvider(new RoundedLayoutOutlineProvider(this.mRadius, i, i2));
+        }
+    }
+
+    public static boolean com_ss_android_ugc_aweme_miniapp_views_RoundedRelativeLayout_com_bytedance_android_replay_business_touch_TouchEventLancet_onTouchEvent(RoundedRelativeLayout roundedRelativeLayout, MotionEvent motionEvent) {
+        Boolean boolValueOf = Boolean.valueOf(roundedRelativeLayout.com_ss_android_ugc_aweme_miniapp_views_RoundedRelativeLayout__onTouchEvent$___twin___(motionEvent));
+        if (boolValueOf != null) {
+            boolean zBooleanValue = boolValueOf.booleanValue();
+            try {
+                if (ReplayContext.LJFF.LIZIZ && C0XNL.LIZLLL.LIZIZ()) {
+                    v2.LIZJ(zBooleanValue, motionEvent, roundedRelativeLayout);
+                    return zBooleanValue;
+                }
+            } catch (Exception e) {
+                CatcherTrace.reportThrowable(e, "c.s.a.u.aw.m.vie3.RoundedRelativeLayout", "com_ss_android_ugc_aweme_miniapp_views_RoundedRelativeLayout_com_bytedance_android_replay_business_touch_TouchEventLancet_onTouchEvent", "java/lang/Exception", ProfileManager.VERSION);
+            }
+            return zBooleanValue;
+        }
+        throw new NullPointerException("null cannot be cast to non-null type kotlin.Boolean");
+    }
+
+    public RoundedRelativeLayout(Context context, AttributeSet attributeSet, int i) {
+        super(context, attributeSet, i);
+        TypedArray typedArrayObtainStyledAttributes = context.getTheme().obtainStyledAttributes(attributeSet, new int[]{R.attr.rounded_radius}, i, 0);
+        if (typedArrayObtainStyledAttributes.hasValue(0)) {
+            this.mRadius = typedArrayObtainStyledAttributes.getDimensionPixelOffset(0, 0);
+        }
+        typedArrayObtainStyledAttributes.recycle();
+    }
+
+    @Override // android.view.View
+    public void onSizeChanged(int i, int i2, int i3, int i4) {
+        super.onSizeChanged(i, i2, i3, i4);
+        setRadius(i, i2);
+    }
+}

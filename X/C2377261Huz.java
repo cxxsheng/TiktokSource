@@ -1,0 +1,12 @@
+package X;
+
+import com.GlobalProxyLancet;
+import com.bytedance.ugc.glue.monitor.UGCMonitor;
+
+/* renamed from: X.1Huz, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes49.dex */
+public final class C2377261Huz {
+    public static C2377031Huc LIZ() {
+        return C2377101Huj.LIZ("makefile", C2377101Huj.LJIIIIZZ(UGCMonitor.EVENT_COMMENT, C2377101Huj.LJII(GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_PatternProtectLancet_compile("(^|[^\\\\])#(?:\\\\(?:\\r\\n|[\\s\\S])|[^\\\\\\r\\n])*"))), C2377101Huj.LJIIIIZZ("string", C2377101Huj.LJ(GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_PatternProtectLancet_compile("([\"'])(?:\\\\(?:\\r\\n|[\\s\\S])|(?!\\1)[^\\\\\\r\\n])*\\1"), false)), C2377101Huj.LJIIIIZZ("builtin", C2377101Huj.LIZLLL(GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_PatternProtectLancet_compile("\\.[A-Z][^:#=\\s]+(?=\\s*:(?!=))"))), C2377101Huj.LJIIIIZZ("symbol", C2377101Huj.LJI(GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_PatternProtectLancet_compile("^[^:=\\r\\n]+(?=\\s*:(?!=))", 8), false, false, null, C2377101Huj.LIZ("inside", C2377101Huj.LJIIIIZZ("variable", C2377101Huj.LIZLLL(GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_PatternProtectLancet_compile("\\$+(?:[^(){}:#=\\s]+|(?=[({]))")))))), C2377101Huj.LJIIIIZZ("variable", C2377101Huj.LIZLLL(GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_PatternProtectLancet_compile("\\$+(?:[^(){}:#=\\s]+|\\([@*%<^+?][DF]\\)|(?=[({]))"))), C2377101Huj.LJIIIIZZ("keyword", C2377101Huj.LIZLLL(GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_PatternProtectLancet_compile("-include\\b|\\b(?:define|else|endef|endif|export|ifn?def|ifn?eq|include|override|private|sinclude|undefine|unexport|vpath)\\b")), C2377101Huj.LJII(GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_PatternProtectLancet_compile("(\\()(?:addsuffix|abspath|and|basename|call|dir|error|eval|file|filter(?:-out)?|findstring|firstword|flavor|foreach|guile|if|info|join|lastword|load|notdir|or|origin|patsubst|realpath|shell|sort|strip|subst|suffix|value|warning|wildcard|word(?:s|list)?)(?=[ \\t])"))), C2377101Huj.LJIIIIZZ("operator", C2377101Huj.LIZLLL(GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_PatternProtectLancet_compile("(?:::|[?:+!])?=|[|@]"))), C2377101Huj.LJIIIIZZ("punctuation", C2377101Huj.LIZLLL(GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_PatternProtectLancet_compile("[:;(){}]"))));
+    }
+}

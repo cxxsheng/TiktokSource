@@ -1,0 +1,6 @@
+package X;
+
+/* renamed from: X.0YRs, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes15.dex */
+public abstract class AbstractC878530YRs<T> extends C0Z1K<T> {
+}

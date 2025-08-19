@@ -1,0 +1,41 @@
+package X;
+
+import io.reactivex.Completable;
+import io.reactivex.Flowable;
+import io.reactivex.Maybe;
+import io.reactivex.MaybeSource;
+import io.reactivex.Observable;
+import io.reactivex.ObservableSource;
+import io.reactivex.Single;
+import io.reactivex.SingleSource;
+import io.reactivex.android.schedulers.AndroidSchedulers;
+import io.reactivex.schedulers.Schedulers;
+
+/* renamed from: X.0aal, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes16.dex */
+public final class C945080aal<T> implements InterfaceC1631540sRx<T> {
+    @Override // X.InterfaceC1631300sRZ
+    public final Completable LIZ(Completable completable) {
+        return completable.subscribeOn(Schedulers.io()).observeOn(AndroidSchedulers.mainThread());
+    }
+
+    @Override // X.InterfaceC1632150sSw
+    public final Flowable LIZIZ(Flowable flowable) {
+        return flowable.subscribeOn(Schedulers.io()).observeOn(AndroidSchedulers.mainThread());
+    }
+
+    @Override // X.InterfaceC1632170sSy
+    public final MaybeSource<T> LIZJ(Maybe<T> maybe) {
+        return maybe.subscribeOn(Schedulers.io()).observeOn(AndroidSchedulers.mainThread());
+    }
+
+    @Override // io.reactivex.ObservableTransformer
+    public final ObservableSource<T> apply(Observable<T> observable) {
+        return observable.subscribeOn(Schedulers.io()).observeOn(AndroidSchedulers.mainThread());
+    }
+
+    @Override // io.reactivex.SingleTransformer
+    public final SingleSource<T> apply(Single<T> single) {
+        return single.subscribeOn(Schedulers.io()).observeOn(AndroidSchedulers.mainThread());
+    }
+}

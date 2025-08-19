@@ -1,0 +1,63 @@
+package com.ss.android.ugc.aweme.search.common.kiwifruit.viewmodel;
+
+import X.C0EYI;
+import androidx.core.view.MotionEventCompat;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.BaseContinuationImpl;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function2;
+import kotlinx.coroutines.CoroutineScope;
+import kotlinx.coroutines.flow.MutableSharedFlow;
+
+@DebugMetadata(c = "com.ss.android.ugc.aweme.search.common.kiwifruit.viewmodel.KiwiBehaviorStateHandlerImpl$setBehaviorState$1", f = "KiwiBehaviorStateHandler.kt", i = {}, l = {MotionEventCompat.AXIS_GENERIC_3}, m = "invokeSuspend", n = {}, s = {})
+/* loaded from: classes54.dex */
+public final class KiwiBehaviorStateHandlerImpl$setBehaviorState$1 extends SuspendLambda implements Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+    public final /* synthetic */ boolean $anim;
+    public final /* synthetic */ int $value;
+    public int label;
+    public final /* synthetic */ KiwiBehaviorStateHandlerImpl this$0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public KiwiBehaviorStateHandlerImpl$setBehaviorState$1(KiwiBehaviorStateHandlerImpl kiwiBehaviorStateHandlerImpl, int i, boolean z, Continuation<? super KiwiBehaviorStateHandlerImpl$setBehaviorState$1> continuation) {
+        super(2, continuation);
+        this.this$0 = kiwiBehaviorStateHandlerImpl;
+        this.$value = i;
+        this.$anim = z;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+        return new KiwiBehaviorStateHandlerImpl$setBehaviorState$1(this.this$0, this.$value, this.$anim, continuation);
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(CoroutineScope coroutineScope, Continuation<? super Unit> continuation) {
+        return ((BaseContinuationImpl) create(coroutineScope, continuation)).invokeSuspend(Unit.INSTANCE);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        Object coroutine_suspended = IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        int i = this.label;
+        if (i != 0) {
+            if (i == 1) {
+                ResultKt.throwOnFailure(obj);
+            } else {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+        } else {
+            ResultKt.throwOnFailure(obj);
+            MutableSharedFlow<C0EYI> mutableSharedFlow = this.this$0.LIZIZ;
+            C0EYI c0eyi = new C0EYI(this.$value, this.$anim);
+            this.label = 1;
+            if (mutableSharedFlow.emit(c0eyi, this) == coroutine_suspended) {
+                return coroutine_suspended;
+            }
+        }
+        return Unit.INSTANCE;
+    }
+}

@@ -1,0 +1,34 @@
+package X;
+
+import com.ss.android.ugc.aweme.closefriends.moment3.feed.model.aweme.FakeMomentAweme;
+import com.ss.android.ugc.aweme.feed.model.Aweme;
+import kotlin.jvm.internal.Intrinsics;
+
+/* renamed from: X.0mUh, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes24.dex */
+public final class C1402600mUh extends FakeMomentAweme implements InterfaceC1400690mRc {
+    public static final C1402600mUh LIZJ = new C1402600mUh();
+
+    @Override // com.ss.android.ugc.aweme.closefriends.moment3.feed.model.aweme.FakeMomentAweme
+    public final String LJJ() {
+        return "moment_status_STATUS_ERROR";
+    }
+
+    @Override // X.InterfaceC1400690mRc
+    public final Aweme LJII() {
+        return LJJIFFI();
+    }
+
+    @Override // X.InterfaceC1400690mRc
+    public final String LJIIJJI() {
+        return C1400680mRb.LIZ(this);
+    }
+
+    @Override // com.ss.android.ugc.aweme.closefriends.moment3.feed.model.aweme.FakeMomentAweme
+    public final void LJJI(Aweme aweme) {
+        Intrinsics.checkNotNullParameter(aweme, "aweme");
+        aweme.authorUserId = 0L;
+        aweme.cfItemType = -2;
+        aweme.setExtra("STATUS_ERROR");
+    }
+}

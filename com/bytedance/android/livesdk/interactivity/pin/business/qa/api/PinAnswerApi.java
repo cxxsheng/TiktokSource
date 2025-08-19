@@ -1,0 +1,18 @@
+package com.bytedance.android.livesdk.interactivity.pin.business.qa.api;
+
+import X.C1595230rVO;
+import X.C941030aUE;
+import com.bytedance.retrofit2.http.FieldMap;
+import com.bytedance.retrofit2.http.FormUrlEncoded;
+import com.bytedance.retrofit2.http.POST;
+import io.reactivex.Observable;
+import java.util.Map;
+
+/* loaded from: classes27.dex */
+public interface PinAnswerApi {
+    public static final C1595230rVO LIZ = C1595230rVO.LIZ;
+
+    @FormUrlEncoded
+    @POST("/webcast/room/highlight_answer/")
+    Observable<C941030aUE<AnswerHighlightResponseData>> pin(@FieldMap Map<String, String> map);
+}

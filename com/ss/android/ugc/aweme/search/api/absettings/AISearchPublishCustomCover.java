@@ -1,0 +1,12 @@
+package com.ss.android.ugc.aweme.search.api.absettings;
+
+import com.bytedance.ies.abmock.annotations.ABKey;
+import kotlin.Lazy;
+import kotlin.LazyKt__LazyJVMKt;
+import kotlin.jvm.internal.AFLambdaS324S0000000_26;
+
+@ABKey("ai_search_publish_custom_cover_enabled")
+/* loaded from: classes20.dex */
+public final class AISearchPublishCustomCover {
+    public static final Lazy LIZ = LazyKt__LazyJVMKt.lazy(AFLambdaS324S0000000_26.get$arr$(638));
+}

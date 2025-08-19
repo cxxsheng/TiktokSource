@@ -1,0 +1,131 @@
+package X;
+
+import Y.AObjectS332S0100000_43;
+import Y.AObjectS46S0000000_43;
+import com.bytedance.android.live.profit.lottery.ILotteryInfoFlexImpl;
+import com.xiaomi.mipush.sdk.MiPushMessage;
+import java.util.ArrayList;
+import kotlin.jvm.internal.Reflection;
+
+/* renamed from: X.17xG, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes39.dex */
+public final class C21238717xG {
+    public static final /* synthetic */ C21238717xG LIZ = new C21238717xG();
+    public static final C21247917yk LIZIZ;
+    public static final C21247917yk LIZJ;
+    public static final C21247917yk LIZLLL;
+    public static final C21247917yk LJ;
+    public static final C21247917yk LJFF;
+    public static final C21247917yk LJI;
+    public static final C21247917yk LJII;
+    public static final C21247917yk LJIIIIZZ;
+    public static final C21247917yk LJIIIZ;
+    public static final C21247917yk LJIIJ;
+    public static final C21247917yk LJIIJJI;
+    public static final C21247917yk LJIIL;
+    public static final C21247917yk LJIILIIL;
+    public static final C21247917yk LJIILJJIL;
+    public static final C21247917yk LJIILL;
+    public static final C21247917yk LJIILLIIL;
+    public static final C21247917yk LJIIZILJ;
+    public static final C21247917yk LJIJ;
+    public static final C21247917yk LJIJI;
+    public static final C21247917yk LJIJJ;
+    public static final C21247917yk LJIJJLI;
+    public static final C21247917yk LJIL;
+    public static final C21247917yk LJJ;
+    public static final C21247917yk LJJI;
+    public static final C21247917yk LJJIFFI;
+    public static final C21247917yk LJJII;
+    public static final C21247917yk LJJIII;
+    public static final C21247917yk LJJIIJ;
+    public static final C21247917yk LJJIIJZLJL;
+    public static final C21247917yk LJJIIZ;
+    public static final C21247917yk LJJIIZI;
+    public static final C21247917yk LJJIJ;
+    public static final C21247817yj LJJIJIIJI;
+
+    static {
+        C0A2Z c0a2z = C0A2Z.LIZJ;
+        C21247917yk c21247917yk = new C21247917yk("lottery_id", 1, c0a2z, null);
+        LIZIZ = c21247917yk;
+        C260330A2a c260330A2a = C260330A2a.LIZJ;
+        C21247917yk c21247917yk2 = new C21247917yk("owner_type", 4, c260330A2a, null);
+        LIZJ = c21247917yk2;
+        C21247917yk c21247917yk3 = new C21247917yk("room_id", 5, c0a2z, null);
+        LIZLLL = c21247917yk3;
+        C21247917yk c21247917yk4 = new C21247917yk("status", 6, c260330A2a, null);
+        LJ = c21247917yk4;
+        C21247917yk c21247917yk5 = new C21247917yk("prize_info", 7, new C21247617yh("webcast.data.LotteryPrize"), new AObjectS46S0000000_43(23));
+        LJFF = c21247917yk5;
+        C21247917yk c21247917yk6 = new C21247917yk("prize_count", 9, c0a2z, null);
+        LJI = c21247917yk6;
+        C21247917yk c21247917yk7 = new C21247917yk("lucky_count", 10, c0a2z, null);
+        LJII = c21247917yk7;
+        C21247917yk c21247917yk8 = new C21247917yk("count_down", 11, c0a2z, null);
+        LJIIIIZZ = c21247917yk8;
+        C21247917yk c21247917yk9 = new C21247917yk("start_time", 12, c0a2z, null);
+        LJIIIZ = c21247917yk9;
+        C21247917yk c21247917yk10 = new C21247917yk("draw_time", 13, c0a2z, null);
+        LJIIJ = c21247917yk10;
+        C260390A2g c260390A2g = C260390A2g.LIZJ;
+        C21247917yk c21247917yk11 = new C21247917yk(MiPushMessage.KEY_EXTRA, 14, c260390A2g, null);
+        LJIIJJI = c21247917yk11;
+        C21247917yk c21247917yk12 = new C21247917yk("real_lucky_count", 15, c0a2z, null);
+        LJIIL = c21247917yk12;
+        C21247917yk c21247917yk13 = new C21247917yk("total_grant_count", 16, c0a2z, null);
+        LJIILIIL = c21247917yk13;
+        C21247917yk c21247917yk14 = new C21247917yk("withdraw_count", 17, c0a2z, null);
+        LJIILJJIL = c21247917yk14;
+        C21247917yk c21247917yk15 = new C21247917yk("real_draw_time", 18, c0a2z, null);
+        LJIILL = c21247917yk15;
+        C21247917yk c21247917yk16 = new C21247917yk("current_time", 20, c0a2z, null);
+        LJIILLIIL = c21247917yk16;
+        C21247917yk c21247917yk17 = new C21247917yk("candidate_num", 21, c0a2z, null);
+        LJIIZILJ = c21247917yk17;
+        C21247917yk c21247917yk18 = new C21247917yk("lottery_id_str", 22, c260390A2g, null);
+        LJIJ = c21247917yk18;
+        C21247917yk c21247917yk19 = new C21247917yk("room_id_str", 23, c260390A2g, null);
+        LJIJI = c21247917yk19;
+        C21247917yk c21247917yk20 = new C21247917yk("owner_user_open_id", 5001, c260390A2g, null);
+        LJIJJ = c21247917yk20;
+        C21247917yk c21247917yk21 = new C21247917yk("anchor_open_id", 5000, c260390A2g, null);
+        LJIJJLI = c21247917yk21;
+        C21247917yk c21247917yk22 = new C21247917yk("conditions", 8, new C1607280rop(new C21247617yh("webcast.data.LotteryCondition")), new AObjectS46S0000000_43(24));
+        LJIL = c21247917yk22;
+        C21247917yk c21247917yk23 = new C21247917yk("owner_user_id", 2, c0a2z, null);
+        LJJ = c21247917yk23;
+        C21247917yk c21247917yk24 = new C21247917yk("anchor_id", 3, c0a2z, null);
+        LJJI = c21247917yk24;
+        C21247917yk c21247917yk25 = new C21247917yk("lucky_users", 19, new C1607280rop(new C21247617yh("webcast.data.LotteryLuckyUser")), new AObjectS46S0000000_43(25));
+        LJJIFFI = c21247917yk25;
+        C21247917yk c21247917yk26 = new C21247917yk("sec_anchor_id", 24, c260390A2g, null);
+        LJJII = c21247917yk26;
+        C21247917yk c21247917yk27 = new C21247917yk("sec_owner_user_id", 25, c260390A2g, null);
+        LJJIII = c21247917yk27;
+        C21247917yk c21247917yk28 = new C21247917yk("use_new_draw_interaction", 27, C260360A2d.LIZJ, null);
+        LJJIIJ = c21247917yk28;
+        C21247917yk c21247917yk29 = new C21247917yk("launch_task_id", 30, c260390A2g, null);
+        LJJIIJZLJL = c21247917yk29;
+        C21247917yk c21247917yk30 = new C21247917yk("index", 31, c260330A2a, null);
+        LJJIIZ = c21247917yk30;
+        C21247917yk c21247917yk31 = new C21247917yk("server_biz_data", 51, c260390A2g, null);
+        LJJIIZI = c21247917yk31;
+        C21247917yk c21247917yk32 = new C21247917yk("ui_config", 52, c260390A2g, null);
+        LJJIJ = c21247917yk32;
+        InterfaceC21252217zR[] interfaceC21252217zRArr = {c21247917yk3, c21247917yk25, c21247917yk15, c21247917yk29, c21247917yk31, c21247917yk, c21247917yk7, c21247917yk5, c21247917yk26, c21247917yk28, c21247917yk8, c21247917yk10, c21247917yk11, c21247917yk14, c21247917yk32, c21247917yk6, c21247917yk16, c21247917yk24, c21247917yk23, c21247917yk30, c21247917yk17, c21247917yk18, c21247917yk21, c21247917yk12, c21247917yk13, c21247917yk9, c21247917yk20, c21247917yk19, c21247917yk22, c21247917yk27, c21247917yk2, c21247917yk4};
+        AObjectS332S0100000_43 aObjectS332S0100000_43LIZIZ = C21247217yd.LIZIZ(Reflection.getOrCreateKotlinClass(ILotteryInfoFlexImpl.class));
+        C21247617yh c21247617yh = new C21247617yh("webcast.data.LotteryInfo");
+        ArrayList arrayList = new ArrayList();
+        ArrayList arrayList2 = new ArrayList();
+        int i = 0;
+        do {
+            InterfaceC21252217zR interfaceC21252217zR = interfaceC21252217zRArr[i];
+            if (interfaceC21252217zR instanceof C21247917yk) {
+                arrayList2.add(interfaceC21252217zR);
+            }
+            i++;
+        } while (i < 32);
+        LJJIJIIJI = new C21247817yj(ILotteryInfoFlexImpl.class, c21247617yh, arrayList, arrayList2, aObjectS332S0100000_43LIZIZ);
+    }
+}

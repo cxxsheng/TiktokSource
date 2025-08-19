@@ -1,0 +1,12 @@
+package com.ss.android.ugc.aweme.aigc;
+
+import com.bytedance.ies.abmock.annotations.ABKey;
+import kotlin.Lazy;
+import kotlin.LazyKt__LazyJVMKt;
+import kotlin.jvm.internal.AFLambdaS335S0000000_37;
+
+@ABKey("aigc_lora_shield_aigc_template")
+/* loaded from: classes32.dex */
+public final class AigcUgcLoraShieldAigcTemplate {
+    public static final Lazy LIZ = LazyKt__LazyJVMKt.lazy(AFLambdaS335S0000000_37.get$arr$(413));
+}

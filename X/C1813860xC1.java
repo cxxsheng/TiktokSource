@@ -1,0 +1,21 @@
+package X;
+
+import com.bytedance.android.xr.statemachine.RoomState;
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+
+/* renamed from: X.0xC1, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes31.dex */
+public /* synthetic */ class C1813860xC1 {
+    public static final /* synthetic */ int[] LIZ;
+
+    static {
+        int[] iArr = new int[RoomState.values().length];
+        try {
+            iArr[RoomState.ONTHECALL.ordinal()] = 1;
+        } catch (NoSuchFieldError e) {
+            CatcherTrace.reportThrowable(e, "c.b.a.x.bu.man.sec.XrSecurityMonitor$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        LIZ = iArr;
+    }
+}

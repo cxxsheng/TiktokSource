@@ -1,0 +1,9 @@
+package X;
+
+/* renamed from: X.0Ovu, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes8.dex */
+public interface InterfaceC639470Ovu {
+    C637690Ot2 getCameraECInfo();
+
+    void x2(int i);
+}

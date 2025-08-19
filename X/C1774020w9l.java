@@ -1,0 +1,16 @@
+package X;
+
+import android.graphics.PointF;
+
+/* renamed from: X.0w9l, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes30.dex */
+public final class C1774020w9l extends InterpolatorC1774000w9j {
+    public C1774020w9l() {
+        PointF pointF = this.LIZIZ;
+        pointF.x = 0.35f;
+        pointF.y = 0.0f;
+        PointF pointF2 = this.LIZJ;
+        pointF2.x = 0.25f;
+        pointF2.y = 1.0f;
+    }
+}

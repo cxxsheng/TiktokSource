@@ -1,0 +1,7 @@
+package X;
+
+/* renamed from: X.12mt, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes36.dex */
+public final class C19900412mt extends AbstractC19900512mu {
+    public static final C19900412mt LIZ = new C19900412mt();
+}

@@ -1,0 +1,31 @@
+package X;
+
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import com.ss.android.ugc.aweme.mvp.model.LiveDataWrapper;
+
+/* renamed from: X.0G6T, reason: invalid class name */
+/* loaded from: classes2.dex */
+public /* synthetic */ class C0G6T {
+    public static final /* synthetic */ int[] LIZ;
+
+    static {
+        int[] iArr = new int[LiveDataWrapper.STATUS.values().length];
+        try {
+            iArr[LiveDataWrapper.STATUS.LOADING.ordinal()] = 1;
+        } catch (NoSuchFieldError e) {
+            CatcherTrace.reportThrowable(e, "c.s.a.u.aw.st.v.in.sea.SearchStickerViewModel$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[LiveDataWrapper.STATUS.ERROR.ordinal()] = 2;
+        } catch (NoSuchFieldError e2) {
+            CatcherTrace.reportThrowable(e2, "c.s.a.u.aw.st.v.in.sea.SearchStickerViewModel$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[LiveDataWrapper.STATUS.SUCCESS.ordinal()] = 3;
+        } catch (NoSuchFieldError e3) {
+            CatcherTrace.reportThrowable(e3, "c.s.a.u.aw.st.v.in.sea.SearchStickerViewModel$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        LIZ = iArr;
+    }
+}

@@ -1,0 +1,56 @@
+package X;
+
+import com.GlobalProxyLancet;
+import com.bd.im.model.xr.XrMobEnterFrom;
+import com.bd.im.model.xr.XrMobEnterMethod;
+import com.bd.im.model.xr.XrMobParams;
+import com.bytedance.android.xrsdk.api.model.AwemeCallExtraParam;
+import com.bytedance.android.xrsdk.api.sdk.IXrtcSdkService;
+import com.bytedance.android.xrtc.proxy.XrtcSdkProxy;
+import com.bytedance.sdk.xbridge.cn.registry.core.IBDXBridgeContext;
+import com.bytedance.sdk.xbridge.cn.registry.core.model.idl.CompletionBlock;
+import com.bytedance.sdk.xbridge.cn.registry.core.model.idl.XBaseParamModel;
+import com.bytedance.sdk.xbridge.cn.registry.core.model.idl.XBaseResultModel;
+import java.util.LinkedHashMap;
+import java.util.Map;
+import kotlin.collections.MapsKt__MapsKt;
+import kotlin.jvm.internal.AFLambdaS326S0000000_28;
+import kotlin.jvm.internal.Intrinsics;
+import org.json.JSONObject;
+
+/* renamed from: X.0xXl, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes31.dex */
+public final class C1827340xXl extends AbstractC1827390xXq {
+    public static final Map<String, InterfaceC1827370xXo> d = new LinkedHashMap();
+
+    @Override // com.bytedance.sdk.xbridge.cn.registry.core.bridgeInterfaces.XCoreIDLBridgeMethod
+    public final void handle(IBDXBridgeContext bridgeContext, XBaseParamModel xBaseParamModel, CompletionBlock callback) {
+        InterfaceC1827370xXo params = (InterfaceC1827370xXo) xBaseParamModel;
+        Intrinsics.checkNotNullParameter(bridgeContext, "bridgeContext");
+        Intrinsics.checkNotNullParameter(params, "params");
+        Intrinsics.checkNotNullParameter(callback, "callback");
+        String strCom_ss_android_ugc_aweme_lancet_MemoryOptLancet_toString = GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_MemoryOptLancet_toString(params.toJSON());
+        Intrinsics.checkNotNullExpressionValue(strCom_ss_android_ugc_aweme_lancet_MemoryOptLancet_toString, "toString(...)");
+        C1827150xXS.LIZ("im.openKefuCallPage", strCom_ss_android_ugc_aweme_lancet_MemoryOptLancet_toString);
+        IXrtcSdkService iXrtcSdkServiceLJ = XrtcSdkProxy.LJ();
+        if (iXrtcSdkServiceLJ != null) {
+            String imSchema = params.getImSchema();
+            String numpadSchema = params.getNumpadSchema();
+            String businessExtra = params.getBusinessExtra();
+            iXrtcSdkServiceLJ.LJJJJ(null, null, 1, 1, new AwemeCallExtraParam(null, null, null, "kefu", null, null, 1, 0, null, null, null, false, null, false, null, null, 1001, new AwemeCallExtraParam.CustomerCallParams(imSchema, params.getCallPageSchema(), true, businessExtra, params.getUuid(), params.getDefaultIconUrl(), numpadSchema), true, null, 0, null, 0, false, false, null, null, null, null, null, new XrMobParams(XrMobEnterFrom.KEFU.getValue(), XrMobEnterMethod.KEFU.getValue(), null, null)), AFLambdaS326S0000000_28.get$arr$(19));
+        }
+        d.put(params.getUuid(), params);
+        C1827150xXS.LIZIZ("im.openKefuCallPage", "result: true");
+        CompletionBlock.DefaultImpls.onSuccess$default(callback, new XBaseResultModel() { // from class: X.01pd
+            @Override // com.bytedance.sdk.xbridge.cn.registry.core.model.idl.XBaseModel
+            public final Map<String, Object> convert() {
+                return MapsKt__MapsKt.emptyMap();
+            }
+
+            @Override // com.bytedance.sdk.xbridge.cn.registry.core.model.idl.XBaseModel
+            public final JSONObject toJSON() {
+                return new JSONObject();
+            }
+        }, null, 2, null);
+    }
+}

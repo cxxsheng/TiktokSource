@@ -1,0 +1,7 @@
+package X;
+
+/* renamed from: X.0yQJ, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes31.dex */
+public final class C1861160yQJ extends AbstractC1860840yPn {
+    public static final C1861160yQJ LIZ = new C1861160yQJ();
+}

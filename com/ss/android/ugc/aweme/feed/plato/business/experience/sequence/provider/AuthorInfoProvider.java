@@ -1,0 +1,39 @@
+package com.ss.android.ugc.aweme.feed.plato.business.experience.sequence.provider;
+
+import X.C030H;
+import X.C036U;
+import X.C809502zC;
+import com.ss.android.ugc.aweme.feed.model.Aweme;
+import com.ss.android.ugc.aweme.feed.service.ISequenceItemProviderService;
+import com.ss.android.ugc.aweme.profile.model.User;
+import java.util.Collection;
+import kotlin.TuplesKt;
+import kotlin.jvm.internal.Intrinsics;
+
+/* loaded from: classes12.dex */
+public final class AuthorInfoProvider implements ISequenceItemProviderService {
+    public static AuthorInfoProvider LIZIZ() {
+        return new AuthorInfoProvider();
+    }
+
+    @Override // com.ss.android.ugc.aweme.feed.service.ISequenceItemProviderService
+    public final Collection<C809502zC> LIZ() {
+        return C030H.LIZ(TuplesKt.to("social_status", new C036U() { // from class: X.02z7
+            @Override // X.C036U
+            public final Object LIZ(Object obj, Object obj2) {
+                return obj2 != null ? obj2 : obj;
+            }
+
+            @Override // X.C036U
+            public final Object LIZIZ(Aweme aweme, String tab) {
+                Intrinsics.checkNotNullParameter(tab, "tab");
+                Intrinsics.checkNotNullParameter(aweme, "aweme");
+                User author = aweme.getAuthor();
+                if (author != null) {
+                    return Integer.valueOf(author.getFollowStatus());
+                }
+                return null;
+            }
+        }));
+    }
+}

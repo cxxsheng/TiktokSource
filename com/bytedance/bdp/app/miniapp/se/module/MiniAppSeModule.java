@@ -1,0 +1,277 @@
+package com.bytedance.bdp.app.miniapp.se.module;
+
+import X.C0JB4;
+import X.C0JIV;
+import X.C0JJ5;
+import X.C0JJC;
+import X.C0JJF;
+import X.C0JJI;
+import X.C0JJP;
+import X.C0JN7;
+import X.C0JTF;
+import X.C0JUT;
+import X.C1793460wf7;
+import X.C1795080whj;
+import X.C1796870wkc;
+import X.C1800340wqD;
+import X.C1800400wqJ;
+import X.C1800450wqO;
+import X.C1800560wqZ;
+import X.C1800970wrE;
+import X.C1801110wrS;
+import X.C1801920wsl;
+import X.C1802940wuP;
+import X.C1802950wuQ;
+import X.C1802960wuR;
+import X.C1807280x1P;
+import X.C1807290x1Q;
+import X.C1807800x2F;
+import X.C1807820x2H;
+import X.C1810470x6Y;
+import X.C2225751BxC;
+import X.C2225831BxK;
+import X.C2225871BxO;
+import X.C2225911BxS;
+import X.C2225951BxW;
+import X.C2229051C6a;
+import X.C2300281Eu7;
+import X.C2300291Eu8;
+import X.C478650Ij6;
+import X.C478930IjY;
+import X.C485230Iti;
+import X.C487520IxP;
+import X.C487580IxV;
+import X.C487610IxY;
+import X.C487700Ixh;
+import X.C487810Ixs;
+import X.C488590Iz8;
+import X.C488870Iza;
+import X.C489450J1g;
+import X.C489460J1h;
+import X.C490720J6d;
+import X.C490730J6e;
+import X.C490740J6f;
+import X.C490800J6l;
+import X.C491710J9y;
+import X.C492480JCx;
+import X.C493720JHr;
+import X.C493950JIo;
+import X.C493990JIs;
+import X.C495070JMw;
+import X.C496890JTw;
+import com.GlobalProxyLancet;
+import com.bytedance.bdp.app.miniapp.se.account.AccountServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.account.MiniAppPlatformServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.account.UserInfoManager;
+import com.bytedance.bdp.app.miniapp.se.business.aweme.AwemeAbilityServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.business.aweme.AwemeServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.business.calendar.CalendarServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.business.cloud.LiteCloudServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.business.host.HostRelatedServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.business.host.HostServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.business.pay.PayServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.business.phonenumber.PhoneNumberServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.business.preference.SePreferenceServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.business.share.ShareServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.business.subscribe.MiniAppSubscribeServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.business.ui.InteractionBarServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.contextservice.auth.AuthContextService;
+import com.bytedance.bdp.app.miniapp.se.contextservice.live.LiveContextService;
+import com.bytedance.bdp.app.miniapp.se.contextservice.video.VideoContextService;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.account.GetIdentityInfoApiHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.cloud.CallContainerApiHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.cloud.CloudDownloadFileApiHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.cloud.CloudUploadFileApiHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.cloud.CreateCloudSocketTaskSyncApiHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.cloud.CreateInnerGatewayRequestApiHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.im.AuthorizePrivateMessageApiHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.innerability.IndustryUniversalCallApiHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.innerability.InnerCheckFollowAwemeStateApiHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.innerability.InnerFollowAwemeUserApiHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.live.LiveMountApiHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.open.aweme.CheckFollowAwemeStateApiHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.open.aweme.FollowAwemeUserApiHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.open.aweme.OpenAwemeUserProfileApiHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.open.follow.ApiCheckFollowStateHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.pay.RequestSchemaPaymentApiHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.pay.RequestWXH5PaymentApiHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.security.ApiCheckSensitiveWordHandler;
+import com.bytedance.bdp.app.miniapp.se.cpapi.handler.security.ApiControlStrategyDataChangeHandler;
+import com.bytedance.bdp.app.miniapp.se.customer.service.CustomerServiceManager;
+import com.bytedance.bdp.app.miniapp.se.easteregg.EasterEggServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.facialverify.FacialVerifyServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.favorite.FavoriteGuideWidgetServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.favorite.FavoriteServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.favorite.FavoriteUtils;
+import com.bytedance.bdp.app.miniapp.se.feedback.FeedbackLogHandler;
+import com.bytedance.bdp.app.miniapp.se.feedback.FeedbackServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.feedback.FeedbackUploadHandler;
+import com.bytedance.bdp.app.miniapp.se.follow.FollowServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.game.MGDataManager;
+import com.bytedance.bdp.app.miniapp.se.game.MGUtil;
+import com.bytedance.bdp.app.miniapp.se.game.MoreGameManager;
+import com.bytedance.bdp.app.miniapp.se.game.MoreGameNavigationServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.permission.JointAuthorizeServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.permission.UserPrivacyAgreementServiceImpl;
+import com.bytedance.bdp.app.miniapp.se.subscribe.service.SubscribeMessageService;
+import com.bytedance.bdp.appbase.context.module.AppBaseCpApiModule;
+import com.bytedance.bdp.appbase.context.service.base.AbsContextServiceFetcher;
+import com.bytedance.bdp.appbase.cpapi.contextservice.base.IApiHandlerFetcher;
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import kotlin.Lazy;
+import kotlin.LazyKt__LazyJVMKt;
+import kotlin.LazyThreadSafetyMode;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.AFLambdaS307S0000000_11;
+
+/* loaded from: classes4.dex */
+public final class MiniAppSeModule extends AppBaseCpApiModule {
+    public final Lazy LIZ;
+    public final Lazy LIZIZ;
+
+    @Override // com.bytedance.bdp.appbase.context.module.AppBaseCpApiModule
+    public final IApiHandlerFetcher getApiHandlerFetcher() {
+        return (C2300281Eu7) this.LIZIZ.getValue();
+    }
+
+    @Override // com.bytedance.bdp.appbase.context.module.AppBaseModule
+    public final AbsContextServiceFetcher getContextServiceFetcher() {
+        return (AbsContextServiceFetcher) this.LIZ.getValue();
+    }
+
+    public MiniAppSeModule() {
+        LazyThreadSafetyMode lazyThreadSafetyMode = LazyThreadSafetyMode.SYNCHRONIZED;
+        this.LIZ = LazyKt__LazyJVMKt.lazy(lazyThreadSafetyMode, (Function0) AFLambdaS307S0000000_11.get$arr$(172));
+        this.LIZIZ = LazyKt__LazyJVMKt.lazy(lazyThreadSafetyMode, (Function0) AFLambdaS307S0000000_11.get$arr$(171));
+    }
+
+    @Override // com.bytedance.bdp.appbase.context.module.AppBaseModule
+    public final void preloadClass() {
+        int i = C0JB4.LIZ;
+        try {
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(AccountServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(MiniAppPlatformServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(UserInfoManager.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(AwemeAbilityServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(AwemeServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(CalendarServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(LiteCloudServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(HostRelatedServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(HostServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(PhoneNumberServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(SePreferenceServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(ShareServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(MiniAppSubscribeServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(InteractionBarServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(AuthContextService.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(LiveContextService.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(VideoContextService.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(EasterEggServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(FacialVerifyServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(FavoriteServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(FeedbackServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(FollowServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(MGDataManager.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(MoreGameNavigationServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(JointAuthorizeServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(UserPrivacyAgreementServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(SubscribeMessageService.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(PayServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(FavoriteUtils.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(FavoriteGuideWidgetServiceImpl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(MGUtil.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(MoreGameManager.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(FeedbackUploadHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(FeedbackLogHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(CustomerServiceManager.class.getName());
+        } catch (Throwable th) {
+            CatcherTrace.reportThrowable(th, "c.b.bd.app.con5.se.apt.min59.fet.min88", "precla", "java/lang/Throwable", ProfileManager.VERSION);
+            GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ThrowableLancet_thrPrintStackTrace(th);
+        }
+        try {
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C493720JHr.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C493720JHr.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1807290x1Q.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1807280x1P.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1807290x1Q.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(CheckFollowAwemeStateApiHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(OpenAwemeUserProfileApiHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(FollowAwemeUserApiHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C0JJC.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1800560wqZ.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C478930IjY.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C493950JIo.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1800970wrE.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(GetIdentityInfoApiHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C492480JCx.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C487520IxP.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C490730J6e.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C487700Ixh.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C490720J6d.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C490740J6f.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1795080whj.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C485230Iti.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C485230Iti.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C487580IxV.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C487610IxY.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(ApiCheckFollowStateHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C0JJ5.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C488870Iza.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C0JN7.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C0JJF.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1810470x6Y.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C0JJP.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C493990JIs.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C496890JTw.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C478650Ij6.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C0JUT.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C487810Ixs.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(AuthorizePrivateMessageApiHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C0JIV.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1801920wsl.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1802940wuP.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1802950wuQ.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1802960wuR.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1793460wf7.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1800400wqJ.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1800340wqD.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1800450wqO.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(ApiControlStrategyDataChangeHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(ApiCheckSensitiveWordHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C2225751BxC.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C0JJI.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(InnerFollowAwemeUserApiHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(IndustryUniversalCallApiHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C491710J9y.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(InnerCheckFollowAwemeStateApiHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1801110wrS.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C490800J6l.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C488590Iz8.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(CallContainerApiHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(CreateCloudSocketTaskSyncApiHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C2229051C6a.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(CloudUploadFileApiHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(CloudDownloadFileApiHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(CreateInnerGatewayRequestApiHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C489460J1h.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C489450J1g.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C495070JMw.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1807800x2F.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1807820x2H.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C0JTF.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(RequestWXH5PaymentApiHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C2300291Eu8.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(RequestSchemaPaymentApiHandler.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C2225951BxW.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C2225871BxO.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C2225911BxS.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C2225831BxK.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(C1796870wkc.class.getName());
+            GlobalProxyLancet.com_ss_android_ugc_aweme_plugin_lancet_MiraReflectLancet_forName(LiveMountApiHandler.class.getName());
+        } catch (Throwable th2) {
+            CatcherTrace.reportThrowable(th2, "c.b.bd.cp.apt.api.min59.fet.min110", "precla", "java/lang/Throwable", ProfileManager.VERSION);
+            GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ThrowableLancet_thrPrintStackTrace(th2);
+        }
+    }
+}

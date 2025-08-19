@@ -1,0 +1,9 @@
+package X;
+
+import com.ss.android.ugc.aweme.goldbooster_api.entrance.EntranceComponents;
+
+/* renamed from: X.0flE, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes19.dex */
+public interface InterfaceC1143770flE {
+    boolean LIZ(EntranceComponents entranceComponents);
+}

@@ -1,0 +1,90 @@
+package com.bytedance.bdauditsdkbase.keepalive;
+
+import X.C438760H2h;
+import android.content.Context;
+import android.content.Intent;
+import android.os.IBinder;
+import com.GlobalProxyLancet;
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.helios.statichook.lifecycle.ServiceLifecycleHook;
+import com.bytedance.ies.ugc.appcontext.AppMonitor;
+import com.bytedance.memoryx.StringBuilderCache;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import com.ss.android.agilelogger.ALog;
+import com.ss.android.message.NotifyService;
+import com.ss.android.ugc.aweme.compliance.business.ComplianceBusinessServiceImpl;
+import com.ss.android.ugc.aweme.lancet.JatoBoostLancet;
+import com.ss.android.ugc.aweme.video.experiment.PlayerJatoHelper;
+import com.ss.android.ugc.bytex.async.stack.broken_chain.CallbackRunnable;
+import java.util.concurrent.ExecutionException;
+import java.util.concurrent.Future;
+
+/* loaded from: classes3.dex */
+public class MainProcessNotifyService extends NotifyService {
+    public static Future<?> a;
+
+    @Override // com.ss.android.message.NotifyService, android.app.Service
+    public final void onCreate() {
+        a = C438760H2h.LIZIZ().LIZJ().submit(new Runnable() { // from class: X.0H9n
+            public CallbackRunnable _d_p;
+
+            @Override // java.lang.Runnable
+            public final void run() {
+                super/*com.ss.android.message.NotifyService*/.onCreate();
+            }
+        });
+    }
+
+    @Override // com.ss.android.message.NotifyService, android.app.Service, android.content.ContextWrapper
+    public final void attachBaseContext(Context context) {
+        if (!AppMonitor.INSTANCE.isAppBackground() && JatoBoostLancet.isEnable("serviceAttachBaseContext")) {
+            PlayerJatoHelper.onStartService();
+        }
+        super.attachBaseContext(context);
+    }
+
+    @Override // com.ss.android.message.NotifyService, android.app.Service
+    public final IBinder onBind(Intent intent) throws ExecutionException, InterruptedException {
+        try {
+            a.get();
+        } catch (InterruptedException e) {
+            CatcherTrace.reportThrowable(e, "c.b.bda.kee.MainProcessNotifyService", "obi", "java/lang/InterruptedException", ProfileManager.VERSION);
+            GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ThrowableLancet_thrPrintStackTrace(e);
+        } catch (ExecutionException e2) {
+            CatcherTrace.reportThrowable(e2, "c.b.bda.kee.MainProcessNotifyService", "obi", "java/util/concurrent/ExecutionException", ProfileManager.VERSION);
+            GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ThrowableLancet_thrPrintStackTrace(e2);
+        }
+        super.onBind(intent);
+        return null;
+    }
+
+    @Override // android.app.Service
+    public final void onStart(Intent intent, int i) {
+        super.onStart(intent, i);
+    }
+
+    @Override // com.ss.android.message.NotifyService, android.app.Service
+    public final int onStartCommand(final Intent intent, final int i, final int i2) {
+        ServiceLifecycleHook.onStartCommand(this, intent, i, i2);
+        C438760H2h.LIZIZ().LIZJ().execute(new Runnable() { // from class: X.0H9m
+            public CallbackRunnable _d_p;
+
+            @Override // java.lang.Runnable
+            public final void run() {
+                super/*com.ss.android.message.NotifyService*/.onStartCommand(intent, i, i2);
+            }
+        });
+        if (ComplianceBusinessServiceImpl.LIZ().isNeedHookService(getClass().getName())) {
+            StringBuilder sb = StringBuilderCache.get();
+            sb.append(getClass().getName());
+            sb.append("： hook onStartCommand, return START_NOT_STICKY");
+            ALog.i("KeepAliveLancet", StringBuilderCache.release(sb));
+            return 2;
+        }
+        StringBuilder sb2 = StringBuilderCache.get();
+        sb2.append(getClass().getName());
+        sb2.append("： didn't hook onStartCommand");
+        ALog.i("KeepAliveLancet", StringBuilderCache.release(sb2));
+        return 2;
+    }
+}

@@ -1,0 +1,46 @@
+package com.squareup.okhttp;
+
+import com.bytedance.memoryx.StringBuilderCache;
+import java.io.IOException;
+
+/* loaded from: classes41.dex */
+public enum Protocol {
+    HTTP_1_0("http/1.0"),
+    HTTP_1_1("http/1.1"),
+    SPDY_3("spdy/3.1"),
+    HTTP_2("h2");
+
+    public final String protocol;
+
+    @Override // java.lang.Enum
+    public String toString() {
+        return this.protocol;
+    }
+
+    public static Protocol get(String str) throws IOException {
+        Protocol protocol = HTTP_1_0;
+        if (str.equals(protocol.protocol)) {
+            return protocol;
+        }
+        Protocol protocol2 = HTTP_1_1;
+        if (str.equals(protocol2.protocol)) {
+            return protocol2;
+        }
+        Protocol protocol3 = HTTP_2;
+        if (str.equals(protocol3.protocol)) {
+            return protocol3;
+        }
+        Protocol protocol4 = SPDY_3;
+        if (str.equals(protocol4.protocol)) {
+            return protocol4;
+        }
+        StringBuilder sb = StringBuilderCache.get();
+        sb.append("Unexpected protocol: ");
+        sb.append(str);
+        throw new IOException(StringBuilderCache.release(sb));
+    }
+
+    Protocol(String str) {
+        this.protocol = str;
+    }
+}

@@ -1,0 +1,33 @@
+package com.ss.android.ugc.aweme.forward.editdialog.quick;
+
+import X.C1D5N;
+import X.C1D69;
+import X.C1D6T;
+import com.bytedance.ies.abmock.SettingsManager;
+import com.bytedance.ies.beat.api.BeatId;
+import com.bytedance.ies.beat.core.AbsBeat;
+import com.bytedance.ies.beat.core.RuleFactoryKt;
+import kotlin.Lazy;
+import kotlin.jvm.internal.AFLambdaS407S0000000_48;
+
+@BeatId("quick_share_popover_rule")
+/* loaded from: classes44.dex */
+public final class QuickShareBubbleBeats extends AbsBeat {
+    public static final QuickShareBubbleBeats LJ;
+    public static final Lazy LJFF;
+
+    public QuickShareBubbleBeats() {
+        super(C1D6T.LIZ(true));
+    }
+
+    @Override // com.bytedance.ies.beat.core.AbsBeat
+    public final C1D69 LIZ() {
+        return (C1D69) LJFF.getValue();
+    }
+
+    static {
+        QuickShareBubbleBeats quickShareBubbleBeats = new QuickShareBubbleBeats();
+        LJ = quickShareBubbleBeats;
+        LJFF = RuleFactoryKt.LIZ(quickShareBubbleBeats, "r1", new C1D5N(SettingsManager.getInstance().getIntValue("quick_share_popover_count", 1)), AFLambdaS407S0000000_48.get$arr$(58));
+    }
+}

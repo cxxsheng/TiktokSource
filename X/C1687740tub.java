@@ -1,0 +1,29 @@
+package X;
+
+import android.widget.TextView;
+import com.ss.android.ugc.aweme.feed.model.Aweme;
+import com.ss.android.ugc.aweme.jingxuan.core.experiment.JXHomePageC2UIExp;
+import com.ss.android.ugc.aweme.ml.video.channel.utils.CardUIUtilsKt;
+import kotlin.jvm.internal.Intrinsics;
+
+/* renamed from: X.0tub, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes28.dex */
+public class C1687740tub implements InterfaceC1687770tue {
+    @Override // X.InterfaceC1687770tue
+    public final Float LIZ() {
+        C2335201GMh c2335201GMhLIZIZ;
+        Integer numLIZIZ;
+        C2335241GMl c2335241GMlLIZIZ = JXHomePageC2UIExp.LIZIZ();
+        if (c2335241GMlLIZIZ != null && (c2335201GMhLIZIZ = c2335241GMlLIZIZ.LIZIZ()) != null && (numLIZIZ = c2335201GMhLIZIZ.LIZIZ()) != null) {
+            return Float.valueOf(numLIZIZ.intValue());
+        }
+        return null;
+    }
+
+    @Override // X.InterfaceC1687770tue
+    public void LIZIZ(Aweme aweme, TextView textView) {
+        Intrinsics.checkNotNullParameter(aweme, "aweme");
+        Intrinsics.checkNotNullParameter(textView, "textView");
+        textView.setText(CardUIUtilsKt.LJIIIIZZ(aweme));
+    }
+}

@@ -1,0 +1,30 @@
+package org.android.spdy;
+
+/* loaded from: classes3.dex */
+public class SpdyErrorException extends RuntimeException {
+    public static final long serialVersionUID = 4422888579699220045L;
+    public int error;
+
+    public int SpdyErrorGetCode() {
+        return this.error;
+    }
+
+    public SpdyErrorException(int i) {
+        this.error = i;
+    }
+
+    public SpdyErrorException(String str, int i) {
+        super(str);
+        this.error = i;
+    }
+
+    public SpdyErrorException(Throwable th, int i) {
+        super(th);
+        this.error = i;
+    }
+
+    public SpdyErrorException(String str, Throwable th, int i) {
+        super(str, th);
+        this.error = i;
+    }
+}

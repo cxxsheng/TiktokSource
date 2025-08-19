@@ -1,0 +1,51 @@
+package X;
+
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import com.ss.android.ugc.aweme.familiar.tab.framework.common.SocialTabStatus;
+
+/* renamed from: X.1D16, reason: invalid class name */
+/* loaded from: classes44.dex */
+public /* synthetic */ class C1D16 {
+    public static final /* synthetic */ int[] LIZ;
+
+    static {
+        int[] iArr = new int[SocialTabStatus.values().length];
+        try {
+            iArr[SocialTabStatus.LOADING.ordinal()] = 1;
+        } catch (NoSuchFieldError e) {
+            CatcherTrace.reportThrowable(e, "c.s.a.u.aw.sto6.ui.StoryTabSocialTabStatus$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[SocialTabStatus.EMPTY.ordinal()] = 2;
+        } catch (NoSuchFieldError e2) {
+            CatcherTrace.reportThrowable(e2, "c.s.a.u.aw.sto6.ui.StoryTabSocialTabStatus$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[SocialTabStatus.ERROR.ordinal()] = 3;
+        } catch (NoSuchFieldError e3) {
+            CatcherTrace.reportThrowable(e3, "c.s.a.u.aw.sto6.ui.StoryTabSocialTabStatus$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[SocialTabStatus.CUSTOM_STATUS.ordinal()] = 4;
+        } catch (NoSuchFieldError e4) {
+            CatcherTrace.reportThrowable(e4, "c.s.a.u.aw.sto6.ui.StoryTabSocialTabStatus$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[SocialTabStatus.NORMAL.ordinal()] = 5;
+        } catch (NoSuchFieldError e5) {
+            CatcherTrace.reportThrowable(e5, "c.s.a.u.aw.sto6.ui.StoryTabSocialTabStatus$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[SocialTabStatus.NONE.ordinal()] = 6;
+        } catch (NoSuchFieldError e6) {
+            CatcherTrace.reportThrowable(e6, "c.s.a.u.aw.sto6.ui.StoryTabSocialTabStatus$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[SocialTabStatus.CUSTOM_STATUS2.ordinal()] = 7;
+        } catch (NoSuchFieldError e7) {
+            CatcherTrace.reportThrowable(e7, "c.s.a.u.aw.sto6.ui.StoryTabSocialTabStatus$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        LIZ = iArr;
+    }
+}

@@ -1,0 +1,49 @@
+package Y;
+
+import io.reactivex.functions.Function;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.Intrinsics;
+
+/* loaded from: classes18.dex */
+public class AFunctionS457S0100000_24 implements Function {
+    public final int $t;
+    public Object l0;
+
+    public static final /* synthetic */ Object apply$0(AFunctionS457S0100000_24 aFunctionS457S0100000_24, Object obj) {
+        return ((Function1) aFunctionS457S0100000_24.l0).invoke(obj);
+    }
+
+    public static final /* synthetic */ Object apply$1(AFunctionS457S0100000_24 aFunctionS457S0100000_24, Object obj) {
+        return ((Function1) aFunctionS457S0100000_24.l0).invoke(obj);
+    }
+
+    public static final /* synthetic */ Object apply$2(AFunctionS457S0100000_24 aFunctionS457S0100000_24, Object obj) {
+        return ((Function1) aFunctionS457S0100000_24.l0).invoke(obj);
+    }
+
+    public static final /* synthetic */ Object apply$3(AFunctionS457S0100000_24 aFunctionS457S0100000_24, Object obj) {
+        return ((Function1) aFunctionS457S0100000_24.l0).invoke(obj);
+    }
+
+    @Override // io.reactivex.functions.Function
+    public final /* synthetic */ Object apply(Object obj) {
+        switch (this.$t) {
+            case 0:
+                return apply$0(this, obj);
+            case 1:
+                return apply$1(this, obj);
+            case 2:
+                return apply$2(this, obj);
+            case 3:
+                return apply$3(this, obj);
+            default:
+                return null;
+        }
+    }
+
+    public AFunctionS457S0100000_24(Function1 function, int i) {
+        this.$t = i;
+        Intrinsics.checkNotNullParameter(function, "function");
+        this.l0 = function;
+    }
+}

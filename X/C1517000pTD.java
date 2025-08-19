@@ -1,0 +1,46 @@
+package X;
+
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import com.bytedance.vmsdk.jsbridge.utils.ReadableType;
+
+/* renamed from: X.0pTD, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes26.dex */
+public /* synthetic */ class C1517000pTD {
+    public static final /* synthetic */ int[] LIZ;
+
+    static {
+        int[] iArr = new int[ReadableType.values().length];
+        try {
+            iArr[ReadableType.String.ordinal()] = 1;
+        } catch (NoSuchFieldError e) {
+            CatcherTrace.reportThrowable(e, "c.b.a.ann1.wo.WorkerConvertUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[ReadableType.Number.ordinal()] = 2;
+        } catch (NoSuchFieldError e2) {
+            CatcherTrace.reportThrowable(e2, "c.b.a.ann1.wo.WorkerConvertUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[ReadableType.Boolean.ordinal()] = 3;
+        } catch (NoSuchFieldError e3) {
+            CatcherTrace.reportThrowable(e3, "c.b.a.ann1.wo.WorkerConvertUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[ReadableType.Map.ordinal()] = 4;
+        } catch (NoSuchFieldError e4) {
+            CatcherTrace.reportThrowable(e4, "c.b.a.ann1.wo.WorkerConvertUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[ReadableType.Array.ordinal()] = 5;
+        } catch (NoSuchFieldError e5) {
+            CatcherTrace.reportThrowable(e5, "c.b.a.ann1.wo.WorkerConvertUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        try {
+            iArr[ReadableType.Null.ordinal()] = 6;
+        } catch (NoSuchFieldError e6) {
+            CatcherTrace.reportThrowable(e6, "c.b.a.ann1.wo.WorkerConvertUtils$WhenMappings", "<clinit>", "java/lang/NoSuchFieldError", ProfileManager.VERSION);
+        }
+        LIZ = iArr;
+    }
+}

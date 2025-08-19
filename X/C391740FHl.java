@@ -1,0 +1,40 @@
+package X;
+
+import com.ss.android.ugc.bytex.kt_intermediate.lib.CheckNpe;
+import java.util.Objects;
+
+/* renamed from: X.0FHl, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes54.dex */
+public final class C391740FHl {
+    public final InterfaceC391670FHe LIZ;
+    public final int LIZIZ;
+    public final int LIZJ;
+
+    public final Object[] LIZ() {
+        return new Object[]{this.LIZ, Integer.valueOf(this.LIZIZ), Integer.valueOf(this.LIZJ)};
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj instanceof C391740FHl) {
+            return CheckNpe.checkEqual(((C391740FHl) obj).LIZ(), LIZ());
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return Objects.hash(LIZ());
+    }
+
+    public final String toString() {
+        return CheckNpe.toStringFormat("ParagraphIntrinsicInfo:%s,%s,%s", LIZ());
+    }
+
+    public C391740FHl(C0FIU c0fiu, int i, int i2) {
+        this.LIZ = c0fiu;
+        this.LIZIZ = i;
+        this.LIZJ = i2;
+    }
+}

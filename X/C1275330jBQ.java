@@ -1,0 +1,7 @@
+package X;
+
+/* renamed from: X.0jBQ, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes21.dex */
+public final class C1275330jBQ {
+    public static final String[] LIZ = {"enable_search_entrace_degrade", "enable_ug_festival", "enable_adcoin_degrade", "enable_yellowpoint_mob_degrade", "enable_teen_dialog_degrade", "enable_tab_redpoint_degrade", "enable_clean_mode_degrade", "enable_bottom_action_degrade", "enable_feed_anchor_degrade", "enable_bottom_bar_degrade", "enable_bottom_comment_degrade", "enable_bootfinish_opt_low_device_degrade", "enable_bootfinish_opt_remove_degrade", "enable_bootfinish_opt_replace_degrade", "enable_music_widget_anim_degrade", "enable_live_widget_anim_degrade", "enable_share_widget_anim_degrade", "enable_feed_stickers_degrade", "enable_publish_icon_degrade", "enable_close_live_status_degrade", "enable_poi_card_degrade", "enable_spot_mask_degrade", "enable_vision_search_degrade", "enable_music_creation_guide_degrade", "enable_xground_degrade", "enable_post_time_degrade", "enable_ug_launcher_toast_degrade", "enable_follow_circle_guide_degrade", "enable_push_params_manager_degrade", "enable_report_exam_pass_degrade", "enable_scan_to_notice_degrade", "enable_mainpage_corner_view_degrade", "enable_ab_complete_event_degrade", "enable_nita_preload_degrade", "enable_unfollowed_familiar_degrade", "enable_title_shadow_degrade", "enable_others"};
+}

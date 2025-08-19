@@ -1,0 +1,59 @@
+package com.ss.android.ugc.aweme.widget;
+
+import X.C015I;
+import X.C0XNL;
+import X.C0Y0G;
+import android.content.Context;
+import android.graphics.Typeface;
+import android.text.TextPaint;
+import android.util.AttributeSet;
+import android.view.MotionEvent;
+import com.bytedance.android.replay.ReplayContext;
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.ies.dmt.ui.widget.DmtTextView;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import defpackage.v2;
+import kotlin.jvm.internal.Intrinsics;
+
+/* loaded from: classes12.dex */
+public final class SearchCommodityAccessibleTabTextView extends DmtTextView {
+    @Override // com.bytedance.ies.dmt.ui.widget.DmtTextView, androidx.appcompat.widget.AppCompatTextView, android.widget.TextView, android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        Boolean boolValueOf = Boolean.valueOf(super.onTouchEvent(motionEvent));
+        if (boolValueOf != null) {
+            boolean zBooleanValue = boolValueOf.booleanValue();
+            try {
+                if (ReplayContext.LJFF.LIZIZ && C0XNL.LIZLLL.LIZIZ()) {
+                    v2.LIZJ(zBooleanValue, motionEvent, this);
+                    return zBooleanValue;
+                }
+            } catch (Exception e) {
+                CatcherTrace.reportThrowable(e, "c.s.a.u.aw.w.SearchCommodityAccessibleTabTextView", "com_ss_android_ugc_aweme_widget_SearchCommodityAccessibleTabTextView_com_bytedance_android_replay_business_touch_TouchEventLancet_onTouchEvent", "java/lang/Exception", ProfileManager.VERSION);
+            }
+            return zBooleanValue;
+        }
+        throw new NullPointerException("null cannot be cast to non-null type kotlin.Boolean");
+    }
+
+    @Override // android.widget.TextView, android.view.View
+    public void setSelected(boolean z) {
+        super.setSelected(z);
+        if (z) {
+            TextPaint paint = getPaint();
+            Intrinsics.checkNotNullExpressionValue(paint, "getPaint(...)");
+            paint.setTypeface(Typeface.create("PingFangSC-Semibold", 1));
+        } else {
+            TextPaint paint2 = getPaint();
+            Intrinsics.checkNotNullExpressionValue(paint2, "getPaint(...)");
+            paint2.setTypeface(Typeface.create("PingFangSC-Medium", 1));
+        }
+    }
+
+    public SearchCommodityAccessibleTabTextView(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet);
+        if (C015I.LIZ()) {
+            setTextSize(15.0f);
+        }
+        C0Y0G.LIZ(this);
+    }
+}

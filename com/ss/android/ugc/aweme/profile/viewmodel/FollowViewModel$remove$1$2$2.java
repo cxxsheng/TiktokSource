@@ -1,0 +1,23 @@
+package com.ss.android.ugc.aweme.profile.viewmodel;
+
+import com.ss.android.ugc.aweme.profile.model.User;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.FunctionReferenceImpl;
+
+/* loaded from: classes22.dex */
+public final /* synthetic */ class FollowViewModel$remove$1$2$2 extends FunctionReferenceImpl implements Function1<Integer, Unit> {
+    public FollowViewModel$remove$1$2$2(Object obj) {
+        super(1, obj, User.class, "setFansCount", "setFansCount(I)V", 0);
+    }
+
+    public final void invoke(int i) {
+        ((User) this.receiver).setFansCount(i);
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    public /* bridge */ /* synthetic */ Unit invoke(Integer num) {
+        invoke(num.intValue());
+        return Unit.INSTANCE;
+    }
+}

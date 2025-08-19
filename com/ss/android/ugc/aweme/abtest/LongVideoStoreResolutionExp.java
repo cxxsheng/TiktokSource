@@ -1,0 +1,12 @@
+package com.ss.android.ugc.aweme.abtest;
+
+import com.bytedance.ies.abmock.annotations.ABKey;
+import kotlin.Lazy;
+import kotlin.LazyKt__LazyJVMKt;
+import kotlin.jvm.internal.AFLambdaS338S0000000_40;
+
+@ABKey("long_video_store_resolution")
+/* loaded from: classes36.dex */
+public final class LongVideoStoreResolutionExp {
+    public static final Lazy LIZ = LazyKt__LazyJVMKt.lazy(AFLambdaS338S0000000_40.get$arr$(105));
+}

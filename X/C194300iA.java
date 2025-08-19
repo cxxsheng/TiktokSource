@@ -1,0 +1,25 @@
+package X;
+
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.ies.abmock.SettingsManager;
+import com.bytedance.ies.abmock.settings.SettingsKey;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+
+@SettingsKey("im_skylight_no_recommend_toast")
+/* renamed from: X.00iA, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes.dex */
+public final class C194300iA {
+    public static final boolean LIZ;
+
+    static {
+        boolean z = true;
+        try {
+            if (SettingsManager.getInstance().getIntValue("im_skylight_no_recommend_toast", 1) != 1) {
+                z = false;
+            }
+        } catch (Exception e) {
+            CatcherTrace.reportThrowable(e, "c.s.a.u.aw.i.sd.ab.ImSkylightNoRecommendToast", "<clinit>", "java/lang/Exception", ProfileManager.VERSION);
+        }
+        LIZ = z;
+    }
+}

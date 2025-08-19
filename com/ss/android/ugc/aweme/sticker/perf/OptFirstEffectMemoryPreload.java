@@ -1,0 +1,13 @@
+package com.ss.android.ugc.aweme.sticker.perf;
+
+import com.bytedance.ies.abmock.annotations.ABKey;
+import kotlin.Lazy;
+import kotlin.LazyKt__LazyJVMKt;
+import kotlin.jvm.internal.AFLambdaS314S0000000_16;
+
+@ABKey("opt_first_effect_memory_preload")
+/* loaded from: classes9.dex */
+public final class OptFirstEffectMemoryPreload {
+    public static final Lazy LIZ = LazyKt__LazyJVMKt.lazy(AFLambdaS314S0000000_16.get$arr$(673));
+    public static final Lazy LIZIZ = LazyKt__LazyJVMKt.lazy(AFLambdaS314S0000000_16.get$arr$(672));
+}

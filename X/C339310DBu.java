@@ -1,0 +1,20 @@
+package X;
+
+import com.bytedance.android.ec.core.event.BaseMetricsEvent;
+
+/* renamed from: X.0DBu, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes53.dex */
+public final class C339310DBu extends BaseMetricsEvent {
+    public String a;
+
+    public C339310DBu() {
+        super("show_comment_trust");
+    }
+
+    @Override // com.bytedance.android.ec.core.event.BaseMetricsEvent
+    public final void buildParams() {
+        String str = this.a;
+        InterfaceC330220CqH.LIZ.getClass();
+        appendParam("comment_module", str, C330200CqF.LIZIZ);
+    }
+}

@@ -1,0 +1,113 @@
+package com.ss.android.ugc.aweme.legoImp.task;
+
+import X.C674802dT;
+import X.C674902dU;
+import android.app.ActivityManager;
+import android.content.Context;
+import android.os.Bundle;
+import com.GlobalProxyLancet;
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import com.ss.android.ugc.aweme.common.TrackerAttributionWrapper;
+import com.ss.android.ugc.aweme.lego.LegoComponent;
+import com.ss.android.ugc.aweme.lego.LegoTask;
+import com.ss.android.ugc.aweme.lego.ProcessType;
+import com.ss.android.ugc.aweme.lego.TriggerType;
+import com.ss.android.ugc.aweme.lego.WorkType;
+import com.ss.android.ugc.nimbleworker.Condition;
+import com.ss.android.ugc.nimbleworker.ResourceType;
+import com.ss.android.ugc.nimbleworker.ScheduleType;
+import com.ss.android.ugc.nimbleworker.Worker;
+import com.xiaomi.clientreport.data.Config;
+
+/* loaded from: classes.dex */
+public class LowMemStartOptimizeTask implements LegoTask {
+    @Override // com.ss.android.ugc.aweme.lego.LegoTask, com.ss.android.ugc.nimbleworker.Worker
+    public final /* synthetic */ Worker.Result doWork() {
+        return LegoTask.CC.$default$doWork(this);
+    }
+
+    @Override // com.ss.android.ugc.aweme.lego.LegoTask, com.ss.android.ugc.aweme.lego.LegoComponent, com.ss.android.ugc.nimbleworker.Task
+    public final /* synthetic */ Condition getCondition() {
+        return LegoTask.CC.$default$getCondition(this);
+    }
+
+    @Override // com.ss.android.ugc.aweme.lego.LegoTask, com.ss.android.ugc.nimbleworker.Task
+    public final /* synthetic */ int getPriority() {
+        return LegoTask.CC.$default$getPriority(this);
+    }
+
+    @Override // com.ss.android.ugc.aweme.lego.LegoTask, com.ss.android.ugc.nimbleworker.Task
+    public final /* synthetic */ ResourceType getResourceType() {
+        return LegoTask.CC.$default$getResourceType(this);
+    }
+
+    @Override // com.ss.android.ugc.aweme.lego.LegoTask, com.ss.android.ugc.nimbleworker.Task
+    public final /* synthetic */ ScheduleType getScheduleType() {
+        return LegoTask.CC.$default$getScheduleType(this);
+    }
+
+    @Override // com.ss.android.ugc.aweme.lego.LegoTask
+    public final /* synthetic */ int getState() {
+        return LegoTask.CC.$default$getState(this);
+    }
+
+    @Override // com.ss.android.ugc.aweme.lego.LegoComponent, com.ss.android.ugc.nimbleworker.Task
+    public final /* synthetic */ Worker getWorker() {
+        LegoComponent.CC.$default$getWorker(this);
+        return this;
+    }
+
+    @Override // com.ss.android.ugc.aweme.lego.LegoComponent, com.ss.android.ugc.nimbleworker.Task
+    public final /* synthetic */ String key() {
+        return getClass().getSimpleName();
+    }
+
+    @Override // com.ss.android.ugc.aweme.lego.LegoTask
+    public final /* synthetic */ ProcessType process() {
+        return ProcessType.MAIN;
+    }
+
+    @Override // com.ss.android.ugc.aweme.lego.LegoTask
+    public final /* synthetic */ boolean serialExecute() {
+        return LegoTask.CC.$default$serialExecute(this);
+    }
+
+    @Override // com.ss.android.ugc.aweme.lego.LegoComponent
+    public final /* synthetic */ int targetProcess() {
+        return LegoComponent.CC.$default$targetProcess(this);
+    }
+
+    @Override // com.ss.android.ugc.aweme.lego.LegoComponent
+    public final /* synthetic */ TriggerType triggerType() {
+        return TriggerType.TASK_BOOT_FINISH;
+    }
+
+    @Override // com.ss.android.ugc.aweme.lego.LegoTask
+    public final WorkType type() {
+        return WorkType.BACKGROUND;
+    }
+
+    @Override // com.ss.android.ugc.aweme.lego.LegoTask, com.ss.android.ugc.aweme.lego.LegoComponent
+    public final void run(Context context) {
+        try {
+            C674902dU c674902dU = C674802dT.LIZJ;
+            if (c674902dU.LIZ()) {
+                int iLIZIZ = c674902dU.LIZIZ();
+                ActivityManager activityManager = (ActivityManager) context.getSystemService("activity");
+                ActivityManager.MemoryInfo memoryInfo = new ActivityManager.MemoryInfo();
+                activityManager.getMemoryInfo(memoryInfo);
+                int i = (int) (memoryInfo.availMem / Config.DEFAULT_MAX_FILE_LENGTH);
+                Bundle bundle = new Bundle();
+                if (i < iLIZIZ) {
+                    C674802dT.LIZ = true;
+                }
+                bundle.putInt("mem_size", i);
+                TrackerAttributionWrapper.mobClickHelperOnEventV3("low_mem_start", bundle, "com.ss.android.ugc.aweme.legoImp.task.LowMemStartOptimizeTask", "com.ss.android.ugc.aweme.legoImp.task.LowMemStartOptimizeTask", "run", "(Landroid/content/Context;)V", "0");
+            }
+        } catch (Throwable th) {
+            CatcherTrace.reportThrowable(th, "c.s.a.u.aw.le.ta.low8", "ru", "java/lang/Throwable", ProfileManager.VERSION);
+            GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ThrowableLancet_thrPrintStackTrace(th);
+        }
+    }
+}

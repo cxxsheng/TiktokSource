@@ -1,0 +1,438 @@
+package X;
+
+import androidx.core.view.MotionEventCompat;
+import androidx.core.view.ViewCompat;
+import com.bytedance.kmp.performance.model.KPerfFrameTraceData;
+import com.bytedance.kmp.performance.model.KPerfPageLoadMetrics;
+import com.bytedance.scene.Scene;
+import com.huawei.updatesdk.service.appmgr.bean.a;
+import com.ss.android.ugc.aweme.experiment.GsonReflectExperiment;
+import com.ss.android.ugc.aweme.lego.experiment.LandingPageClientInGroupValue;
+import kotlin.Deprecated;
+import kotlin.DeprecationLevel;
+import kotlin.jvm.internal.Intrinsics;
+import kotlinx.serialization.KSerializer;
+import kotlinx.serialization.UnknownFieldException;
+import kotlinx.serialization.descriptors.SerialDescriptor;
+import kotlinx.serialization.encoding.CompositeDecoder;
+import kotlinx.serialization.encoding.CompositeEncoder;
+import kotlinx.serialization.encoding.Decoder;
+import kotlinx.serialization.encoding.Encoder;
+import kotlinx.serialization.internal.GeneratedSerializer;
+import kotlinx.serialization.internal.IntSerializer;
+import kotlinx.serialization.internal.LongSerializer;
+import kotlinx.serialization.internal.PluginGeneratedSerialDescriptor;
+import kotlinx.serialization.internal.StringSerializer;
+
+@Deprecated(level = DeprecationLevel.HIDDEN, message = "This synthesized declaration should not be used directly")
+/* renamed from: X.1IhK, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes50.dex */
+public /* synthetic */ class C2394271IhK implements GeneratedSerializer<KPerfPageLoadMetrics> {
+    public static final C2394271IhK LIZ;
+    public static final PluginGeneratedSerialDescriptor LIZIZ;
+
+    @Override // kotlinx.serialization.KSerializer, kotlinx.serialization.SerializationStrategy, kotlinx.serialization.DeserializationStrategy
+    public final SerialDescriptor getDescriptor() {
+        return LIZIZ;
+    }
+
+    @Override // kotlinx.serialization.internal.GeneratedSerializer
+    public final KSerializer<?>[] typeParametersSerializers() {
+        return GeneratedSerializer.DefaultImpls.typeParametersSerializers(this);
+    }
+
+    static {
+        C2394271IhK c2394271IhK = new C2394271IhK();
+        LIZ = c2394271IhK;
+        PluginGeneratedSerialDescriptor pluginGeneratedSerialDescriptor = new PluginGeneratedSerialDescriptor("com.bytedance.kmp.performance.model.KPerfPageLoadMetrics", c2394271IhK, 34);
+        pluginGeneratedSerialDescriptor.addElement("timestamp", true);
+        pluginGeneratedSerialDescriptor.addElement("frame_total_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("frame_interval_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("display_refresh_rate", true);
+        pluginGeneratedSerialDescriptor.addElement("gc_stw_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("forgotten_count", true);
+        pluginGeneratedSerialDescriptor.addElement("remembered_count", true);
+        pluginGeneratedSerialDescriptor.addElement("ffi_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("forgotten_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("remembered_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("root_layout_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("set_content", true);
+        pluginGeneratedSerialDescriptor.addElement("async_image_forgotten_count", true);
+        pluginGeneratedSerialDescriptor.addElement("async_image_forgotten_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("async_image_remembered_count", true);
+        pluginGeneratedSerialDescriptor.addElement("async_image_remembered_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("compose_applychange_count", true);
+        pluginGeneratedSerialDescriptor.addElement("compose_applychange_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("compose_recompose_count", true);
+        pluginGeneratedSerialDescriptor.addElement("recomposer_recompose_count", true);
+        pluginGeneratedSerialDescriptor.addElement("recomposer_recompose_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("animation_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("compose_recompose_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("root_draw_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("input_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("compose_resource_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("compose_resource_count", true);
+        pluginGeneratedSerialDescriptor.addElement(Scene.SCENE_SERVICE, true);
+        pluginGeneratedSerialDescriptor.addElement("frame_count", true);
+        pluginGeneratedSerialDescriptor.addElement("first_frame_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("update_frame_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("data_load_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("container_duration", true);
+        pluginGeneratedSerialDescriptor.addElement("duration", true);
+        LIZIZ = pluginGeneratedSerialDescriptor;
+    }
+
+    @Override // kotlinx.serialization.internal.GeneratedSerializer
+    public final KSerializer<?>[] childSerializers() {
+        IntSerializer intSerializer = IntSerializer.INSTANCE;
+        return new KSerializer[]{LongSerializer.INSTANCE, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, StringSerializer.INSTANCE, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer, intSerializer};
+    }
+
+    @Override // kotlinx.serialization.DeserializationStrategy
+    public final Object deserialize(Decoder decoder) {
+        String strDecodeStringElement;
+        int iDecodeIntElement;
+        int iDecodeIntElement2;
+        int iDecodeIntElement3;
+        int iDecodeIntElement4;
+        int iDecodeIntElement5;
+        int iDecodeIntElement6;
+        int iDecodeIntElement7;
+        int iDecodeIntElement8;
+        int iDecodeIntElement9;
+        int iDecodeIntElement10;
+        int iDecodeIntElement11;
+        int iDecodeIntElement12;
+        int iDecodeIntElement13;
+        int iDecodeIntElement14;
+        int iDecodeIntElement15;
+        int iDecodeIntElement16;
+        int iDecodeIntElement17;
+        int iDecodeIntElement18;
+        int iDecodeIntElement19;
+        int iDecodeIntElement20;
+        int iDecodeIntElement21;
+        int iDecodeIntElement22;
+        int iDecodeIntElement23;
+        int iDecodeIntElement24;
+        int iDecodeIntElement25;
+        int iDecodeIntElement26;
+        int iDecodeIntElement27;
+        int iDecodeIntElement28;
+        int iDecodeIntElement29;
+        int iDecodeIntElement30;
+        int i;
+        long jDecodeLongElement;
+        int iDecodeIntElement31;
+        int iDecodeIntElement32;
+        int i2;
+        int i3;
+        Intrinsics.checkNotNullParameter(decoder, "decoder");
+        PluginGeneratedSerialDescriptor pluginGeneratedSerialDescriptor = LIZIZ;
+        CompositeDecoder compositeDecoderBeginStructure = decoder.beginStructure(pluginGeneratedSerialDescriptor);
+        int i4 = 0;
+        int i5 = 6;
+        if (compositeDecoderBeginStructure.decodeSequentially()) {
+            jDecodeLongElement = compositeDecoderBeginStructure.decodeLongElement(pluginGeneratedSerialDescriptor, 0);
+            iDecodeIntElement = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 1);
+            iDecodeIntElement23 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 2);
+            iDecodeIntElement25 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 3);
+            iDecodeIntElement20 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 4);
+            iDecodeIntElement22 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 5);
+            iDecodeIntElement18 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 6);
+            iDecodeIntElement26 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 7);
+            iDecodeIntElement21 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 8);
+            iDecodeIntElement29 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 9);
+            iDecodeIntElement19 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 10);
+            iDecodeIntElement28 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 11);
+            iDecodeIntElement27 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 12);
+            iDecodeIntElement30 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 13);
+            iDecodeIntElement24 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 14);
+            iDecodeIntElement31 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 15);
+            iDecodeIntElement6 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 16);
+            iDecodeIntElement12 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 17);
+            iDecodeIntElement2 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 18);
+            iDecodeIntElement10 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 19);
+            iDecodeIntElement8 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 20);
+            iDecodeIntElement14 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 21);
+            iDecodeIntElement17 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 22);
+            iDecodeIntElement4 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 23);
+            iDecodeIntElement3 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 24);
+            iDecodeIntElement32 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 25);
+            iDecodeIntElement9 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 26);
+            strDecodeStringElement = compositeDecoderBeginStructure.decodeStringElement(pluginGeneratedSerialDescriptor, 27);
+            iDecodeIntElement7 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 28);
+            iDecodeIntElement13 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 29);
+            iDecodeIntElement16 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 30);
+            iDecodeIntElement15 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 31);
+            iDecodeIntElement5 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 32);
+            iDecodeIntElement11 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 33);
+            i4 = -1;
+            i = 3;
+        } else {
+            strDecodeStringElement = null;
+            iDecodeIntElement = 0;
+            iDecodeIntElement2 = 0;
+            iDecodeIntElement3 = 0;
+            iDecodeIntElement4 = 0;
+            iDecodeIntElement5 = 0;
+            iDecodeIntElement6 = 0;
+            iDecodeIntElement7 = 0;
+            iDecodeIntElement8 = 0;
+            iDecodeIntElement9 = 0;
+            iDecodeIntElement10 = 0;
+            iDecodeIntElement11 = 0;
+            iDecodeIntElement12 = 0;
+            iDecodeIntElement13 = 0;
+            iDecodeIntElement14 = 0;
+            iDecodeIntElement15 = 0;
+            iDecodeIntElement16 = 0;
+            iDecodeIntElement17 = 0;
+            iDecodeIntElement18 = 0;
+            iDecodeIntElement19 = 0;
+            iDecodeIntElement20 = 0;
+            iDecodeIntElement21 = 0;
+            iDecodeIntElement22 = 0;
+            iDecodeIntElement23 = 0;
+            iDecodeIntElement24 = 0;
+            iDecodeIntElement25 = 0;
+            iDecodeIntElement26 = 0;
+            iDecodeIntElement27 = 0;
+            iDecodeIntElement28 = 0;
+            iDecodeIntElement29 = 0;
+            iDecodeIntElement30 = 0;
+            i = 0;
+            jDecodeLongElement = 0;
+            iDecodeIntElement31 = 0;
+            iDecodeIntElement32 = 0;
+            do {
+                int iDecodeElementIndex = compositeDecoderBeginStructure.decodeElementIndex(pluginGeneratedSerialDescriptor);
+                switch (iDecodeElementIndex) {
+                    case -1:
+                        break;
+                    case 0:
+                        jDecodeLongElement = compositeDecoderBeginStructure.decodeLongElement(pluginGeneratedSerialDescriptor, 0);
+                        i4 |= 1;
+                        i5 = 6;
+                        break;
+                    case 1:
+                        iDecodeIntElement = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 1);
+                        i4 |= 2;
+                        i5 = 6;
+                        break;
+                    case 2:
+                        iDecodeIntElement23 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 2);
+                        i4 |= 4;
+                        i5 = 6;
+                        break;
+                    case 3:
+                        iDecodeIntElement25 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 3);
+                        i4 |= 8;
+                        i5 = 6;
+                        break;
+                    case 4:
+                        iDecodeIntElement20 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 4);
+                        i4 |= 16;
+                        i5 = 6;
+                        break;
+                    case 5:
+                        iDecodeIntElement22 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 5);
+                        i4 |= 32;
+                        i5 = 6;
+                        break;
+                    case 6:
+                        iDecodeIntElement18 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, i5);
+                        i4 |= 64;
+                        i5 = 6;
+                        break;
+                    case 7:
+                        iDecodeIntElement26 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 7);
+                        i4 |= 128;
+                        i5 = 6;
+                        break;
+                    case 8:
+                        iDecodeIntElement21 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 8);
+                        i4 |= 256;
+                        i5 = 6;
+                        break;
+                    case 9:
+                        iDecodeIntElement29 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 9);
+                        i4 |= 512;
+                        i5 = 6;
+                        break;
+                    case 10:
+                        iDecodeIntElement19 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 10);
+                        i4 |= 1024;
+                        i5 = 6;
+                        break;
+                    case 11:
+                        iDecodeIntElement28 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 11);
+                        i4 |= 2048;
+                        i5 = 6;
+                        break;
+                    case 12:
+                        iDecodeIntElement27 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 12);
+                        i4 |= 4096;
+                        i5 = 6;
+                        break;
+                    case 13:
+                        iDecodeIntElement30 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 13);
+                        i4 |= 8192;
+                        i5 = 6;
+                        break;
+                    case 14:
+                        iDecodeIntElement24 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 14);
+                        i4 |= 16384;
+                        i5 = 6;
+                        break;
+                    case 15:
+                        iDecodeIntElement31 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 15);
+                        i4 |= 32768;
+                        i5 = 6;
+                        break;
+                    case 16:
+                        iDecodeIntElement6 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 16);
+                        i4 |= LandingPageClientInGroupValue.MICRO_GAME_IN_GROUP;
+                        i5 = 6;
+                        break;
+                    case MotionEventCompat.AXIS_LTRIGGER /* 17 */:
+                        iDecodeIntElement12 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 17);
+                        i2 = 131072;
+                        i4 |= i2;
+                        i5 = 6;
+                        break;
+                    case 18:
+                        iDecodeIntElement2 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 18);
+                        i2 = 262144;
+                        i4 |= i2;
+                        i5 = 6;
+                        break;
+                    case 19:
+                        iDecodeIntElement10 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 19);
+                        i2 = 524288;
+                        i4 |= i2;
+                        i5 = 6;
+                        break;
+                    case 20:
+                        iDecodeIntElement8 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 20);
+                        i2 = 1048576;
+                        i4 |= i2;
+                        i5 = 6;
+                        break;
+                    case 21:
+                        iDecodeIntElement14 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 21);
+                        i3 = 2097152;
+                        i4 |= i3;
+                        i5 = 6;
+                        break;
+                    case MotionEventCompat.AXIS_GAS /* 22 */:
+                        iDecodeIntElement17 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 22);
+                        i3 = 4194304;
+                        i4 |= i3;
+                        i5 = 6;
+                        break;
+                    case MotionEventCompat.AXIS_BRAKE /* 23 */:
+                        iDecodeIntElement4 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 23);
+                        i3 = 8388608;
+                        i4 |= i3;
+                        i5 = 6;
+                        break;
+                    case 24:
+                        iDecodeIntElement3 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 24);
+                        i3 = ViewCompat.MEASURED_STATE_TOO_SMALL;
+                        i4 |= i3;
+                        i5 = 6;
+                        break;
+                    case MotionEventCompat.AXIS_TILT /* 25 */:
+                        iDecodeIntElement32 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 25);
+                        i3 = a.PARSE_IS_REMOVABLE_PREINSTALLED_APK;
+                        i4 |= i3;
+                        i5 = 6;
+                        break;
+                    case 26:
+                        iDecodeIntElement9 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 26);
+                        i3 = 67108864;
+                        i4 |= i3;
+                        i5 = 6;
+                        break;
+                    case GsonReflectExperiment.GSON_REDEX_CACHE_NEED /* 27 */:
+                        strDecodeStringElement = compositeDecoderBeginStructure.decodeStringElement(pluginGeneratedSerialDescriptor, 27);
+                        i3 = 134217728;
+                        i4 |= i3;
+                        i5 = 6;
+                        break;
+                    case 28:
+                        iDecodeIntElement7 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 28);
+                        i3 = 268435456;
+                        i4 |= i3;
+                        i5 = 6;
+                        break;
+                    case 29:
+                        iDecodeIntElement13 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 29);
+                        i3 = 536870912;
+                        i4 |= i3;
+                        i5 = 6;
+                        break;
+                    case 30:
+                        iDecodeIntElement16 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 30);
+                        i3 = 1073741824;
+                        i4 |= i3;
+                        i5 = 6;
+                        break;
+                    case 31:
+                        iDecodeIntElement15 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 31);
+                        i3 = Integer.MIN_VALUE;
+                        i4 |= i3;
+                        i5 = 6;
+                        break;
+                    case 32:
+                        iDecodeIntElement5 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 32);
+                        i |= 1;
+                        i5 = 6;
+                        break;
+                    case MotionEventCompat.AXIS_GENERIC_2 /* 33 */:
+                        iDecodeIntElement11 = compositeDecoderBeginStructure.decodeIntElement(pluginGeneratedSerialDescriptor, 33);
+                        i |= 2;
+                        i5 = 6;
+                        break;
+                    default:
+                        throw new UnknownFieldException(iDecodeElementIndex);
+                }
+            } while (1 != 0);
+        }
+        compositeDecoderBeginStructure.endStructure(pluginGeneratedSerialDescriptor);
+        return new KPerfPageLoadMetrics(i4, i, jDecodeLongElement, iDecodeIntElement, iDecodeIntElement23, iDecodeIntElement25, iDecodeIntElement20, iDecodeIntElement22, iDecodeIntElement18, iDecodeIntElement26, iDecodeIntElement21, iDecodeIntElement29, iDecodeIntElement19, iDecodeIntElement28, iDecodeIntElement27, iDecodeIntElement30, iDecodeIntElement24, iDecodeIntElement31, iDecodeIntElement6, iDecodeIntElement12, iDecodeIntElement2, iDecodeIntElement10, iDecodeIntElement8, iDecodeIntElement14, iDecodeIntElement17, iDecodeIntElement4, iDecodeIntElement3, iDecodeIntElement32, iDecodeIntElement9, strDecodeStringElement, iDecodeIntElement7, iDecodeIntElement13, iDecodeIntElement16, iDecodeIntElement15, iDecodeIntElement5, iDecodeIntElement11);
+    }
+
+    @Override // kotlinx.serialization.SerializationStrategy
+    public final void serialize(Encoder encoder, Object obj) {
+        KPerfPageLoadMetrics value = (KPerfPageLoadMetrics) obj;
+        Intrinsics.checkNotNullParameter(encoder, "encoder");
+        Intrinsics.checkNotNullParameter(value, "value");
+        PluginGeneratedSerialDescriptor pluginGeneratedSerialDescriptor = LIZIZ;
+        CompositeEncoder compositeEncoderBeginStructure = encoder.beginStructure(pluginGeneratedSerialDescriptor);
+        KPerfFrameTraceData.LIZIZ(value, compositeEncoderBeginStructure, pluginGeneratedSerialDescriptor);
+        if (compositeEncoderBeginStructure.shouldEncodeElementDefault(pluginGeneratedSerialDescriptor, 27) || !Intrinsics.areEqual(value.LJJIII, "")) {
+            compositeEncoderBeginStructure.encodeStringElement(pluginGeneratedSerialDescriptor, 27, value.LJJIII);
+        }
+        if (compositeEncoderBeginStructure.shouldEncodeElementDefault(pluginGeneratedSerialDescriptor, 28) || value.LJJIIJ != 0) {
+            compositeEncoderBeginStructure.encodeIntElement(pluginGeneratedSerialDescriptor, 28, value.LJJIIJ);
+        }
+        if (compositeEncoderBeginStructure.shouldEncodeElementDefault(pluginGeneratedSerialDescriptor, 29) || value.LJJIIJZLJL != 0) {
+            compositeEncoderBeginStructure.encodeIntElement(pluginGeneratedSerialDescriptor, 29, value.LJJIIJZLJL);
+        }
+        if (compositeEncoderBeginStructure.shouldEncodeElementDefault(pluginGeneratedSerialDescriptor, 30) || value.LJJIIZ != 0) {
+            compositeEncoderBeginStructure.encodeIntElement(pluginGeneratedSerialDescriptor, 30, value.LJJIIZ);
+        }
+        if (compositeEncoderBeginStructure.shouldEncodeElementDefault(pluginGeneratedSerialDescriptor, 31) || value.LJJIIZI != 0) {
+            compositeEncoderBeginStructure.encodeIntElement(pluginGeneratedSerialDescriptor, 31, value.LJJIIZI);
+        }
+        if (compositeEncoderBeginStructure.shouldEncodeElementDefault(pluginGeneratedSerialDescriptor, 32) || value.LJJIJ != 0) {
+            compositeEncoderBeginStructure.encodeIntElement(pluginGeneratedSerialDescriptor, 32, value.LJJIJ);
+        }
+        if (compositeEncoderBeginStructure.shouldEncodeElementDefault(pluginGeneratedSerialDescriptor, 33) || value.LJJIJIIJI != 0) {
+            compositeEncoderBeginStructure.encodeIntElement(pluginGeneratedSerialDescriptor, 33, value.LJJIJIIJI);
+        }
+        compositeEncoderBeginStructure.endStructure(pluginGeneratedSerialDescriptor);
+    }
+}

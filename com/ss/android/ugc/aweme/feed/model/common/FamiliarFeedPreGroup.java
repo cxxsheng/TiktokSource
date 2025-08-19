@@ -1,0 +1,29 @@
+package com.ss.android.ugc.aweme.feed.model.common;
+
+import X.C1020750cYo;
+import X.InterfaceC1020340cY9;
+import X.InterfaceC1020390cYE;
+import com.ss.android.ugc.aweme.feed.bean.FamiliarFeedList;
+import com.ss.android.ugc.aweme.feed.model.BaseFamiliarModel;
+import com.ss.android.ugc.aweme.handler.TetrisHandlerGroup;
+import kotlin.Deprecated;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt;
+
+@Deprecated(message = "FTFeedOptExp 全量后删除")
+/* loaded from: classes17.dex */
+public final class FamiliarFeedPreGroup extends TetrisHandlerGroup<C1020750cYo<FamiliarFeedList>, BaseFamiliarModel<InterfaceC1020390cYE>> {
+    public FamiliarFeedPreGroup() {
+        super(true);
+    }
+
+    @Override // com.ss.android.ugc.aweme.handler.TetrisHandlerGroup
+    public Object handleSelf(InterfaceC1020340cY9<C1020750cYo<FamiliarFeedList>, BaseFamiliarModel<InterfaceC1020390cYE>> interfaceC1020340cY9, Continuation<? super Unit> continuation) {
+        Object objHandleSelf = super.handleSelf(interfaceC1020340cY9, continuation);
+        if (objHandleSelf == IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED()) {
+            return objHandleSelf;
+        }
+        return Unit.INSTANCE;
+    }
+}

@@ -1,0 +1,6 @@
+package X;
+
+/* renamed from: X.0Fc5, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes54.dex */
+public final class C397860Fc5 {
+}

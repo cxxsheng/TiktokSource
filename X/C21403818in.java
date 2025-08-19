@@ -1,0 +1,43 @@
+package X;
+
+import Y.AObjectS181S0100000_44;
+import androidx.fragment.app.Fragment;
+import androidx.lifecycle.ViewModelProvider;
+import com.ss.android.ugc.aweme.ad.base.lifecycle.player.AdFeedPlayerVM;
+import kotlin.jvm.internal.Intrinsics;
+
+/* renamed from: X.18in, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes40.dex */
+public final class C21403818in extends AbstractC21404118iq {
+    public AdFeedPlayerVM LJ;
+    public final AObjectS181S0100000_44 LJFF = new AObjectS181S0100000_44(this, 153);
+
+    @Override // X.AbstractC21404118iq, X.InterfaceC21422818lr
+    public final void release() {
+        C1673830tYA<String> c1673830tYA;
+        super.release();
+        AdFeedPlayerVM adFeedPlayerVM = this.LJ;
+        if (adFeedPlayerVM != null && (c1673830tYA = adFeedPlayerVM.f) != null) {
+            c1673830tYA.removeObserver(this.LJFF);
+        }
+    }
+
+    @Override // X.AbstractC21404118iq
+    public final void LIZIZ(C146D provider) {
+        C1673830tYA<String> c1673830tYA;
+        Intrinsics.checkNotNullParameter(provider, "provider");
+        Fragment fragment = provider.getFragment();
+        if (fragment == null) {
+            return;
+        }
+        AdFeedPlayerVM adFeedPlayerVM = null;
+        ViewModelProvider viewModelProviderLIZ = C951690alQ.LIZ(fragment, null, true);
+        if (viewModelProviderLIZ != null) {
+            adFeedPlayerVM = (AdFeedPlayerVM) viewModelProviderLIZ.get(AdFeedPlayerVM.class);
+        }
+        this.LJ = adFeedPlayerVM;
+        if (adFeedPlayerVM != null && (c1673830tYA = adFeedPlayerVM.f) != null) {
+            c1673830tYA.observe(fragment, this.LJFF, false);
+        }
+    }
+}

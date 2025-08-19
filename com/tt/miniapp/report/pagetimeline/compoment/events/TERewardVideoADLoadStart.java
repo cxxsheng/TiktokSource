@@ -1,0 +1,13 @@
+package com.tt.miniapp.report.pagetimeline.compoment.events;
+
+import kotlin.jvm.internal.Intrinsics;
+
+/* loaded from: classes43.dex */
+public class TERewardVideoADLoadStart extends TERewardVideoADBase {
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public TERewardVideoADLoadStart(String routeId, String adUnitId) {
+        super(routeId, adUnitId, "", 0, "");
+        Intrinsics.checkNotNullParameter(routeId, "routeId");
+        Intrinsics.checkNotNullParameter(adUnitId, "adUnitId");
+    }
+}

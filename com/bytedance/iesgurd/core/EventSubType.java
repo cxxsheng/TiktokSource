@@ -1,0 +1,40 @@
+package com.bytedance.iesgurd.core;
+
+/* loaded from: classes26.dex */
+public enum EventSubType {
+    RIGISTER_CLASS(-1001),
+    CHECK_UPDATE_BEFORE_INIT(1),
+    EXTERNAL_DIR(9),
+    OVERRIDE_PATH(10),
+    DIFFERENT_PATH_FOR_AK(11),
+    SERVICE_MANAGER(12),
+    BLOCK_IO_ERROR(49),
+    BLOCK_DOWNLOAD_ERROR(50),
+    META_DATA_MOVE(51),
+    FILE_BROKEN(1101),
+    META_PARSE_KEY_ERROR(3010),
+    META_PARSE_VALUE_ERROR(3011),
+    META_PARSE_ERROR(3012),
+    META_PRE_DOWNLOAD_ERROR(3020),
+    META_CHECK_DIR_ERROR(3021),
+    META_CHANNEL_FILE_NOT_EXIST(3022),
+    META_VERSION_FILE_NOT_EXIST(3023),
+    WRITE_BROKEN_CHUNK(4001),
+    CHUNK_CONTENT_BROKEN(4002),
+    BLOCK_FILE_NOT_EXIST(4003),
+    BLOCK_INDEXING_NOT_EXIST(4004),
+    BUILD_MMAP_BLOCK_BUFFER_FAILED(4005),
+    MULTI_VERSION(20250301),
+    WRITE_AFTER_FINISH(20250403),
+    WRITE_AFTER_RELEASE(20250404);
+
+    public final int type;
+
+    public final int getType() {
+        return this.type;
+    }
+
+    EventSubType(int i) {
+        this.type = i;
+    }
+}

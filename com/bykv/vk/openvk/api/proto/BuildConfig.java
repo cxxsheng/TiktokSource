@@ -1,0 +1,7 @@
+package com.bykv.vk.openvk.api.proto;
+
+/* loaded from: classes.dex */
+public final class BuildConfig {
+    public static final int VERSION_CODE = 1;
+    public static final String VERSION_NAME = "1.0";
+}

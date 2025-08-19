@@ -1,0 +1,19 @@
+package X;
+
+import com.bytedance.android.livesdk.message.model.MoreLiveEntranceSyncData;
+import kotlin.jvm.internal.PropertyReference1Impl;
+import kotlin.jvm.internal.Reflection;
+import kotlin.reflect.KProperty;
+
+/* renamed from: X.0n2Z, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes25.dex */
+public final class C1423600n2Z extends C1580640r7r {
+    public static final /* synthetic */ KProperty<Object>[] d;
+    public final C1597380rYr c = new C1597380rYr(Zk1(MoreLiveEntranceSyncData.class, "MoreLiveSyncData"));
+
+    static {
+        PropertyReference1Impl propertyReference1Impl = new PropertyReference1Impl(C1423600n2Z.class, "moreLiveEntranceSyncData", "getMoreLiveEntranceSyncData()Lcom/bytedance/android/livesdk/interactivity/service/wrds/WRDSSettingItem;", 0);
+        Reflection.property1(propertyReference1Impl);
+        d = new KProperty[]{propertyReference1Impl};
+    }
+}

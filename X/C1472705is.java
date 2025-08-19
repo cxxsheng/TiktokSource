@@ -1,0 +1,9 @@
+package X;
+
+import java.text.SimpleDateFormat;
+
+/* renamed from: X.05is, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes23.dex */
+public final class C1472705is {
+    public static final SimpleDateFormat LIZ = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss");
+}

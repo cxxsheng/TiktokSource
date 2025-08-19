@@ -1,0 +1,123 @@
+package com.bytedance.android.livesdk.log;
+
+import com.bytedance.ugc.glue.monitor.UGCMonitor;
+import java.util.HashMap;
+import java.util.Map;
+
+/* loaded from: classes48.dex */
+public class LogValueMapUtil {
+    public static final Map<String, String> LIZ;
+    public static final Map<String, String> LIZIZ;
+
+    public static void dataMapping(String str, String str2, Map<String, String> map) {
+    }
+
+    static {
+        HashMap map = new HashMap();
+        LIZ = map;
+        HashMap map2 = new HashMap();
+        LIZIZ = map2;
+        map.put("video_detail", "%superior_page_from");
+        map.put("live_detail", "%%self");
+        map.put("moment3", "moment");
+        map.put("city_push", "city");
+        map.put("city_embed", "city");
+        map.put("city_live_cell", "city");
+        map.put("city_others_photo", "city");
+        map.put("city_toplist_live", "city");
+        map.put("city_toplist_live_detail", "city");
+        map.put("city_toplist_live_drawer", "city");
+        map.put("drawer_moment", "drawer_moment");
+        map.put("drawer_city", "drawer_city");
+        map.put("drawer_hot", "drawer_hot");
+        map.put("drawer_goods", "drawer_goods");
+        map.put("video_live_cell", UGCMonitor.TYPE_VIDEO);
+        map.put("video_live_cell_cover", UGCMonitor.TYPE_VIDEO);
+        map.put("video_free_diamond", UGCMonitor.TYPE_VIDEO);
+        map.put("live_k_activity_card", "live_merge_activity");
+        map.put("live_k_activity_page", "live_merge_activity");
+        map.put("recommend", "%%self");
+        map.put("live_live", "%%self");
+        map.put("money_rank_hourly_rank", "money_rank_hourly_rank");
+        map.put("money_rank_daily_rank", "money_rank_daily_rank");
+        map.put("score_rank_hourly_rank", "score_rank_hourly_rank");
+        map.put("score_rank_daily_rank", "score_rank_daily_rank");
+        map.put("carousel", "live_detail");
+        map.put("video_more_goods", UGCMonitor.TYPE_VIDEO);
+        map.put("video_detail_more_goods", "video_detail");
+        map.put("recommend_more_goods", "recommend");
+        map.put("city_top_banner", "city");
+        map.put("city_chatroom", "%%self");
+        map.put("goods", "%%self");
+        map.put("activity_page", "%%self");
+        map.put("ad_link", "%%self");
+        map.put("ad_live", "%%self");
+        map2.put("city_top_banner", "city_top_banner");
+        map2.put("city_chatroom", "%%self");
+        map2.put("video_detail", "video_head");
+        map2.put("push", "push");
+        map2.put("web", "web");
+        map2.put("moment2", "cell_cover");
+        map2.put("moment3", "live_cell_cover");
+        map2.put("city_live_cell", "live_cell");
+        map2.put("city_others_photo", "others_photo");
+        map2.put("live", "live_cover");
+        map2.put("moment", "live_cover");
+        map2.put(UGCMonitor.TYPE_VIDEO, "live_cover");
+        map2.put("video_live_cell", "live_cell");
+        map2.put("video_live_cell_cover", "live_cell_cover");
+        map2.put("video_free_diamond", "free_diamond");
+        map2.put("city", "live_cover");
+        map2.put("live_ending", "live_cover");
+        map2.put("live_end", "live_cover");
+        map2.put("make", "live_cover");
+        map2.put("food", "live_cover");
+        map2.put("model", "live_cover");
+        map2.put("painting", "live_cover");
+        map2.put("farming", "live_cover");
+        map2.put("musical", "live_cover");
+        map2.put("dance", "live_cover");
+        map2.put("technics", "live_cover");
+        map2.put("sports", "live_cover");
+        map2.put("car", "live_cover");
+        map2.put("travel", "live_cover");
+        map2.put("live_detail", "%%self");
+        map2.put("other_profile", "others_photo");
+        map2.put("money_rank", "others_photo");
+        map2.put("score_rank", "others_photo");
+        map2.put("pk_billboard", "others_photo");
+        map2.put("my_follow", "others_photo");
+        map2.put("other_follow", "others_photo");
+        map2.put("message", "others_photo");
+        map2.put("my_fans", "others_photo");
+        map2.put("friends_page", "others_photo");
+        map2.put("other_fans", "others_photo");
+        map2.put("gossip", "others_photo");
+        map2.put("gift_rank", "others_photo");
+        map2.put("search_recommend", "others_photo");
+        map2.put("rec", "others_photo");
+        map2.put("city_push", "push");
+        map2.put("city_embed", "embed");
+        map2.put("city_toplist_live", "toplist_live");
+        map2.put("city_toplist_live_detail", "toplist_live_detail");
+        map2.put("city_toplist_live_drawer", "drawer_cover");
+        map2.put("drawer_moment", "drawer_cover");
+        map2.put("drawer_city", "drawer_cover");
+        map2.put("drawer_hot", "drawer_cover");
+        map2.put("drawer_goods", "drawer_cover");
+        map2.put("recommend", "live_cell");
+        map2.put("live_live", "live_cell_cover");
+        map2.put("money_rank_hourly_rank", "others_photo");
+        map2.put("money_rank_daily_rank", "others_photo");
+        map2.put("score_rank_hourly_rank", "others_photo");
+        map2.put("score_rank_daily_rank", "others_photo");
+        map2.put("goods", "%%self");
+        map2.put("carousel", "%%self");
+        map2.put("activity_page", "%%self");
+        map2.put("video_more_goods", "more_goods");
+        map2.put("video_detail_more_goods", "more_goods");
+        map2.put("recommend_more_goods", "more_goods");
+        map2.put("ad_link", "%%self");
+        map2.put("ad_live", "%%self");
+    }
+}

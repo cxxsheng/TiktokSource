@@ -1,0 +1,41 @@
+package X;
+
+import com.bytedance.memoryx.StringBuilderCache;
+import kotlin.jvm.internal.Intrinsics;
+
+/* renamed from: X.0d0E, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes18.dex */
+public final class C1037750d0E implements InterfaceC374110Ees {
+    public final C1063160dfD<Boolean> LIZ;
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof C1037750d0E) && Intrinsics.areEqual(this.LIZ, ((C1037750d0E) obj).LIZ);
+    }
+
+    public final int hashCode() {
+        C1063160dfD<Boolean> c1063160dfD = this.LIZ;
+        if (c1063160dfD == null) {
+            return 0;
+        }
+        return c1063160dfD.hashCode();
+    }
+
+    public final String toString() {
+        StringBuilder sb = StringBuilderCache.get();
+        sb.append("CommentJustSawState(hide=");
+        sb.append(this.LIZ);
+        sb.append(')');
+        return StringBuilderCache.release(sb);
+    }
+
+    public C1037750d0E() {
+        this(null);
+    }
+
+    public C1037750d0E(C1063160dfD<Boolean> c1063160dfD) {
+        this.LIZ = c1063160dfD;
+    }
+}

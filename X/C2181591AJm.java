@@ -1,0 +1,7 @@
+package X;
+
+/* renamed from: X.1AJm, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes42.dex */
+public final class C2181591AJm {
+    public static C2078607yP LIZ;
+}

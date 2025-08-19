@@ -1,0 +1,24 @@
+package com.ss.android.ugc.aweme.tools.infini.advanceeditor.v2.uicomponents;
+
+import kotlin.Unit;
+import kotlin.jvm.functions.Function2;
+import kotlin.jvm.internal.FunctionReferenceImpl;
+import kotlin.jvm.internal.Intrinsics;
+
+/* loaded from: classes10.dex */
+public /* synthetic */ class ADVEditorTrackPanelComponent$sceneActions$1$10 extends FunctionReferenceImpl implements Function2<String, Boolean, Unit> {
+    public ADVEditorTrackPanelComponent$sceneActions$1$10(Object obj) {
+        super(2, obj, ADVEditorTrackPanelComponent.class, "onTrackClipStart", "onTrackClipStart(Ljava/lang/String;Z)V", 0);
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public /* bridge */ /* synthetic */ Unit invoke(String str, Boolean bool) {
+        invoke(str, bool.booleanValue());
+        return Unit.INSTANCE;
+    }
+
+    public final void invoke(String p0, boolean z) {
+        Intrinsics.checkNotNullParameter(p0, "p0");
+        ((ADVEditorTrackPanelComponent) this.receiver).X0(p0, z);
+    }
+}

@@ -1,0 +1,13 @@
+package X;
+
+/* renamed from: X.0h8I, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes20.dex */
+public interface InterfaceC1196510h8I {
+    void LIZ();
+
+    void LIZIZ(long j);
+
+    void onFinish();
+
+    void onStart();
+}

@@ -1,0 +1,6 @@
+package X;
+
+/* renamed from: X.0YK0, reason: invalid class name */
+/* loaded from: classes15.dex */
+public final class C0YK0 {
+}

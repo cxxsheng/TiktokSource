@@ -1,0 +1,447 @@
+package com.bytedance.locallife.live.goodsshelves.view;
+
+import X.C0XNL;
+import X.C1015280cPz;
+import X.C1015650cQa;
+import X.C1511300pK1;
+import X.C1512320pLf;
+import X.C1GSS;
+import X.C1GT9;
+import X.C2321321Fmx;
+import X.C2340201GcJ;
+import X.C2340451Gci;
+import X.C2340471Gck;
+import X.C2340481Gcl;
+import X.C2340531Gcq;
+import X.C2343051Ggu;
+import X.C2343111Gh0;
+import Y.ACListenerS87S0100000_51;
+import Y.AConsumerS294S0200000_51;
+import Y.ATListenerS655S0100000_51;
+import android.content.Context;
+import android.graphics.drawable.GradientDrawable;
+import android.text.TextUtils;
+import android.util.AttributeSet;
+import android.view.MotionEvent;
+import androidx.fragment.app.FragmentActivity;
+import com.GlobalProxyLancet;
+import com.bytedance.android.replay.ReplayContext;
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.ies.dmt.ui.widget.DmtTextView;
+import com.bytedance.locallife.biz.common.utils.HostServiceUtilsKt;
+import com.bytedance.locallife.live.api.Api;
+import com.bytedance.locallife.live.goodsshelves.bean.DisplayControl;
+import com.bytedance.locallife.live.goodsshelves.bean.LiveGoodsShelvesCard;
+import com.bytedance.locallife.live.goodsshelves.bean.LiveLocalLifeCardData;
+import com.bytedance.locallife.live.goodsshelves.bean.MiniCardExtra;
+import com.bytedance.locallife.live.goodsshelves.bean.TicketInfo;
+import com.bytedance.locallife.live.goodsshelves.ui.GoodsShelvesDialogFragment;
+import com.bytedance.locallife.live.goodsshelves.viewmodel.LiveGoodsShelvesViewModel;
+import com.bytedance.locallife.live.model.GroupPurchaseFlashSale;
+import com.bytedance.locallife.live.model.LiveLocalLifeRoomInfo;
+import com.bytedance.locallife.live.util.LiveLifeSaaSUtil;
+import com.bytedance.locallife.live.viewmodel.LiveLocalLifeViewModel;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import com.ss.android.ugc.aweme.R;
+import defpackage.v2;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import kotlin.Pair;
+import kotlin.TuplesKt;
+import kotlin.Unit;
+import kotlin.collections.MapsKt__MapsJVMKt;
+import kotlin.collections.MapsKt__MapsKt;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.Intrinsics;
+import org.json.JSONObject;
+
+/* loaded from: classes48.dex */
+public final class ButtonBuy extends DmtTextView {
+    public LiveLocalLifeCardData a;
+    public LiveGoodsShelvesCard b;
+    public String c;
+    public boolean d;
+    public Function0<Unit> e;
+    public boolean f;
+    public boolean g;
+    public int h;
+    public C1GSS i;
+    public LiveGoodsShelvesViewModel j;
+
+    public final void LJJI() {
+        List<TicketInfo> tickets;
+        TicketInfo ticketInfo;
+        Integer couponStatus;
+        String str;
+        LiveLocalLifeCardData liveLocalLifeCardData = this.a;
+        if (liveLocalLifeCardData != null && (tickets = liveLocalLifeCardData.getTickets()) != null && (ticketInfo = tickets.get(0)) != null) {
+            if (Intrinsics.areEqual(ticketInfo.getSupportAutoCollect(), Boolean.TRUE)) {
+                Api api = C2340201GcJ.LIZ;
+                LiveGoodsShelvesViewModel liveGoodsShelvesViewModel = this.j;
+                if (liveGoodsShelvesViewModel == null || (str = liveGoodsShelvesViewModel.a) == null) {
+                    str = "";
+                }
+                C2340201GcJ.LIZ(str, ticketInfo.getTicketMerchantId(), ticketInfo.getLaunchId(), ticketInfo.getAssignRecordId(), String.valueOf(ticketInfo.getCouponTypeNumber()), ticketInfo.getBenefitId(), ticketInfo.getBenefitType(), ticketInfo.getLaunchType(), ticketInfo.getIdempotentId(), ticketInfo.getLaunchIdV2(), null, 1024).subscribe(new AConsumerS294S0200000_51(this, ticketInfo, 0), new AConsumerS294S0200000_51(this, ticketInfo, 1));
+                return;
+            }
+            if (ticketInfo != null && (couponStatus = ticketInfo.getCouponStatus()) != null && couponStatus.intValue() == 2) {
+                LJJ(true);
+                return;
+            }
+        }
+        LJJ(false);
+    }
+
+    @Override // com.bytedance.ies.dmt.ui.widget.DmtTextView, androidx.appcompat.widget.AppCompatTextView, android.widget.TextView, android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        Boolean boolValueOf = Boolean.valueOf(super.onTouchEvent(motionEvent));
+        if (boolValueOf != null) {
+            boolean zBooleanValue = boolValueOf.booleanValue();
+            try {
+                if (ReplayContext.LJFF.LIZIZ && C0XNL.LIZLLL.LIZIZ()) {
+                    v2.LIZJ(zBooleanValue, motionEvent, this);
+                    return zBooleanValue;
+                }
+            } catch (Exception e) {
+                CatcherTrace.reportThrowable(e, "c.b.lo.l.goo1.v.ButtonBuy", "com_bytedance_locallife_live_goodsshelves_view_ButtonBuy_com_bytedance_android_replay_business_touch_TouchEventLancet_onTouchEvent", "java/lang/Exception", ProfileManager.VERSION);
+            }
+            return zBooleanValue;
+        }
+        throw new NullPointerException("null cannot be cast to non-null type kotlin.Boolean");
+    }
+
+    public final void LJJ(boolean z) {
+        FragmentActivity fragmentActivity;
+        String str;
+        boolean z2;
+        String str2;
+        String web_url;
+        String cardId;
+        String str3;
+        GoodsShelvesDialogFragment goodsShelvesDialogFragment;
+        String str4;
+        String strLIZLLL;
+        String str5;
+        String cardId2;
+        String component_id;
+        String str6;
+        String component_id2;
+        String str7;
+        String request_id;
+        String cli_extra;
+        String str8;
+        String str9;
+        String place_order_url;
+        String str10;
+        String grouponId;
+        String str11;
+        List<String> listDl1;
+        String component_id3;
+        String str12;
+        String str13;
+        String place_order_url2;
+        String app_id;
+        MiniCardExtra mini_card_extra;
+        MiniCardExtra mini_card_extra2;
+        String component_id4;
+        Context context = getContext();
+        String actualAmount = null;
+        if ((context instanceof FragmentActivity) && (fragmentActivity = (FragmentActivity) context) != null) {
+            LiveGoodsShelvesViewModel liveGoodsShelvesViewModel = this.j;
+            String str14 = "";
+            if (liveGoodsShelvesViewModel == null || (str = liveGoodsShelvesViewModel.a) == null) {
+                str = "";
+            }
+            LiveLocalLifeViewModel liveLocalLifeViewModelLIZ = C1511300pK1.LIZ(str);
+            if (liveLocalLifeViewModelLIZ != null) {
+                liveLocalLifeViewModelLIZ.C = z;
+            }
+            LiveGoodsShelvesCard liveGoodsShelvesCard = this.b;
+            if (liveGoodsShelvesCard != null && liveGoodsShelvesCard.getLive_card_type() == 20) {
+                z2 = true;
+            } else {
+                z2 = false;
+            }
+            if (z2) {
+                Map mapMapOf = MapsKt__MapsKt.mapOf(TuplesKt.to("confirm_enter_page", "livebroadcasting"), TuplesKt.to("confirm_enter_method", "click_shelf_card_mini"));
+                LiveGoodsShelvesViewModel liveGoodsShelvesViewModel2 = this.j;
+                if (liveGoodsShelvesViewModel2 == null || (str12 = liveGoodsShelvesViewModel2.a) == null) {
+                    str12 = "";
+                }
+                LiveGoodsShelvesCard liveGoodsShelvesCard2 = this.b;
+                Intrinsics.checkNotNull(mapMapOf, "null cannot be cast to non-null type java.util.HashMap<kotlin.String, kotlin.String>{ kotlin.collections.TypeAliasesKt.HashMap<kotlin.String, kotlin.String> }");
+                C1GSS c1gss = this.i;
+                int i = this.h;
+                C2343111Gh0.LIZJ(str12, liveGoodsShelvesCard2, (HashMap) mapMapOf, c1gss, i, C2343111Gh0.LJIIZILJ(this.b, i), null);
+                LiveGoodsShelvesViewModel liveGoodsShelvesViewModel3 = this.j;
+                if (liveGoodsShelvesViewModel3 == null || (str13 = liveGoodsShelvesViewModel3.a) == null) {
+                    str13 = "";
+                }
+                LiveGoodsShelvesCard liveGoodsShelvesCard3 = this.b;
+                if (liveGoodsShelvesCard3 != null) {
+                    place_order_url2 = liveGoodsShelvesCard3.getPlace_order_url();
+                } else {
+                    place_order_url2 = null;
+                }
+                LiveGoodsShelvesCard liveGoodsShelvesCard4 = this.b;
+                if (liveGoodsShelvesCard4 != null && (component_id4 = liveGoodsShelvesCard4.getComponent_id()) != null) {
+                    str14 = component_id4;
+                }
+                LiveGoodsShelvesCard liveGoodsShelvesCard5 = this.b;
+                if (liveGoodsShelvesCard5 != null && (mini_card_extra2 = liveGoodsShelvesCard5.getMini_card_extra()) != null) {
+                    app_id = mini_card_extra2.getApp_id();
+                } else {
+                    app_id = null;
+                }
+                LiveGoodsShelvesCard liveGoodsShelvesCard6 = this.b;
+                if (liveGoodsShelvesCard6 != null && (mini_card_extra = liveGoodsShelvesCard6.getMini_card_extra()) != null) {
+                    actualAmount = mini_card_extra.getApp_name();
+                }
+                C2343051Ggu.LJFF(str13, fragmentActivity, place_order_url2, "shelf_card", str14, "button", app_id, actualAmount, mapMapOf);
+                return;
+            }
+            LiveLocalLifeCardData liveLocalLifeCardData = this.a;
+            if (liveLocalLifeCardData == null) {
+                return;
+            }
+            C2340531Gcq c2340531Gcq = C2340531Gcq.LIZ;
+            LiveGoodsShelvesViewModel liveGoodsShelvesViewModel4 = this.j;
+            if (liveGoodsShelvesViewModel4 == null || (str2 = liveGoodsShelvesViewModel4.a) == null) {
+                str2 = "";
+            }
+            Number numberLIZ = C1GT9.LIZ(this.i);
+            c2340531Gcq.getClass();
+            C2340531Gcq.LIZIZ(str2, "button", numberLIZ, null);
+            LiveGoodsShelvesCard liveGoodsShelvesCard7 = this.b;
+            if (liveGoodsShelvesCard7 == null || (web_url = liveGoodsShelvesCard7.getPlace_order_url()) == null || web_url.length() == 0) {
+                LiveGoodsShelvesCard liveGoodsShelvesCard8 = this.b;
+                if (liveGoodsShelvesCard8 != null) {
+                    web_url = liveGoodsShelvesCard8.getWeb_url();
+                } else {
+                    web_url = null;
+                }
+            }
+            GroupPurchaseFlashSale flashSale = liveLocalLifeCardData.getFlashSale();
+            LiveGoodsShelvesCard liveGoodsShelvesCard9 = this.b;
+            if (liveGoodsShelvesCard9 != null) {
+                cardId = liveGoodsShelvesCard9.getCardId();
+            } else {
+                cardId = null;
+            }
+            JSONObject jSONObjectLIZIZ = C2343051Ggu.LIZIZ(web_url, flashSale, cardId);
+            LiveGoodsShelvesViewModel liveGoodsShelvesViewModel5 = this.j;
+            if (liveGoodsShelvesViewModel5 == null || (str3 = liveGoodsShelvesViewModel5.a) == null) {
+                str3 = "";
+            }
+            LiveLocalLifeViewModel liveLocalLifeViewModelLIZ2 = C1511300pK1.LIZ(str3);
+            if (liveLocalLifeViewModelLIZ2 != null) {
+                goodsShelvesDialogFragment = liveLocalLifeViewModelLIZ2.G;
+            } else {
+                goodsShelvesDialogFragment = null;
+            }
+            LiveGoodsShelvesViewModel liveGoodsShelvesViewModel6 = this.j;
+            if (liveGoodsShelvesViewModel6 == null || (str4 = liveGoodsShelvesViewModel6.a) == null) {
+                str4 = "";
+            }
+            LiveLocalLifeRoomInfo liveLocalLifeRoomInfoLIZLLL = C2340481Gcl.LIZLLL(str4);
+            if (goodsShelvesDialogFragment != null) {
+                Pair[] pairArr = new Pair[3];
+                pairArr[0] = TuplesKt.to("life_req_id", liveLocalLifeRoomInfoLIZLLL.getRequestId());
+                pairArr[1] = TuplesKt.to("life_room_id", liveLocalLifeRoomInfoLIZLLL.getRoomId());
+                LiveGoodsShelvesCard liveGoodsShelvesCard10 = this.b;
+                if (liveGoodsShelvesCard10 == null || (component_id3 = liveGoodsShelvesCard10.getComponent_id()) == null) {
+                    component_id3 = "";
+                }
+                pairArr[2] = TuplesKt.to("life_product_id", component_id3);
+                strLIZLLL = C1015650cQa.LIZLLL(goodsShelvesDialogFragment, "c7378.d2786", MapsKt__MapsKt.mutableMapOf(pairArr));
+            } else {
+                strLIZLLL = null;
+            }
+            LiveGoodsShelvesViewModel liveGoodsShelvesViewModel7 = this.j;
+            if (liveGoodsShelvesViewModel7 == null || (str5 = liveGoodsShelvesViewModel7.a) == null) {
+                str5 = "";
+            }
+            LiveGoodsShelvesCard liveGoodsShelvesCard11 = this.b;
+            if (liveGoodsShelvesCard11 != null) {
+                cardId2 = liveGoodsShelvesCard11.getCardId();
+            } else {
+                cardId2 = null;
+            }
+            LiveGoodsShelvesCard liveGoodsShelvesCard12 = this.b;
+            if (liveGoodsShelvesCard12 != null) {
+                component_id = liveGoodsShelvesCard12.getComponent_id();
+            } else {
+                component_id = null;
+            }
+            String strCom_ss_android_ugc_aweme_lancet_MemoryOptLancet_toString = GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_MemoryOptLancet_toString(jSONObjectLIZIZ);
+            Intrinsics.checkNotNullExpressionValue(strCom_ss_android_ugc_aweme_lancet_MemoryOptLancet_toString, "extraJson.toString()");
+            LiveGoodsShelvesCard liveGoodsShelvesCard13 = this.b;
+            LiveGoodsShelvesViewModel liveGoodsShelvesViewModel8 = this.j;
+            if (liveGoodsShelvesViewModel8 == null || (str6 = liveGoodsShelvesViewModel8.a) == null) {
+                str6 = "";
+            }
+            HashMap mapLIZIZ = C2340451Gci.LIZIZ(str6, null);
+            if (liveGoodsShelvesCard13 == null || (component_id2 = liveGoodsShelvesCard13.getComponent_id()) == null) {
+                component_id2 = "";
+            }
+            mapLIZIZ.put("product_id", component_id2);
+            mapLIZIZ.put("confirm_enter_page", "livebroadcasting");
+            LiveGoodsShelvesViewModel liveGoodsShelvesViewModel9 = this.j;
+            if (liveGoodsShelvesViewModel9 == null || (str7 = liveGoodsShelvesViewModel9.a) == null) {
+                str7 = "";
+            }
+            Context context2 = getContext();
+            Intrinsics.checkNotNullExpressionValue(context2, "context");
+            mapLIZIZ.put("confirm_enter_method", C2343111Gh0.LJIIJJI(str7, context2));
+            mapLIZIZ.put("is_recommend_product", "0");
+            mapLIZIZ.put("is_recommend_product", "0");
+            if (liveGoodsShelvesCard13 == null || (request_id = liveGoodsShelvesCard13.getRequest_id()) == null) {
+                request_id = "";
+            }
+            mapLIZIZ.put("spu_rec_req_id", request_id);
+            if (liveGoodsShelvesCard13 == null || (cli_extra = liveGoodsShelvesCard13.getCli_extra()) == null) {
+                cli_extra = "";
+            }
+            mapLIZIZ.put("server_parameter", cli_extra);
+            LiveGoodsShelvesViewModel liveGoodsShelvesViewModel10 = this.j;
+            if (liveGoodsShelvesViewModel10 == null || (str8 = liveGoodsShelvesViewModel10.a) == null) {
+                str8 = "";
+            }
+            C1GSS c1gss2 = this.i;
+            int i2 = this.h;
+            C2343111Gh0.LIZJ(str8, liveGoodsShelvesCard13, mapLIZIZ, c1gss2, i2, C2343111Gh0.LJIIZILJ(liveGoodsShelvesCard13, i2), null);
+            C2343111Gh0.LJII(liveGoodsShelvesCard13, mapLIZIZ);
+            C1GSS c1gss3 = this.i;
+            if (c1gss3 != null) {
+                str9 = c1gss3.LIZ;
+            } else {
+                str9 = null;
+            }
+            C2343111Gh0.LIZ(liveGoodsShelvesCard13, mapLIZIZ, str9, false);
+            String strLIZ = C2340451Gci.LIZ(mapLIZIZ);
+            LiveGoodsShelvesViewModel liveGoodsShelvesViewModel11 = this.j;
+            if (liveGoodsShelvesViewModel11 != null && (listDl1 = liveGoodsShelvesViewModel11.dl1()) != null) {
+                listDl1.add(strLIZ);
+            }
+            LiveGoodsShelvesCard liveGoodsShelvesCard14 = this.b;
+            if (liveGoodsShelvesCard14 != null) {
+                place_order_url = liveGoodsShelvesCard14.getPlace_order_url();
+            } else {
+                place_order_url = null;
+            }
+            String strLIZJ = C2343051Ggu.LIZJ(str5, cardId2, component_id, strCom_ss_android_ugc_aweme_lancet_MemoryOptLancet_toString, "shelf", strLIZ, place_order_url, strLIZLLL);
+            if (LiveLifeSaaSUtil.LJIIIIZZ()) {
+                C1015280cPz.LIZJ("good_order_schema_shelf", MapsKt__MapsJVMKt.mapOf(TuplesKt.to("schema", strLIZJ)));
+            }
+            LiveGoodsShelvesViewModel liveGoodsShelvesViewModel12 = this.j;
+            if (liveGoodsShelvesViewModel12 == null || (str10 = liveGoodsShelvesViewModel12.a) == null) {
+                str10 = "";
+            }
+            LiveLocalLifeCardData liveLocalLifeCardData2 = this.a;
+            if (liveLocalLifeCardData2 != null) {
+                grouponId = liveLocalLifeCardData2.getGrouponId();
+            } else {
+                grouponId = null;
+            }
+            LiveLocalLifeCardData liveLocalLifeCardData3 = this.a;
+            if (liveLocalLifeCardData3 != null) {
+                actualAmount = liveLocalLifeCardData3.getActualAmount();
+            }
+            C2340451Gci.LJ(str10, grouponId, actualAmount);
+            HostServiceUtilsKt.LJJJJI().openSchema(getContext(), strLIZJ);
+            HostServiceUtilsKt.LJJJJ().LJIIZILJ(strLIZJ);
+            LiveGoodsShelvesViewModel liveGoodsShelvesViewModel13 = this.j;
+            if (liveGoodsShelvesViewModel13 != null && (str11 = liveGoodsShelvesViewModel13.a) != null) {
+                str14 = str11;
+            }
+            C1512320pLf.LIZ(str14, "enterLifeOrderPage", "shelf_button", strLIZJ);
+        }
+    }
+
+    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
+    public ButtonBuy(Context context, AttributeSet attributeSet) {
+        this(context, attributeSet, 0);
+        Intrinsics.checkNotNullParameter(context, "context");
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ButtonBuy(Context context, AttributeSet attributeSet, int i) {
+        super(context, attributeSet, 0);
+        Intrinsics.checkNotNullParameter(context, "context");
+        this.c = "0";
+        this.h = 1;
+        GradientDrawable gradientDrawable = new GradientDrawable();
+        gradientDrawable.setCornerRadius(C2321321Fmx.LIZIZ(4));
+        gradientDrawable.setColor(GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ColorLancet_parseColor("#FE2C55"));
+        setBackground(gradientDrawable);
+        setTextSize(1, 13.0f);
+        GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_jarvis_UserActionLancet_setOnClickListener_com_ss_android_ugc_aweme_lancet_ViewClickLancet_setOnClickListener_com_ss_android_ugc_aweme_lancet_AdViewClickLancet_setOnClickListener_com_bytedance_timon_scenecontext_lancet_SceneContextLancet$ViewLancet_setOnClickListener(this, new ACListenerS87S0100000_51(this, 0));
+        GlobalProxyLancet.com_bytedance_timon_scenecontext_lancet_SceneContextLancet$ViewLancet_setOnTouchListener(this, new ATListenerS655S0100000_51(this, 0));
+    }
+
+    public final void LJIL(LiveLocalLifeCardData liveLocalLifeCardData, LiveGoodsShelvesCard liveGoodsShelvesCard, Function0 onItemClick, String isPoiShow, boolean z, int i, C1GSS c1gss, LiveGoodsShelvesViewModel liveGoodsShelvesViewModel) {
+        LiveLocalLifeCardData liveLocalLifeCardData2;
+        Long stock;
+        String buyButtonText;
+        TicketInfo ticketInfo;
+        float f;
+        LiveLocalLifeCardData liveLocalLifeCardData3;
+        LiveLocalLifeCardData liveLocalLifeCardData4;
+        GroupPurchaseFlashSale flashSale;
+        Long stock2;
+        Intrinsics.checkNotNullParameter(onItemClick, "onItemClick");
+        Intrinsics.checkNotNullParameter(isPoiShow, "isPoiShow");
+        this.a = liveLocalLifeCardData;
+        this.b = liveGoodsShelvesCard;
+        this.e = onItemClick;
+        this.c = isPoiShow;
+        this.f = false;
+        this.g = z;
+        this.h = i;
+        this.i = c1gss;
+        this.j = liveGoodsShelvesViewModel;
+        if (liveLocalLifeCardData == null) {
+            return;
+        }
+        boolean z2 = true;
+        if (!C2343111Gh0.LJIJ(liveLocalLifeCardData) ? (liveLocalLifeCardData2 = this.a) == null || (stock = liveLocalLifeCardData2.getStock()) == null || stock.longValue() != 0 : ((liveLocalLifeCardData3 = this.a) == null || (stock2 = liveLocalLifeCardData3.getStock()) == null || stock2.longValue() != 0) && ((liveLocalLifeCardData4 = this.a) == null || (flashSale = liveLocalLifeCardData4.getFlashSale()) == null || flashSale.getLeftQuantity() != 0)) {
+            z2 = false;
+        }
+        this.d = z2;
+        DisplayControl displayControl = liveLocalLifeCardData.getDisplayControl();
+        String strLIZIZ = null;
+        if (displayControl != null) {
+            buyButtonText = displayControl.getBuyButtonText();
+        } else {
+            buyButtonText = null;
+        }
+        if (!TextUtils.isEmpty(buyButtonText)) {
+            DisplayControl displayControl2 = liveLocalLifeCardData.getDisplayControl();
+            if (displayControl2 != null) {
+                strLIZIZ = displayControl2.getBuyButtonText();
+            }
+        } else if (!C2343111Gh0.LJIJJLI(liveLocalLifeCardData)) {
+            strLIZIZ = C2340471Gck.LIZIZ(R.string.__res_0x7f115258);
+        } else if (this.d) {
+            strLIZIZ = C2340471Gck.LIZIZ(R.string.__res_0x7f115259);
+        } else {
+            List<TicketInfo> tickets = liveLocalLifeCardData.getTickets();
+            if (tickets != null && (ticketInfo = tickets.get(0)) != null) {
+                strLIZIZ = ticketInfo.getPostTicketPrice();
+            }
+            if (C2340471Gck.LIZJ(strLIZIZ)) {
+                strLIZIZ = C2340471Gck.LIZIZ(R.string.__res_0x7f11525a);
+            } else {
+                strLIZIZ = C2340471Gck.LIZIZ(R.string.__res_0x7f115257);
+            }
+        }
+        setText(strLIZIZ);
+        if (!this.d && C2343111Gh0.LJIJJLI(liveLocalLifeCardData)) {
+            f = 1.0f;
+        } else {
+            f = 0.5f;
+        }
+        setAlpha(f);
+    }
+}

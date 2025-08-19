@@ -1,0 +1,38 @@
+package X;
+
+import com.ss.android.ugc.bytex.kt_intermediate.lib.CheckNpe;
+import java.util.Objects;
+
+/* renamed from: X.0Q1p, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes8.dex */
+public final class C667900Q1p {
+    public final int LIZ;
+    public final int LIZIZ;
+
+    public final Object[] LIZ() {
+        return new Object[]{Integer.valueOf(this.LIZ), Integer.valueOf(this.LIZIZ)};
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj instanceof C667900Q1p) {
+            return CheckNpe.checkEqual(((C667900Q1p) obj).LIZ(), LIZ());
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return Objects.hash(LIZ());
+    }
+
+    public final String toString() {
+        return CheckNpe.toStringFormat("StateBeforeUpdateConfig:%s,%s", LIZ());
+    }
+
+    public C667900Q1p(int i, int i2) {
+        this.LIZ = i;
+        this.LIZIZ = i2;
+    }
+}

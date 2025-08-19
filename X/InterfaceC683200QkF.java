@@ -1,0 +1,6 @@
+package X;
+
+/* renamed from: X.0QkF, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes9.dex */
+public interface InterfaceC683200QkF extends InterfaceC383470Ety {
+}

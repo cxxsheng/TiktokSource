@@ -1,0 +1,16 @@
+package com.ss.android.ugc.aweme.im.group.impl.business.setting.config.setting;
+
+import com.bytedance.ies.abmock.annotations.Group;
+import com.bytedance.ies.abmock.settings.SettingsKey;
+import kotlin.Lazy;
+import kotlin.LazyKt__LazyJVMKt;
+import kotlin.jvm.internal.AFLambdaS304S0000000_8;
+
+@SettingsKey("im_group_notice_text_config")
+/* loaded from: classes54.dex */
+public final class IMGroupAnnounceSettings {
+
+    @Group(isDefault = true)
+    public static final GroupAnnounceConfigModel LIZ = new GroupAnnounceConfigModel();
+    public static final Lazy LIZIZ = LazyKt__LazyJVMKt.lazy(AFLambdaS304S0000000_8.get$arr$(206));
+}

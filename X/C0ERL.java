@@ -1,0 +1,152 @@
+package X;
+
+import com.bytedance.kmp.aweme.CollectMaterial;
+import com.bytedance.kmp.aweme.OriginalMaterial$$serializer$annotationImpl$kotlinx_serialization_protobuf_ProtoNumber$0;
+import kotlin.Deprecated;
+import kotlin.DeprecationLevel;
+import kotlin.jvm.internal.Intrinsics;
+import kotlinx.serialization.KSerializer;
+import kotlinx.serialization.UnknownFieldException;
+import kotlinx.serialization.builtins.BuiltinSerializersKt;
+import kotlinx.serialization.descriptors.SerialDescriptor;
+import kotlinx.serialization.encoding.CompositeDecoder;
+import kotlinx.serialization.encoding.CompositeEncoder;
+import kotlinx.serialization.encoding.Decoder;
+import kotlinx.serialization.encoding.Encoder;
+import kotlinx.serialization.internal.GeneratedSerializer;
+import kotlinx.serialization.internal.IntSerializer;
+import kotlinx.serialization.internal.PluginGeneratedSerialDescriptor;
+import kotlinx.serialization.internal.StringSerializer;
+
+@Deprecated(level = DeprecationLevel.HIDDEN, message = "This synthesized declaration should not be used directly")
+/* renamed from: X.0ERL, reason: invalid class name */
+/* loaded from: classes54.dex */
+public /* synthetic */ class C0ERL implements GeneratedSerializer<CollectMaterial> {
+    public static final C0ERL LIZ;
+    public static final PluginGeneratedSerialDescriptor LIZIZ;
+
+    @Override // kotlinx.serialization.KSerializer, kotlinx.serialization.SerializationStrategy, kotlinx.serialization.DeserializationStrategy
+    public final SerialDescriptor getDescriptor() {
+        return LIZIZ;
+    }
+
+    @Override // kotlinx.serialization.internal.GeneratedSerializer
+    public final KSerializer<?>[] typeParametersSerializers() {
+        return GeneratedSerializer.DefaultImpls.typeParametersSerializers(this);
+    }
+
+    @Override // kotlinx.serialization.internal.GeneratedSerializer
+    public final KSerializer<?>[] childSerializers() {
+        IntSerializer intSerializer = IntSerializer.INSTANCE;
+        StringSerializer stringSerializer = StringSerializer.INSTANCE;
+        return new KSerializer[]{BuiltinSerializersKt.getNullable(intSerializer), BuiltinSerializersKt.getNullable(stringSerializer), BuiltinSerializersKt.getNullable(intSerializer), BuiltinSerializersKt.getNullable(intSerializer), BuiltinSerializersKt.getNullable(stringSerializer)};
+    }
+
+    static {
+        C0ERL c0erl = new C0ERL();
+        LIZ = c0erl;
+        PluginGeneratedSerialDescriptor pluginGeneratedSerialDescriptor = new PluginGeneratedSerialDescriptor("com.bytedance.kmp.aweme.CollectMaterial", c0erl, 5);
+        pluginGeneratedSerialDescriptor.addElement("material_type", true);
+        pluginGeneratedSerialDescriptor.pushAnnotation(new OriginalMaterial$$serializer$annotationImpl$kotlinx_serialization_protobuf_ProtoNumber$0(1));
+        pluginGeneratedSerialDescriptor.addElement("material_id", true);
+        pluginGeneratedSerialDescriptor.pushAnnotation(new OriginalMaterial$$serializer$annotationImpl$kotlinx_serialization_protobuf_ProtoNumber$0(2));
+        pluginGeneratedSerialDescriptor.addElement("mv_type", true);
+        pluginGeneratedSerialDescriptor.pushAnnotation(new OriginalMaterial$$serializer$annotationImpl$kotlinx_serialization_protobuf_ProtoNumber$0(3));
+        pluginGeneratedSerialDescriptor.addElement("aigc_type", true);
+        pluginGeneratedSerialDescriptor.pushAnnotation(new OriginalMaterial$$serializer$annotationImpl$kotlinx_serialization_protobuf_ProtoNumber$0(4));
+        pluginGeneratedSerialDescriptor.addElement("game_id", true);
+        pluginGeneratedSerialDescriptor.pushAnnotation(new OriginalMaterial$$serializer$annotationImpl$kotlinx_serialization_protobuf_ProtoNumber$0(5));
+        LIZIZ = pluginGeneratedSerialDescriptor;
+    }
+
+    @Override // kotlinx.serialization.DeserializationStrategy
+    public final Object deserialize(Decoder decoder) {
+        int i;
+        String str;
+        Integer num;
+        Integer num2;
+        String str2;
+        Integer num3;
+        Intrinsics.checkNotNullParameter(decoder, "decoder");
+        PluginGeneratedSerialDescriptor pluginGeneratedSerialDescriptor = LIZIZ;
+        CompositeDecoder compositeDecoderBeginStructure = decoder.beginStructure(pluginGeneratedSerialDescriptor);
+        Integer num4 = null;
+        if (compositeDecoderBeginStructure.decodeSequentially()) {
+            IntSerializer intSerializer = IntSerializer.INSTANCE;
+            num3 = (Integer) compositeDecoderBeginStructure.decodeNullableSerializableElement(pluginGeneratedSerialDescriptor, 0, intSerializer, null);
+            StringSerializer stringSerializer = StringSerializer.INSTANCE;
+            str = (String) compositeDecoderBeginStructure.decodeNullableSerializableElement(pluginGeneratedSerialDescriptor, 1, stringSerializer, null);
+            num = (Integer) compositeDecoderBeginStructure.decodeNullableSerializableElement(pluginGeneratedSerialDescriptor, 2, intSerializer, null);
+            num2 = (Integer) compositeDecoderBeginStructure.decodeNullableSerializableElement(pluginGeneratedSerialDescriptor, 3, intSerializer, null);
+            str2 = (String) compositeDecoderBeginStructure.decodeNullableSerializableElement(pluginGeneratedSerialDescriptor, 4, stringSerializer, null);
+            i = 31;
+        } else {
+            i = 0;
+            str = null;
+            num = null;
+            num2 = null;
+            str2 = null;
+            while (true) {
+                int iDecodeElementIndex = compositeDecoderBeginStructure.decodeElementIndex(pluginGeneratedSerialDescriptor);
+                if (iDecodeElementIndex != -1) {
+                    if (iDecodeElementIndex != 0) {
+                        if (iDecodeElementIndex != 1) {
+                            if (iDecodeElementIndex != 2) {
+                                if (iDecodeElementIndex != 3) {
+                                    if (iDecodeElementIndex == 4) {
+                                        str2 = (String) compositeDecoderBeginStructure.decodeNullableSerializableElement(pluginGeneratedSerialDescriptor, 4, StringSerializer.INSTANCE, str2);
+                                        i |= 16;
+                                    } else {
+                                        throw new UnknownFieldException(iDecodeElementIndex);
+                                    }
+                                } else {
+                                    num2 = (Integer) compositeDecoderBeginStructure.decodeNullableSerializableElement(pluginGeneratedSerialDescriptor, 3, IntSerializer.INSTANCE, num2);
+                                    i |= 8;
+                                }
+                            } else {
+                                num = (Integer) compositeDecoderBeginStructure.decodeNullableSerializableElement(pluginGeneratedSerialDescriptor, 2, IntSerializer.INSTANCE, num);
+                                i |= 4;
+                            }
+                        } else {
+                            str = (String) compositeDecoderBeginStructure.decodeNullableSerializableElement(pluginGeneratedSerialDescriptor, 1, StringSerializer.INSTANCE, str);
+                            i |= 2;
+                        }
+                    } else {
+                        num4 = (Integer) compositeDecoderBeginStructure.decodeNullableSerializableElement(pluginGeneratedSerialDescriptor, 0, IntSerializer.INSTANCE, num4);
+                        i |= 1;
+                    }
+                } else {
+                    num3 = num4;
+                    break;
+                }
+            }
+        }
+        compositeDecoderBeginStructure.endStructure(pluginGeneratedSerialDescriptor);
+        return new CollectMaterial(i, num3, num, num2, str, str2);
+    }
+
+    @Override // kotlinx.serialization.SerializationStrategy
+    public final void serialize(Encoder encoder, Object obj) {
+        CollectMaterial value = (CollectMaterial) obj;
+        Intrinsics.checkNotNullParameter(encoder, "encoder");
+        Intrinsics.checkNotNullParameter(value, "value");
+        PluginGeneratedSerialDescriptor pluginGeneratedSerialDescriptor = LIZIZ;
+        CompositeEncoder compositeEncoderBeginStructure = encoder.beginStructure(pluginGeneratedSerialDescriptor);
+        if (compositeEncoderBeginStructure.shouldEncodeElementDefault(pluginGeneratedSerialDescriptor, 0) || value.LIZ != null) {
+            compositeEncoderBeginStructure.encodeNullableSerializableElement(pluginGeneratedSerialDescriptor, 0, IntSerializer.INSTANCE, value.LIZ);
+        }
+        if (compositeEncoderBeginStructure.shouldEncodeElementDefault(pluginGeneratedSerialDescriptor, 1) || value.LIZIZ != null) {
+            compositeEncoderBeginStructure.encodeNullableSerializableElement(pluginGeneratedSerialDescriptor, 1, StringSerializer.INSTANCE, value.LIZIZ);
+        }
+        if (compositeEncoderBeginStructure.shouldEncodeElementDefault(pluginGeneratedSerialDescriptor, 2) || value.LIZJ != null) {
+            compositeEncoderBeginStructure.encodeNullableSerializableElement(pluginGeneratedSerialDescriptor, 2, IntSerializer.INSTANCE, value.LIZJ);
+        }
+        if (compositeEncoderBeginStructure.shouldEncodeElementDefault(pluginGeneratedSerialDescriptor, 3) || value.LIZLLL != null) {
+            compositeEncoderBeginStructure.encodeNullableSerializableElement(pluginGeneratedSerialDescriptor, 3, IntSerializer.INSTANCE, value.LIZLLL);
+        }
+        if (compositeEncoderBeginStructure.shouldEncodeElementDefault(pluginGeneratedSerialDescriptor, 4) || value.LJ != null) {
+            compositeEncoderBeginStructure.encodeNullableSerializableElement(pluginGeneratedSerialDescriptor, 4, StringSerializer.INSTANCE, value.LJ);
+        }
+        compositeEncoderBeginStructure.endStructure(pluginGeneratedSerialDescriptor);
+    }
+}

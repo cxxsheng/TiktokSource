@@ -1,0 +1,18 @@
+package X;
+
+import com.bytedance.tools.kcp.modelx.runtime.FlexDataNode;
+import com.bytedance.tools.kcp.modelx.runtime.ReflectiveFlexDataNode;
+import java.util.ArrayList;
+import kotlin.jvm.internal.Reflection;
+
+/* renamed from: X.0A4G, reason: invalid class name */
+/* loaded from: classes51.dex */
+public final class C0A4G implements InterfaceC2508409lX {
+    public static final C21247717yi b = new C21247717yi(C0A4G.class, new C21247617yh("webcast.data.Rating"), new ArrayList(), C21247217yd.LIZIZ(Reflection.getOrCreateKotlinClass(C0A4G.class)));
+    public final transient ReflectiveFlexDataNode a = new ReflectiveFlexDataNode(this);
+
+    @Override // X.InterfaceC2508409lX
+    public final FlexDataNode getDataNode() {
+        return this.a;
+    }
+}

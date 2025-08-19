@@ -1,0 +1,15 @@
+package com.ss.android.ugc.aweme.im.sdk.model;
+
+import com.google.gson.annotations.SerializedName;
+import com.ss.android.ugc.aweme.base.api.BaseResponse;
+
+/* loaded from: classes17.dex */
+public final class SharkResponse extends BaseResponse {
+
+    @SerializedName("valid_time")
+    public final Long a;
+
+    public final Long LJJLIIIJLJLI() {
+        return this.a;
+    }
+}

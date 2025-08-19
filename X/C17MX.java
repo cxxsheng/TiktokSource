@@ -1,0 +1,40 @@
+package X;
+
+import androidx.lifecycle.Observer;
+import com.bytedance.android.livesdk.chatroom.end.LiveEndRecommendWidget;
+import com.bytedance.ies.sdk.widgets.KVData;
+import kotlin.Function;
+import kotlin.jvm.internal.FunctionAdapter;
+import kotlin.jvm.internal.FunctionReferenceImpl;
+import kotlin.jvm.internal.Intrinsics;
+
+/* renamed from: X.17MX, reason: invalid class name */
+/* loaded from: classes39.dex */
+public /* synthetic */ class C17MX implements Observer, FunctionAdapter {
+    public final /* synthetic */ LiveEndRecommendWidget a;
+
+    public C17MX(LiveEndRecommendWidget liveEndRecommendWidget) {
+        this.a = liveEndRecommendWidget;
+    }
+
+    public final boolean equals(Object obj) {
+        if ((obj instanceof Observer) && (obj instanceof FunctionAdapter)) {
+            return Intrinsics.areEqual(getFunctionDelegate(), ((FunctionAdapter) obj).getFunctionDelegate());
+        }
+        return false;
+    }
+
+    @Override // kotlin.jvm.internal.FunctionAdapter
+    public final Function<?> getFunctionDelegate() {
+        return new FunctionReferenceImpl(1, this.a, LiveEndRecommendWidget.class, "onChanged", "onChanged(Lcom/bytedance/ies/sdk/widgets/KVData;)V", 0);
+    }
+
+    public final int hashCode() {
+        return getFunctionDelegate().hashCode();
+    }
+
+    @Override // androidx.lifecycle.Observer
+    public final void onChanged(Object obj) throws NumberFormatException {
+        this.a.onChanged((KVData) obj);
+    }
+}

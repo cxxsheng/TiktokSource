@@ -1,0 +1,72 @@
+package com.bytedance.ies.ugc.aweme.cube;
+
+import X.C0M06;
+import com.bytedance.ies.ugc.aweme.cube.api.config.CubeConfig;
+import com.bytedance.ies.ugc.aweme.cube.api.i.IPoiLynxKitDelegate;
+import java.util.List;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.BaseContinuationImpl;
+import kotlin.coroutines.jvm.internal.Boxing;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.functions.Function2;
+import kotlin.jvm.internal.ALambdaS477S0200000_4;
+import kotlin.jvm.internal.Ref;
+import kotlinx.coroutines.BuildersKt__Builders_commonKt;
+import kotlinx.coroutines.CoroutineScope;
+
+@DebugMetadata(c = "com.bytedance.ies.ugc.aweme.cube.CubeDelegateManager$startCreate$2$1", f = "CubeDelegateManager.kt", i = {}, l = {}, m = "invokeSuspend", n = {}, s = {})
+/* loaded from: classes45.dex */
+public final class CubeDelegateManager$startCreate$2$1 extends SuspendLambda implements Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+    public final /* synthetic */ CubeConfig $config;
+    public final /* synthetic */ int $key;
+    public final /* synthetic */ Function1<Throwable, Unit> $onCompletion;
+    public int label;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    /* JADX WARN: Multi-variable type inference failed */
+    public CubeDelegateManager$startCreate$2$1(int i, CubeConfig cubeConfig, Function1<? super Throwable, Unit> function1, Continuation<? super CubeDelegateManager$startCreate$2$1> continuation) {
+        super(2, continuation);
+        this.$key = i;
+        this.$config = cubeConfig;
+        this.$onCompletion = function1;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+        return new CubeDelegateManager$startCreate$2$1(this.$key, this.$config, this.$onCompletion, continuation);
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(CoroutineScope coroutineScope, Continuation<? super Unit> continuation) {
+        return ((BaseContinuationImpl) create(coroutineScope, continuation)).invokeSuspend(Unit.INSTANCE);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        if (this.label == 0) {
+            ResultKt.throwOnFailure(obj);
+            Ref.ObjectRef objectRef = new Ref.ObjectRef();
+            int i = this.$key;
+            CubeConfig cubeConfig = this.$config;
+            IPoiLynxKitDelegate iPoiLynxKitDelegateLJFF = CubeDelegateManager.LJFF(i, null, cubeConfig, OperationType.OPERATION_PRE_CREATE, new ALambdaS477S0200000_4(cubeConfig, (CubeConfig) objectRef, (Ref.ObjectRef<Throwable>) 9));
+            if (iPoiLynxKitDelegateLJFF != null) {
+                List<IPoiLynxKitDelegate> list = CubeDelegateManager.LIZJ.get(Boxing.boxInt(this.$key));
+                if (list != null) {
+                    Boxing.boxBoolean(list.add(iPoiLynxKitDelegateLJFF));
+                }
+            }
+            Function1<Throwable, Unit> function1 = this.$onCompletion;
+            if (function1 != null) {
+                BuildersKt__Builders_commonKt.launch$default(C0M06.LIZIZ, null, null, new CubeDelegateManager$startCreate$2$1$3$1(function1, objectRef, null), 3, null);
+            }
+            return Unit.INSTANCE;
+        }
+        throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+    }
+}

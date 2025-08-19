@@ -1,0 +1,10 @@
+package X;
+
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+/* renamed from: X.0Eus, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes54.dex */
+public final class C384030Eus {
+    public final Map<String, C1729990v0k> LIZ = new LinkedHashMap();
+}

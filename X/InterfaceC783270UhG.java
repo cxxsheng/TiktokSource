@@ -1,0 +1,6 @@
+package X;
+
+/* renamed from: X.0UhG, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes13.dex */
+public interface InterfaceC783270UhG {
+}

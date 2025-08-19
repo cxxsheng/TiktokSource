@@ -1,0 +1,7 @@
+package X;
+
+/* renamed from: X.0m2R, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes24.dex */
+public interface InterfaceC1385080m2R {
+    boolean LJFF();
+}

@@ -1,0 +1,9 @@
+package X;
+
+import java.util.Map;
+
+/* renamed from: X.0aut, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes16.dex */
+public interface InterfaceC957560aut {
+    void LIZJ(Map map);
+}

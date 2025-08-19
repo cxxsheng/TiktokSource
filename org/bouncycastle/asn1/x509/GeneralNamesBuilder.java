@@ -1,0 +1,31 @@
+package org.bouncycastle.asn1.x509;
+
+import java.util.Vector;
+
+/* loaded from: classes41.dex */
+public class GeneralNamesBuilder {
+    public Vector names = new Vector();
+
+    public GeneralNamesBuilder addName(GeneralName generalName) {
+        this.names.addElement(generalName);
+        return this;
+    }
+
+    public GeneralNamesBuilder addNames(GeneralNames generalNames) {
+        GeneralName[] names = generalNames.getNames();
+        for (int i = 0; i != names.length; i++) {
+            this.names.addElement(names[i]);
+        }
+        return this;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public GeneralNames build() {
+        int size = this.names.size();
+        GeneralName[] generalNameArr = new GeneralName[size];
+        for (int i = 0; i != size; i++) {
+            generalNameArr[i] = this.names.elementAt(i);
+        }
+        return new GeneralNames(generalNameArr);
+    }
+}

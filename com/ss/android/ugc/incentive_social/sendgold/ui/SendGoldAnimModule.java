@@ -1,0 +1,47 @@
+package com.ss.android.ugc.incentive_social.sendgold.ui;
+
+import android.content.Context;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import com.GlobalProxyLancet;
+import com.ss.android.ugc.aweme.R;
+import com.ss.android.ugc.aweme.feed.model.VideoItemParams;
+import com.ss.android.ugc.aweme.kiwi.model.QModel;
+import com.ss.android.ugc.aweme.kiwi.presenter.QIPresenter;
+import com.ss.android.ugc.aweme.kiwi.ui.QUIModule;
+import com.ss.android.ugc.incentive_social.sendgold.vm.SendGoldAnimPresenter;
+import kotlin.jvm.internal.Intrinsics;
+
+/* loaded from: classes18.dex */
+public final class SendGoldAnimModule extends QUIModule {
+    @Override // com.ss.android.ugc.aweme.kiwi.ui.QUIModule
+    public final String moduleName() {
+        return "SendGoldAnimModule";
+    }
+
+    @Override // com.ss.android.ugc.aweme.kiwi.ui.QUIModule
+    public final QIPresenter presenter() {
+        return new SendGoldAnimPresenter();
+    }
+
+    public SendGoldAnimModule(int i) {
+        super(i);
+    }
+
+    @Override // com.ss.android.ugc.aweme.kiwi.ui.QUIModule
+    public final int visibility(QModel qModel) {
+        if (qModel != null && (qModel instanceof VideoItemParams)) {
+            return 0;
+        }
+        return 8;
+    }
+
+    @Override // com.ss.android.ugc.aweme.kiwi.ui.QUIModule
+    public final View onCreateView(Context context, ViewGroup viewGroup) throws Throwable {
+        Intrinsics.checkNotNullParameter(context, "context");
+        View viewCom_ss_android_ugc_aweme_lancet_ViewInflateLancet_inflate = GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ViewInflateLancet_inflate(LayoutInflater.from(context), R.layout.__res_0x7f0d14cb, viewGroup, false);
+        Intrinsics.checkNotNullExpressionValue(viewCom_ss_android_ugc_aweme_lancet_ViewInflateLancet_inflate, "inflate(...)");
+        return viewCom_ss_android_ugc_aweme_lancet_ViewInflateLancet_inflate;
+    }
+}

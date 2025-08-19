@@ -1,0 +1,5 @@
+package com.lynx.xelement.input;
+
+/* loaded from: classes46.dex */
+public class LynxUIInputNGShadowNode extends LynxUIInputShadowNode {
+}

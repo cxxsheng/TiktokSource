@@ -1,0 +1,25 @@
+package com.bytedance.minigame.merge.appbase.service.protocol.file.entity;
+
+/* loaded from: classes43.dex */
+public enum ResultType {
+    SUCCESS,
+    PARAM_ERROR,
+    READ_PERMISSION_DENIED,
+    WRITE_PERMISSION_DENIED,
+    OPERATE_PERMISSION_DENIED,
+    NO_SUCH_FILE,
+    PARENT_FILE_NOT_EXIST,
+    OVER_SIZE,
+    DIR_NOT_EMPTY,
+    ALREADY_EXIST,
+    NOT_FILE,
+    NOT_DIRECTORY,
+    FAIL,
+    UNZIP_OPEN_FILE_FAIL,
+    INVALID_FILE_DESCRIPTOR,
+    BAD_FILE_DESCRIPTOR,
+    OPEN_FLAG_IS_NOT_PERMITTED,
+    CANNOT_OPERATE_PKG_FILE,
+    ILLEGAL_OPERATE_ON_DIR,
+    OPEN_FILE_FAIL_WITH_FLAG
+}

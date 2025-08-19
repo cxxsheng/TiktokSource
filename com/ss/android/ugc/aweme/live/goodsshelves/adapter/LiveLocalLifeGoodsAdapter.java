@@ -1,0 +1,477 @@
+package com.ss.android.ugc.aweme.live.goodsshelves.adapter;
+
+import X.C01JR;
+import X.C0JYB;
+import X.C1FAR;
+import X.C1FZO;
+import X.C1GS9;
+import X.C2236861Ca1;
+import X.C2243901ClN;
+import X.C2340461Gcj;
+import X.C2342241Gfb;
+import X.C2342271Gfe;
+import X.C2342311Gfi;
+import X.C2342441Gfv;
+import X.C2343021Ggr;
+import X.C2343201Gh9;
+import Y.ACListenerS26S0400000_51;
+import android.os.SystemClock;
+import androidx.fragment.app.FragmentActivity;
+import androidx.lifecycle.MutableLiveData;
+import androidx.recyclerview.widget.RecyclerView;
+import com.GlobalProxyLancet;
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.ies.abmock.ABManager;
+import com.bytedance.memoryx.StringBuilderCache;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import com.ss.android.agilelogger.ALog;
+import com.ss.android.ugc.aweme.live.dsl.LiveLocalLifeDSLEngine;
+import com.ss.android.ugc.aweme.live.dsl.LiveLocalLiveDSLSourceProvider;
+import com.ss.android.ugc.aweme.live.dsl.shelf.LiveLocalLifeShelfDSLEngine;
+import com.ss.android.ugc.aweme.live.experiment.LiveLocalLifeMultiThreadOPT;
+import com.ss.android.ugc.aweme.live.goodsshelves.bean.LiveGoodsShelvesCard;
+import com.ss.android.ugc.aweme.live.goodsshelves.bean.LiveGoodsShelvesResponse;
+import com.ss.android.ugc.aweme.live.goodsshelves.viewholder.LiveLocalLifeGoodsShelvesViewHolder;
+import com.ss.android.ugc.aweme.live.goodsshelves.viewmodel.LiveGoodsShelvesViewModel;
+import com.ss.android.ugc.aweme.live.msgcenter.MsgCenter;
+import com.ss.android.ugc.aweme.live.util.LiveLocalLifeUtil;
+import java.lang.ref.WeakReference;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import kotlin.Unit;
+import kotlin.collections.CollectionsKt__CollectionsKt;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.ALambdaS575S0200000_50;
+import kotlin.jvm.internal.ALambdaS882S0100000_51;
+import kotlin.jvm.internal.Intrinsics;
+
+/* loaded from: classes48.dex */
+public final class LiveLocalLifeGoodsAdapter extends RecyclerView.Adapter<RecyclerView.ViewHolder> {
+    public final Function0<Unit> a;
+    public final Function1<Boolean, Unit> b;
+    public final ArrayList<LiveGoodsShelvesCard> c;
+    public int d;
+    public LiveGoodsShelvesResponse e;
+    public C2342241Gfb f;
+    public int g;
+    public FragmentActivity h;
+    public int i;
+    public RecyclerView.ViewHolder j;
+    public LiveGoodsShelvesViewModel k;
+    public RecyclerView.LayoutManager l;
+
+    /* renamed from: m, reason: collision with root package name */
+    public C1GS9 f11038m;
+    public boolean n;
+    public boolean o;
+    public final C2243901ClN p;
+
+    public final void LLLLIL() {
+        C2342241Gfb c2342241Gfb = this.f;
+        if (c2342241Gfb != null) {
+            c2342241Gfb.LJIIIZ(null, new ALambdaS882S0100000_51(this, 279));
+        }
+    }
+
+    public final String LLLLL() {
+        LiveLocalLifeShelfDSLEngine liveLocalLifeShelfDSLEngine;
+        String str;
+        LiveGoodsShelvesViewModel liveGoodsShelvesViewModel = this.k;
+        if (liveGoodsShelvesViewModel == null || (liveLocalLifeShelfDSLEngine = liveGoodsShelvesViewModel.F) == null || (str = liveLocalLifeShelfDSLEngine.LJIIIZ) == null) {
+            return LiveLocalLiveDSLSourceProvider.LIZJ();
+        }
+        return str;
+    }
+
+    public final boolean LLLLLJIL() {
+        C2342241Gfb c2342241Gfb;
+        if (!C01JR.LIZ() || (c2342241Gfb = this.f) == null || !c2342241Gfb.LJFF(true)) {
+            return false;
+        }
+        boolean z = LiveLocalLifeDSLEngine.LIZ;
+        if (!LiveLocalLifeDSLEngine.LIZIZ("live_life_shelf_item", LLLLL())) {
+            return false;
+        }
+        return true;
+    }
+
+    public final void LLLLLJLJLL() {
+        List<Map<String, Object>> listLIZLLL;
+        LinkedHashMap linkedHashMap = new LinkedHashMap();
+        C2342241Gfb c2342241Gfb = this.f;
+        if (c2342241Gfb != null && (listLIZLLL = c2342241Gfb.LIZLLL()) != null) {
+            linkedHashMap.put("data", listLIZLLL);
+        }
+        MsgCenter.a.LJFF(new C2236861Ca1("live_life_deliver_list_to_topbar", linkedHashMap, null, 4));
+    }
+
+    @Override // androidx.recyclerview.widget.RecyclerView.Adapter
+    public final int getItemCount() {
+        int size;
+        if (this.c.size() <= 0) {
+            size = 0;
+        } else if (LiveLocalLifeMultiThreadOPT.LIZIZ() && !this.n && this.g < this.c.size()) {
+            size = this.g;
+        } else {
+            size = this.c.size();
+        }
+        if (this.i == 2 && size == 0) {
+            return 0;
+        }
+        return size;
+    }
+
+    @Override // androidx.recyclerview.widget.RecyclerView.Adapter
+    public final long getItemId(int i) {
+        try {
+            return Long.parseLong(this.c.get(i).getCardId()) * this.c.get(i).getCloneFlag();
+        } catch (Exception e) {
+            CatcherTrace.reportThrowable(e, "c.s.a.u.aw.l.goo1.ada.liv644", "gitid", "java/lang/Exception", ProfileManager.VERSION);
+            return i;
+        }
+    }
+
+    public final void LLLLJI(String reason) {
+        Intrinsics.checkNotNullParameter(reason, "reason");
+        if (!this.n && this.f != null) {
+            if (LiveLocalLifeMultiThreadOPT.LIZIZ()) {
+                StringBuilder sb = StringBuilderCache.get();
+                sb.append("multi thread intercept forceSync ");
+                sb.append(reason);
+                sb.append(' ');
+                ALog.d("LiveLocalLifeGoodsAdapter", StringBuilderCache.release(sb));
+                return;
+            }
+            StringBuilder sb2 = StringBuilderCache.get();
+            sb2.append("force load data due to ");
+            sb2.append(reason);
+            ALog.d("LiveLocalLifeGoodsAdapter", StringBuilderCache.release(sb2));
+            this.n = true;
+            C2342241Gfb c2342241Gfb = this.f;
+            if (c2342241Gfb != null) {
+                c2342241Gfb.LJIIIZ(null, null);
+            }
+        }
+    }
+
+    @Override // androidx.recyclerview.widget.RecyclerView.Adapter
+    public final int getItemViewType(int i) {
+        if (LLLLLJIL() && i < this.c.size() && this.c.get(i).getCardDynamicType() >= 2) {
+            return 8;
+        }
+        if (C2340461Gcj.LIZJ(C2342311Gfi.LJIIZILJ()) && this.f != null) {
+            if (i < this.c.size() && this.c.get(i).getCardDynamicType() >= 1) {
+                return 7;
+            }
+            return 0;
+        }
+        ALog.d("lynx_list", "cardDynamicType is native");
+        return 0;
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:36:0x00a5  */
+    /* JADX WARN: Removed duplicated region for block: B:40:0x00af  */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final void LLLLLLL(com.ss.android.ugc.aweme.live.message.LiveLocalLifeMessage r14) {
+        /*
+            Method dump skipped, instructions count: 369
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.ss.android.ugc.aweme.live.goodsshelves.adapter.LiveLocalLifeGoodsAdapter.LLLLLLL(com.ss.android.ugc.aweme.live.message.LiveLocalLifeMessage):void");
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public LiveLocalLifeGoodsAdapter(Function0<Unit> checkShowListener, Function1<? super Boolean, Unit> function1) {
+        Intrinsics.checkNotNullParameter(checkShowListener, "checkShowListener");
+        this.a = checkShowListener;
+        this.b = function1;
+        this.c = new ArrayList<>();
+        this.g = 4;
+        this.i = 1;
+        this.p = new C2243901ClN("event_live_reload_shelf", null, new C0JYB() { // from class: com.ss.android.ugc.aweme.live.goodsshelves.adapter.LiveLocalLifeGoodsAdapter$listDataChangeListener$1
+            @Override // X.C0JYB
+            public final void LIZ(String eventName, Map<String, ? extends Object> map, Map<String, ? extends Object> map2) {
+                Intrinsics.checkNotNullParameter(eventName, "eventName");
+                C1FZO.LJII(new ALambdaS575S0200000_50((Map) map, (Map<String, ? extends Object>) this.LIZ, (LiveLocalLifeGoodsAdapter) 40));
+            }
+        });
+        setHasStableIds(true);
+    }
+
+    @Override // androidx.recyclerview.widget.RecyclerView.Adapter
+    public final void onBindViewHolder(RecyclerView.ViewHolder holder, int i) {
+        C2342241Gfb c2342241Gfb;
+        List<Map<String, Object>> arrayList;
+        List<Map<String, Object>> listLIZLLL;
+        Intrinsics.checkNotNullParameter(holder, "holder");
+        if (i < 0) {
+            return;
+        }
+        if (i >= this.g) {
+            StringBuilder sb = StringBuilderCache.get();
+            sb.append("scrolled to index > ");
+            sb.append(this.g);
+            LLLLJI(StringBuilderCache.release(sb));
+        }
+        LiveGoodsShelvesCard liveGoodsShelvesCard = this.c.get(i);
+        Intrinsics.checkNotNullExpressionValue(liveGoodsShelvesCard, "get(...)");
+        LiveGoodsShelvesCard liveGoodsShelvesCard2 = liveGoodsShelvesCard;
+        Boolean boolIsTalentShowcase = null;
+        if (holder instanceof LiveLocalLifeGoodsShelvesViewHolder) {
+            LiveLocalLifeGoodsShelvesViewHolder liveLocalLifeGoodsShelvesViewHolder = (LiveLocalLifeGoodsShelvesViewHolder) holder;
+            FragmentActivity fragmentActivity = this.h;
+            int i2 = this.d;
+            int i3 = this.i;
+            LiveGoodsShelvesResponse liveGoodsShelvesResponse = this.e;
+            LiveLocalLifeUtil liveLocalLifeUtil = LiveLocalLifeUtil.LIZ;
+            C1GS9 c1gs9 = this.f11038m;
+            if (liveGoodsShelvesResponse != null) {
+                boolIsTalentShowcase = liveGoodsShelvesResponse.isTalentShowcase();
+            }
+            liveLocalLifeGoodsShelvesViewHolder.h2(i, i2, i3, fragmentActivity, liveGoodsShelvesCard2, c1gs9, boolIsTalentShowcase, false);
+            return;
+        }
+        if (holder instanceof C2343201Gh9) {
+            C2343201Gh9 c2343201Gh9 = (C2343201Gh9) holder;
+            FragmentActivity fragmentActivity2 = this.h;
+            C1GS9 c1gs92 = this.f11038m;
+            c2343201Gh9.e = fragmentActivity2;
+            c2343201Gh9.f = c1gs92;
+            c2343201Gh9.b.setVisibility(8);
+            c2343201Gh9.c.setText((CharSequence) null);
+            c2343201Gh9.d.setText((CharSequence) null);
+            GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_jarvis_UserActionLancet_setOnClickListener_com_ss_android_ugc_aweme_lancet_ViewClickLancet_setOnClickListener_com_ss_android_ugc_aweme_lancet_BstHook_setOnClickListener_com_ss_android_ugc_aweme_lancet_AdViewClickLancet_setOnClickListener_com_bytedance_timon_scenecontext_lancet_SceneContextLancet$ViewLancet_setOnClickListener(c2343201Gh9.b, new ACListenerS26S0400000_51(c2343201Gh9, fragmentActivity2, c1gs92, 1));
+            return;
+        }
+        if (holder instanceof C2342441Gfv) {
+            C2342241Gfb c2342241Gfb2 = this.f;
+            if (c2342241Gfb2 == null || (listLIZLLL = c2342241Gfb2.LIZLLL()) == null || i >= listLIZLLL.size()) {
+                return;
+            }
+            C2342441Gfv c2342441Gfv = (C2342441Gfv) holder;
+            Map<String, Object> map = listLIZLLL.get(i);
+            FragmentActivity fragmentActivity3 = this.h;
+            int i4 = this.d;
+            int i5 = this.i;
+            LiveGoodsShelvesResponse liveGoodsShelvesResponse2 = this.e;
+            LiveLocalLifeUtil liveLocalLifeUtil2 = LiveLocalLifeUtil.LIZ;
+            C1GS9 c1gs93 = this.f11038m;
+            if (liveGoodsShelvesResponse2 != null) {
+                boolIsTalentShowcase = liveGoodsShelvesResponse2.isTalentShowcase();
+            }
+            c2342441Gfv.h2(map, liveGoodsShelvesCard2, i, fragmentActivity3, i4, i5, c1gs93, boolIsTalentShowcase);
+            if (i != 0 || !liveGoodsShelvesCard2.is_showing()) {
+                return;
+            }
+            this.j = holder;
+            return;
+        }
+        if (!(holder instanceof C2343021Ggr) || (c2342241Gfb = this.f) == null) {
+            return;
+        }
+        if (c2342241Gfb.LJFF(false)) {
+            arrayList = c2342241Gfb.LIZJ();
+            if (arrayList == null) {
+                return;
+            }
+        } else {
+            arrayList = new ArrayList<>();
+        }
+        if (i >= arrayList.size()) {
+            return;
+        }
+        C2343021Ggr c2343021Ggr = (C2343021Ggr) holder;
+        Map<String, Object> map2 = arrayList.get(i);
+        FragmentActivity fragmentActivity4 = this.h;
+        int i6 = this.d;
+        int i7 = this.i;
+        LiveGoodsShelvesResponse liveGoodsShelvesResponse3 = this.e;
+        LiveLocalLifeUtil liveLocalLifeUtil3 = LiveLocalLifeUtil.LIZ;
+        C1GS9 c1gs94 = this.f11038m;
+        if (liveGoodsShelvesResponse3 != null) {
+            boolIsTalentShowcase = liveGoodsShelvesResponse3.isTalentShowcase();
+        }
+        c2343021Ggr.m2(map2, liveGoodsShelvesCard2, i, fragmentActivity4, i6, i7, c1gs94, boolIsTalentShowcase);
+        if (i != 0 || !liveGoodsShelvesCard2.is_showing()) {
+            return;
+        }
+        this.j = holder;
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:15:0x0034  */
+    /* JADX WARN: Removed duplicated region for block: B:31:0x0070  */
+    /* JADX WARN: Removed duplicated region for block: B:66:0x00f1  */
+    @Override // androidx.recyclerview.widget.RecyclerView.Adapter
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final androidx.recyclerview.widget.RecyclerView.ViewHolder onCreateViewHolder(android.view.ViewGroup r7, int r8) throws java.lang.Throwable {
+        /*
+            Method dump skipped, instructions count: 265
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.ss.android.ugc.aweme.live.goodsshelves.adapter.LiveLocalLifeGoodsAdapter.onCreateViewHolder(android.view.ViewGroup, int):androidx.recyclerview.widget.RecyclerView$ViewHolder");
+    }
+
+    public final void LLLLLIL(LiveGoodsShelvesResponse liveGoodsShelvesResponse, C2342241Gfb c2342241Gfb, int i) {
+        List<LiveGoodsShelvesCard> card_list;
+        String str;
+        List<Map<String, Object>> listLIZ;
+        if (liveGoodsShelvesResponse != null && (card_list = liveGoodsShelvesResponse.getCard_list()) != null) {
+            boolean zIsEmpty = this.c.isEmpty();
+            boolean zIsEmpty2 = card_list.isEmpty();
+            String str2 = ProfileManager.VERSION;
+            if (!zIsEmpty) {
+                str = "0";
+            } else {
+                str = ProfileManager.VERSION;
+            }
+            if (!zIsEmpty2) {
+                str2 = "0";
+            }
+            C2342271Gfe.LIZIZ(str, str2);
+            if (card_list.isEmpty()) {
+                return;
+            }
+            ArrayList arrayList = new ArrayList();
+            arrayList.addAll(card_list);
+            Iterator it = arrayList.iterator();
+            int i2 = 0;
+            int i3 = 0;
+            int i4 = -1;
+            while (it.hasNext()) {
+                Object next = it.next();
+                int i5 = i3 + 1;
+                if (i3 < 0) {
+                    CollectionsKt__CollectionsKt.throwIndexOverflow();
+                }
+                LiveGoodsShelvesCard liveGoodsShelvesCard = (LiveGoodsShelvesCard) next;
+                if (liveGoodsShelvesCard.is_showing() && i4 == -1) {
+                    i4 = i3;
+                }
+                liveGoodsShelvesCard.setLocalOrder(i5);
+                liveGoodsShelvesCard.setRequest_id(liveGoodsShelvesResponse.getRequest_id());
+                i3 = i5;
+            }
+            if (c2342241Gfb != null && (listLIZ = c2342241Gfb.LIZ()) != null) {
+                ArrayList arrayList2 = new ArrayList();
+                arrayList2.addAll(listLIZ);
+                c2342241Gfb.LJII = arrayList2;
+                int i6 = -1;
+                for (Object obj : listLIZ) {
+                    int i7 = i2 + 1;
+                    if (i2 < 0) {
+                        CollectionsKt__CollectionsKt.throwIndexOverflow();
+                    }
+                    if (Intrinsics.areEqual(((Map) obj).get("is_showing"), Boolean.TRUE) && i6 == -1) {
+                        i6 = i2;
+                    }
+                    i2 = i7;
+                }
+                c2342241Gfb.LJ(i6);
+            }
+            LLLLLL(arrayList, liveGoodsShelvesResponse, c2342241Gfb, i);
+        }
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:137:0x0276  */
+    /* JADX WARN: Removed duplicated region for block: B:75:0x0146  */
+    /* JADX WARN: Removed duplicated region for block: B:98:0x0196  */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final void LLLLLILLIL(com.ss.android.ugc.aweme.live.goodsshelves.bean.LiveGoodsShelvesResponse r21, X.C2342241Gfb r22, int r23) {
+        /*
+            Method dump skipped, instructions count: 642
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.ss.android.ugc.aweme.live.goodsshelves.adapter.LiveLocalLifeGoodsAdapter.LLLLLILLIL(com.ss.android.ugc.aweme.live.goodsshelves.bean.LiveGoodsShelvesResponse, X.1Gfb, int):void");
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:70:0x0151  */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final void LLLLLL(java.util.List<com.ss.android.ugc.aweme.live.goodsshelves.bean.LiveGoodsShelvesCard> r18, com.ss.android.ugc.aweme.live.goodsshelves.bean.LiveGoodsShelvesResponse r19, X.C2342241Gfb r20, int r21) {
+        /*
+            Method dump skipped, instructions count: 393
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.ss.android.ugc.aweme.live.goodsshelves.adapter.LiveLocalLifeGoodsAdapter.LLLLLL(java.util.List, com.ss.android.ugc.aweme.live.goodsshelves.bean.LiveGoodsShelvesResponse, X.1Gfb, int):void");
+    }
+
+    public static final void LLLLLLJ(LiveLocalLifeGoodsAdapter liveLocalLifeGoodsAdapter, int i, LiveGoodsShelvesResponse liveGoodsShelvesResponse, C2342241Gfb c2342241Gfb, List<LiveGoodsShelvesCard> list) {
+        MutableLiveData<WeakReference<RecyclerView>> mutableLiveData;
+        WeakReference<RecyclerView> value;
+        RecyclerView recyclerView;
+        int live_room_type;
+        C2342241Gfb c2342241Gfb2;
+        boolean z = true;
+        if (liveLocalLifeGoodsAdapter.i != i) {
+            try {
+            } catch (Throwable th) {
+                CatcherTrace.reportThrowable(th, "c.s.a.u.aw.l.ex.liv512", "gva", "java/lang/Throwable", ProfileManager.VERSION);
+            }
+            if (ABManager.getInstance().getIntValue(true, "local_life_shelf_stop_scroll", 31744, 1) != 1) {
+                RecyclerView.LayoutManager layoutManager = liveLocalLifeGoodsAdapter.l;
+                if (layoutManager != null) {
+                    layoutManager.scrollToPosition(0);
+                }
+            } else {
+                LiveGoodsShelvesViewModel liveGoodsShelvesViewModel = liveLocalLifeGoodsAdapter.k;
+                if (liveGoodsShelvesViewModel != null && (mutableLiveData = liveGoodsShelvesViewModel.o) != null && (value = mutableLiveData.getValue()) != null && (recyclerView = value.get()) != null) {
+                    recyclerView.scrollToPosition(0);
+                }
+            }
+        }
+        liveLocalLifeGoodsAdapter.i = i;
+        if (liveGoodsShelvesResponse != null) {
+            live_room_type = liveGoodsShelvesResponse.getLive_room_type();
+        } else {
+            live_room_type = 0;
+        }
+        liveLocalLifeGoodsAdapter.d = live_room_type;
+        if (!Intrinsics.areEqual(liveLocalLifeGoodsAdapter.f, c2342241Gfb) && (c2342241Gfb2 = liveLocalLifeGoodsAdapter.f) != null) {
+            LiveLocalLifeShelfDSLEngine liveLocalLifeShelfDSLEngine = c2342241Gfb2.LIZJ;
+            C1FAR dataReceiver = c2342241Gfb2.LJIILIIL;
+            liveLocalLifeShelfDSLEngine.getClass();
+            Intrinsics.checkNotNullParameter(dataReceiver, "dataReceiver");
+            if (C01JR.LIZ()) {
+                liveLocalLifeShelfDSLEngine.LJIIL.remove(dataReceiver);
+            }
+            ((LinkedHashMap) c2342241Gfb2.LJIIJJI).clear();
+        }
+        liveLocalLifeGoodsAdapter.e = liveGoodsShelvesResponse;
+        liveLocalLifeGoodsAdapter.f = c2342241Gfb;
+        liveLocalLifeGoodsAdapter.c.clear();
+        liveLocalLifeGoodsAdapter.c.addAll(list);
+        ALog.d("LiveLocalLifeGoodsAdapter", "notifyChange");
+        if (!liveLocalLifeGoodsAdapter.LLLLLJIL()) {
+            MsgCenter.a.LJFF(new C2236861Ca1("event_shelf_downgrade", null, null, 6));
+        }
+        LiveGoodsShelvesViewModel liveGoodsShelvesViewModel2 = liveLocalLifeGoodsAdapter.k;
+        if (liveGoodsShelvesViewModel2 != null) {
+            liveGoodsShelvesViewModel2.ml1(SystemClock.elapsedRealtime());
+        }
+        liveLocalLifeGoodsAdapter.LLLLLJLJLL();
+        liveLocalLifeGoodsAdapter.notifyDataSetChanged();
+        liveLocalLifeGoodsAdapter.a.invoke();
+        Function1<Boolean, Unit> function1 = liveLocalLifeGoodsAdapter.b;
+        if (function1 != null) {
+            if (liveLocalLifeGoodsAdapter.LLLLLJIL() && !liveLocalLifeGoodsAdapter.n) {
+                z = false;
+            }
+            function1.invoke(Boolean.valueOf(z));
+        }
+    }
+}

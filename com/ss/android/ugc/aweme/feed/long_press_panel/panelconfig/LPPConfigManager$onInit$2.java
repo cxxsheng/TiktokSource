@@ -1,0 +1,116 @@
+package com.ss.android.ugc.aweme.feed.long_press_panel.panelconfig;
+
+import X.C01K4;
+import X.C1091280eOZ;
+import X.C1091340eOf;
+import X.C1146850fqC;
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.ies.bullet.kit.resourceloader.loader.LoaderUtil;
+import com.bytedance.memoryx.StringBuilderCache;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import java.util.LinkedHashMap;
+import java.util.Map;
+import java.util.concurrent.ConcurrentHashMap;
+import kotlin.Result;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.BaseContinuationImpl;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function2;
+import kotlinx.coroutines.CoroutineScope;
+
+@DebugMetadata(c = "com.ss.android.ugc.aweme.feed.long_press_panel.panelconfig.LPPConfigManager$onInit$2", f = "LPPConfigManager.kt", i = {}, l = {89}, m = "invokeSuspend", n = {}, s = {})
+/* loaded from: classes18.dex */
+public final class LPPConfigManager$onInit$2 extends SuspendLambda implements Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+    public int label;
+
+    public LPPConfigManager$onInit$2(Continuation<? super LPPConfigManager$onInit$2> continuation) {
+        super(2, continuation);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+        return new LPPConfigManager$onInit$2(continuation);
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(CoroutineScope coroutineScope, Continuation<? super Unit> continuation) {
+        return ((BaseContinuationImpl) create(coroutineScope, continuation)).invokeSuspend(Unit.INSTANCE);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        Unit unit;
+        Object coroutine_suspended = IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        int i = this.label;
+        if (i != 0) {
+            if (i == 1) {
+                ResultKt.throwOnFailure(obj);
+            } else {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+        } else {
+            ResultKt.throwOnFailure(obj);
+            C1091340eOf c1091340eOf = (C1091340eOf) LPPConfigManager.LIZIZ.getValue();
+            this.label = 1;
+            if (c1091340eOf.LIZIZ) {
+                unit = Unit.INSTANCE;
+            } else {
+                c1091340eOf.LJIILJJIL().clear();
+                ConcurrentHashMap<String, Integer> concurrentHashMapLJIILJJIL = c1091340eOf.LJIILJJIL();
+                Map<String, Integer> linkedHashMap = new LinkedHashMap<>();
+                try {
+                    linkedHashMap = ((C01K4) C1146850fqC.LIZ.fromJson(c1091340eOf.LJII().getString("lpp_config_hash_all", "{}"), C01K4.class)).LIZ();
+                    Result.m1866constructorimpl(Unit.INSTANCE);
+                } catch (Throwable th) {
+                    CatcherTrace.reportThrowable(th, "c.s.a.u.aw.f.lon1.pan1.rep3.lpp", "gcaccomhasal", "java/lang/Throwable", ProfileManager.VERSION);
+                    Result.m1866constructorimpl(ResultKt.createFailure(th));
+                }
+                concurrentHashMapLJIILJJIL.putAll(linkedHashMap);
+                StringBuilder sb = StringBuilderCache.get();
+                sb.append("preloadLocalConfig llpCachedALLSceneHashValues = ");
+                sb.append(c1091340eOf.LJIILJJIL());
+                C1091280eOZ.LIZ(StringBuilderCache.release(sb));
+                String strLJIIJJI = c1091340eOf.LJIIJJI("homepage_hot");
+                String str = null;
+                if (strLJIIJJI != null) {
+                    if (!LoaderUtil.INSTANCE.isNotNullOrEmpty(strLJIIJJI)) {
+                        strLJIIJJI = null;
+                    }
+                    if (strLJIIJJI != null) {
+                        c1091340eOf.LJIILL().put("homepage_hot", strLJIIJJI);
+                        c1091340eOf.LJIILLIIL().put(strLJIIJJI, c1091340eOf.LJIIL(strLJIIJJI));
+                    }
+                }
+                String strLJIIJJI2 = c1091340eOf.LJIIJJI("common");
+                if (strLJIIJJI2 != null) {
+                    if (LoaderUtil.INSTANCE.isNotNullOrEmpty(strLJIIJJI2)) {
+                        str = strLJIIJJI2;
+                    }
+                    if (str != null) {
+                        c1091340eOf.LJIILL().put("common", str);
+                        c1091340eOf.LJIILLIIL().put(str, c1091340eOf.LJIIL(str));
+                    }
+                }
+                StringBuilder sb2 = StringBuilderCache.get();
+                sb2.append("preloadLocalConfig llpCachedEnterFromToHashMap = ");
+                sb2.append(c1091340eOf.LJIILL());
+                sb2.append(',');
+                C1091280eOZ.LIZ(StringBuilderCache.release(sb2));
+                StringBuilder sb3 = StringBuilderCache.get();
+                sb3.append("preloadLocalConfig llpCachedHashToConfigListMap = ");
+                sb3.append(c1091340eOf.LJIILLIIL());
+                C1091280eOZ.LIZ(StringBuilderCache.release(sb3));
+                c1091340eOf.LIZIZ = true;
+                unit = Unit.INSTANCE;
+            }
+            if (unit == coroutine_suspended) {
+                return coroutine_suspended;
+            }
+        }
+        return Unit.INSTANCE;
+    }
+}

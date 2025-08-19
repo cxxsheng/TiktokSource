@@ -1,0 +1,23 @@
+package com.ss.android.ugc.aweme.bigcard.mate.multiuser;
+
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.FunctionReferenceImpl;
+
+/* loaded from: classes33.dex */
+public final /* synthetic */ class MateMultiUserPagerView$mAdapter$1 extends FunctionReferenceImpl implements Function1<String, Unit> {
+    public MateMultiUserPagerView$mAdapter$1(Object obj) {
+        super(1, obj, MateMultiUserPagerView.class, "swapNextUser", "swapNextUser(Ljava/lang/String;)V", 0);
+    }
+
+    /* renamed from: invoke, reason: avoid collision after fix types in other method */
+    public final void invoke2(String str) {
+        ((MateMultiUserPagerView) this.receiver).LJII(str);
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    public /* bridge */ /* synthetic */ Unit invoke(String str) {
+        invoke2(str);
+        return Unit.INSTANCE;
+    }
+}

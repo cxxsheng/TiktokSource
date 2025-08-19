@@ -1,0 +1,10 @@
+package X;
+
+/* renamed from: X.0q4A, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes26.dex */
+public final class C1539910q4A {
+    public static int LIZ = -1;
+    public static int LIZIZ = -1;
+    public static int LIZJ = -1;
+    public static int LIZLLL = -1;
+}

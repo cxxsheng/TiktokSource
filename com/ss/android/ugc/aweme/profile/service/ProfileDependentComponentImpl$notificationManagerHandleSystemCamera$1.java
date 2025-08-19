@@ -1,0 +1,23 @@
+package com.ss.android.ugc.aweme.profile.service;
+
+import com.ss.android.ugc.aweme.im.service.INotificationManager;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.FunctionReferenceImpl;
+
+/* loaded from: classes35.dex */
+public final /* synthetic */ class ProfileDependentComponentImpl$notificationManagerHandleSystemCamera$1 extends FunctionReferenceImpl implements Function1<Boolean, Unit> {
+    public ProfileDependentComponentImpl$notificationManagerHandleSystemCamera$1(Object obj) {
+        super(1, obj, INotificationManager.class, "handleSystemCamera", "handleSystemCamera(Z)V", 0);
+    }
+
+    public final void invoke(boolean z) {
+        ((INotificationManager) this.receiver).LJIJJ(z);
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    public /* bridge */ /* synthetic */ Unit invoke(Boolean bool) {
+        invoke(bool.booleanValue());
+        return Unit.INSTANCE;
+    }
+}

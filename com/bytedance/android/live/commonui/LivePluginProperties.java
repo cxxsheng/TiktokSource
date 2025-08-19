@@ -1,0 +1,90 @@
+package com.bytedance.android.live.commonui;
+
+import X.C387401Vt;
+import X.C651402Zh;
+import android.util.SparseArray;
+import com.bytedance.android.livesdk.model.MultiCameraUIConfig;
+import com.bytedance.android.livesdk.sharedpref.PluginProperty;
+import java.util.HashMap;
+import java.util.Map;
+import kotlin.Pair;
+
+/* loaded from: classes25.dex */
+public interface LivePluginProperties {
+    public static final PluginProperty<C651402Zh<String, Integer>> BUSINESS_CONFIGURE_SHOW_TIME;
+    public static final PluginProperty<Boolean> CASH_EXCHANGE_GIFT_SEND_CHECKED;
+    public static final PluginProperty<Integer> CASH_EXCHANGE_GIFT_SEND_SHOWN_NUMBER;
+    public static final PluginProperty<Boolean> CASH_EXCHANGE_TOOLBAR_POPUP_SHOWN;
+    public static final PluginProperty<MultiCameraUIConfig> LIVE_VS_PAID_CAMERA_UI_SHOW_CONFIG;
+    public static final PluginProperty<Boolean> LIZ;
+    public static final PluginProperty<Integer> LIZIZ;
+    public static final PluginProperty<Boolean> LIZJ;
+    public static final PluginProperty<Boolean> LIZLLL;
+    public static final PluginProperty<Boolean> LJ;
+    public static final PluginProperty<Long> LJFF;
+    public static final PluginProperty<Boolean> LJI;
+    public static final PluginProperty<Boolean> LJII;
+    public static final PluginProperty<Boolean> LJIIIIZZ;
+    public static final PluginProperty<Boolean> LJIIIZ;
+    public static final PluginProperty<Boolean> LJIIJ;
+    public static final PluginProperty<Boolean> LJIIJJI;
+    public static final PluginProperty<Boolean> LJIIL;
+    public static final PluginProperty<Map<String, String>> LJIILIIL;
+    public static final PluginProperty<SparseArray<Pair<Long, Integer>>> LJIILJJIL;
+    public static final PluginProperty<Map<String, Pair<Long, Integer>>> LJIILL;
+    public static final PluginProperty<Long> LJIILLIIL;
+    public static final PluginProperty<Long> LJIIZILJ;
+    public static final PluginProperty<Long> LJIJ;
+    public static final PluginProperty<C387401Vt> LJIJI;
+    public static final PluginProperty<Boolean> LJIJJ;
+    public static final PluginProperty<Boolean> LJIJJLI;
+    public static final PluginProperty<Boolean> LJIL;
+    public static final PluginProperty<Integer> LJJ;
+    public static final PluginProperty<Long> MATCH_LAST_TAB_ID;
+    public static final PluginProperty<Boolean> REPLAY_SHOW_ENLARGE_GESTURE_GUIDE;
+    public static final PluginProperty<Boolean> REPLAY_SHOW_FAST_FORWARD_GESTURE_GUIDE;
+
+    static {
+        Boolean bool = Boolean.TRUE;
+        LIZ = new PluginProperty<>("live_pk_adjust_gift", bool);
+        LIZIZ = new PluginProperty<>("slide_click_position", 0);
+        Boolean bool2 = Boolean.FALSE;
+        LIZJ = new PluginProperty<>("live_hamlet_avatar_guide_shown", bool2);
+        LIZLLL = new PluginProperty<>("live_permanent_chat_room_entrance_clicked", bool2);
+        LJ = new PluginProperty<>("live_permanent_guest_entrance_clicked", bool2);
+        LJFF = new PluginProperty<>("live_pad_rotate_toast_time", -1L);
+        LJI = new PluginProperty<>("live_gen_play_show", bool2);
+        LJII = new PluginProperty<>("live_publish_show", bool2);
+        new PluginProperty("live_gen_play_backup_show", bool2);
+        new PluginProperty("live_playback_or_highlight", bool2);
+        new PluginProperty("live_real_time_playback_show", bool2);
+        LJIIIIZZ = new PluginProperty<>("live_gen_play_open", bool2);
+        new PluginProperty("live_gen_play_open_use_default", bool);
+        LJIIIZ = new PluginProperty<>("live_real_time_playback_is_open", bool2);
+        LJIIJ = new PluginProperty<>("live_play_auto_publish", bool2);
+        new PluginProperty("live_play_auto_publish_use_default", bool);
+        LJIIJJI = new PluginProperty<>("live_replay_product_exposit_switch", bool2);
+        LJIIL = new PluginProperty<>("live_replay_product_exposit_switch_enable", bool);
+        LJIILIIL = new PluginProperty<>("live_common_short_touch_animation_record", new HashMap());
+        LJIILJJIL = new PluginProperty<>("live_short_touch_animation_show_times", new SparseArray());
+        LJIILL = new PluginProperty<>("live_short_touch_bubble_show_times", new HashMap());
+        CASH_EXCHANGE_GIFT_SEND_SHOWN_NUMBER = new PluginProperty<>("cash_exchange_gift_send_shown_number", 0);
+        CASH_EXCHANGE_GIFT_SEND_CHECKED = new PluginProperty<>("cash_exchange_gift_send_checked", bool2);
+        CASH_EXCHANGE_TOOLBAR_POPUP_SHOWN = new PluginProperty<>("cash_exchange_toolbar_popup_shown", bool2);
+        new PluginProperty("income_balance_visible_authority", bool2);
+        LIVE_VS_PAID_CAMERA_UI_SHOW_CONFIG = new PluginProperty<>("live_vs_paid_camera_ui_show_config", new MultiCameraUIConfig(new HashMap(), new HashMap()));
+        MATCH_LAST_TAB_ID = new PluginProperty<>("match_last_tab_id", 0L);
+        BUSINESS_CONFIGURE_SHOW_TIME = new PluginProperty<>("business_configure_show_time", new C651402Zh(100));
+        new PluginProperty("live_fetch_skin_recent_time", 0L);
+        LJIILLIIL = new PluginProperty<>("live_log_rankinfo_recent_time", 0L);
+        LJIIZILJ = new PluginProperty<>("live_log_rankcount_recent_time", 0L);
+        LJIJ = new PluginProperty<>("live_trial_dialog_show", 0L);
+        LJIJI = new PluginProperty<>("live_dynamic_strategy_frequency_info", new C387401Vt());
+        REPLAY_SHOW_ENLARGE_GESTURE_GUIDE = new PluginProperty<>("replay_show_enlarge_gesture_guide", bool);
+        REPLAY_SHOW_FAST_FORWARD_GESTURE_GUIDE = new PluginProperty<>("replay_show_fast_forward_gesture_guide", bool);
+        LJIJJ = new PluginProperty<>("calendar_permission_denied", bool2);
+        LJIJJLI = new PluginProperty<>("timon_calendar_write_permission_denied", bool2);
+        LJIL = new PluginProperty<>("guest_link_open", bool2);
+        LJJ = new PluginProperty<>("live_setting_entr_guide_show_time", 0);
+    }
+}

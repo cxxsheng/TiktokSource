@@ -1,0 +1,6 @@
+package X;
+
+/* renamed from: X.0yC0, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes31.dex */
+public interface InterfaceC1852290yC0 {
+}

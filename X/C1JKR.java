@@ -1,0 +1,7 @@
+package X;
+
+/* renamed from: X.1JKR, reason: invalid class name */
+/* loaded from: classes50.dex */
+public final class C1JKR {
+    public static final /* synthetic */ int LIZ = 0;
+}

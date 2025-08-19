@@ -1,0 +1,170 @@
+package X;
+
+import com.bytedance.memoryx.StringBuilderCache;
+import com.ss.android.ugc.aweme.ml.impl.user_intent.SmartUserIntentPredictConfig;
+import com.ss.android.ugc.aweme.ml.infra.PortraitFilterConfig;
+import com.ss.ugc.clientai.core.api.SmartInputData;
+import com.ss.ugc.clientai.core.api.SmartOutputData;
+import com.ss.ugc.clientai.core.api.SmartService;
+import kotlin.jvm.internal.Intrinsics;
+
+/* renamed from: X.12zV, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes36.dex */
+public final class C19978612zV extends SmartService implements InterfaceC19936012sd, InterfaceC19961812wn {
+    public static final /* synthetic */ int l = 0;
+    public boolean e;
+    public SmartUserIntentPredictConfig f;
+    public SmartService g;
+    public int h;
+    public boolean i;
+    public long j;
+    public long k;
+
+    @Override // X.InterfaceC19936012sd
+    public void onSmartCommonEvent(String type, C19948512ue c19948512ue) {
+        Intrinsics.checkNotNullParameter(type, "type");
+    }
+
+    public C19978612zV() {
+        super("smart_user_intent_predict");
+    }
+
+    @Override // com.ss.ugc.clientai.core.api.SmartService
+    public final void LJIIIZ() {
+        SmartService smartService = this.g;
+        if (smartService != null) {
+            smartService.LJIIIZ();
+        }
+    }
+
+    @Override // com.ss.ugc.clientai.core.api.SmartService
+    public final SmartOutputData LJII() {
+        SmartService smartService;
+        if (this.i || (smartService = this.g) == null) {
+            return null;
+        }
+        return smartService.LJII();
+    }
+
+    @Override // com.ss.ugc.clientai.core.api.SmartService
+    public final boolean enable() {
+        SmartService smartService = this.g;
+        if (smartService != null) {
+            return smartService.enable();
+        }
+        return false;
+    }
+
+    public final boolean LJIILJJIL(SmartInputData smartInputData) {
+        SmartUserIntentPredictConfig smartUserIntentPredictConfig;
+        int i;
+        if (!enable() || (smartUserIntentPredictConfig = this.f) == null) {
+            return true;
+        }
+        int i2 = smartUserIntentPredictConfig.skipCount;
+        if (i2 > 0 && (i = this.h) < i2) {
+            this.h = i + 1;
+            return true;
+        }
+        if (smartUserIntentPredictConfig.runTimeGap > 0) {
+            long jCurrentTimeMillis = System.currentTimeMillis();
+            if (jCurrentTimeMillis - this.j < smartUserIntentPredictConfig.runTimeGap) {
+                return true;
+            }
+            this.j = jCurrentTimeMillis;
+        }
+        PortraitFilterConfig filters = smartUserIntentPredictConfig.getFilters();
+        if (filters != null) {
+            PortraitFilterConfig.Companion.getClass();
+            if (!C1760140vnN.LIZ(filters)) {
+                this.i = true;
+                return true;
+            }
+            this.i = false;
+        }
+        return false;
+    }
+
+    @Override // com.ss.ugc.clientai.core.api.SmartService
+    public final SmartOutputData runSync(SmartInputData smartInputData) {
+        long jCurrentTimeMillis;
+        SmartOutputData smartOutputDataRunSync = null;
+        if (smartInputData != null && !LJIILJJIL(smartInputData)) {
+            boolean z = C20011013Bh.LIZ;
+            if (z) {
+                jCurrentTimeMillis = System.currentTimeMillis();
+            } else {
+                jCurrentTimeMillis = 0;
+            }
+            SmartService smartService = this.g;
+            if (smartService != null) {
+                smartOutputDataRunSync = smartService.runSync(smartInputData);
+            }
+            if (z) {
+                long jCurrentTimeMillis2 = System.currentTimeMillis() - jCurrentTimeMillis;
+                StringBuilder sb = StringBuilderCache.get();
+                sb.append("runSync end cost:");
+                sb.append(jCurrentTimeMillis2);
+                sb.append(" result:");
+                sb.append(smartOutputDataRunSync);
+                sb.append(" extInputs:");
+                sb.append(C199875132g.LJIIJ(smartInputData));
+                StringBuilderCache.release(sb);
+            }
+        }
+        return smartOutputDataRunSync;
+    }
+
+    @Override // X.InterfaceC19961812wn
+    public final boolean LIZ(C131V monitorData, C19948512ue realExtData) {
+        Intrinsics.checkNotNullParameter(monitorData, "monitorData");
+        Intrinsics.checkNotNullParameter(realExtData, "realExtData");
+        monitorData.getClass();
+        if (!realExtData.LIZJ("click_favorite")) {
+            return true;
+        }
+        return false;
+    }
+
+    @Override // com.ss.ugc.clientai.core.api.SmartService
+    public final void LJIIJJI(long j, final SmartInputData smartInputData, final SmartService.Callback callback) {
+        if (smartInputData != null && !LJIILJJIL(smartInputData)) {
+            long j2 = this.k;
+            final long jCurrentTimeMillis = 0;
+            if (j2 > 0) {
+                j = j2;
+            }
+            if (C20011013Bh.LIZ) {
+                jCurrentTimeMillis = System.currentTimeMillis();
+            }
+            SmartService smartService = this.g;
+            if (smartService != null) {
+                smartService.LJIIJJI(j, smartInputData, new SmartService.Callback() { // from class: X.12yQ
+                    @Override // com.ss.ugc.clientai.core.api.SmartService.Callback
+                    public final void onSmartResult(SmartOutputData smartOutputData) {
+                        SmartService.Callback callback2 = callback;
+                        if (callback2 != null) {
+                            callback2.onSmartResult(smartOutputData);
+                        }
+                        if (C20011013Bh.LIZ) {
+                            long jCurrentTimeMillis2 = System.currentTimeMillis() - jCurrentTimeMillis;
+                            StringBuilder sb = StringBuilderCache.get();
+                            sb.append("runAsyncDelay end cost:");
+                            sb.append(jCurrentTimeMillis2);
+                            sb.append(" result:");
+                            sb.append(smartOutputData);
+                            sb.append(" extInputs:");
+                            sb.append(C199875132g.LJIIJ(smartInputData));
+                            StringBuilderCache.release(sb);
+                        }
+                    }
+                });
+                return;
+            }
+            return;
+        }
+        if (callback != null) {
+            callback.onSmartResult(null);
+        }
+    }
+}

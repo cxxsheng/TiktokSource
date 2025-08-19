@@ -1,0 +1,106 @@
+package com.ss.android.ugc.aweme.longervideo.landscape.home.newui.uimodule.control.titlebar;
+
+import X.C2266508nc;
+import X.C2293908s2;
+import X.C2297808sf;
+import X.C2311508us;
+import X.C2315108vS;
+import android.content.Context;
+import android.graphics.RectF;
+import android.util.TypedValue;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import androidx.fragment.app.Fragment;
+import com.GlobalProxyLancet;
+import com.ss.android.ugc.aweme.R;
+import com.ss.android.ugc.aweme.feed.model.Aweme;
+import com.ss.android.ugc.aweme.kiwi.model.QModel;
+import com.ss.android.ugc.aweme.kiwi.presenter.QIPresenter;
+import com.ss.android.ugc.aweme.kiwi.ui.QUIModule;
+import com.ss.android.ugc.aweme.longervideo.landscape.home.experiment.LandscapeCollectLvOpt;
+import com.ss.android.ugc.aweme.longervideo.landscape.home.newui.presenter.CollectPresenter;
+import com.ss.android.ugc.aweme.longervideo.landscape.model.LandscapeFeedItem;
+import com.ss.android.ugc.aweme.longervideo.model.LandscapeEnterParams;
+import com.ss.ugc.aweme.large_font_mode_api.enums.FontMode;
+import com.ss.ugc.aweme.large_font_mode_api.service.ILargeFontModeService;
+import com.ss.ugc.aweme.large_font_mode_impl.service.LargeFontModeService;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.math.MathKt__MathJVMKt;
+
+/* loaded from: classes45.dex */
+public final class TitleCollectIconModule extends QUIModule {
+    @Override // com.ss.android.ugc.aweme.kiwi.ui.QUIModule
+    public final String moduleName() {
+        return "TitleCollectIconModule";
+    }
+
+    public TitleCollectIconModule() {
+        super(R.id.p6r);
+    }
+
+    @Override // com.ss.android.ugc.aweme.kiwi.ui.QUIModule
+    public final QIPresenter presenter() {
+        C2293908s2 c2293908s2 = new C2293908s2();
+        Fragment fragment = getUiManager().getFragment();
+        Intrinsics.checkNotNull(fragment);
+        c2293908s2.add(new CollectPresenter(fragment));
+        Fragment fragment2 = getUiManager().getFragment();
+        Intrinsics.checkNotNull(fragment2);
+        c2293908s2.add(new C2311508us(fragment2));
+        return c2293908s2;
+    }
+
+    @Override // com.ss.android.ugc.aweme.kiwi.ui.QUIModule
+    public final int visibility(QModel qModel) {
+        LandscapeFeedItem landscapeFeedItem;
+        Aweme aweme;
+        LandscapeEnterParams enterParams;
+        if (!C2315108vS.LJIIIIZZ(qModel) || qModel == null) {
+            return 8;
+        }
+        boolean z = qModel instanceof LandscapeFeedItem;
+        LandscapeFeedItem landscapeFeedItem2 = null;
+        if (z) {
+            landscapeFeedItem2 = (LandscapeFeedItem) qModel;
+        }
+        if (landscapeFeedItem2 != null && (enterParams = landscapeFeedItem2.getEnterParams()) != null && enterParams.b) {
+            return 8;
+        }
+        if (z && (landscapeFeedItem = (LandscapeFeedItem) qModel) != null && (aweme = landscapeFeedItem.getAweme()) != null && aweme.isCopyRightLongVideo() && !((Boolean) LandscapeCollectLvOpt.LIZ.getValue()).booleanValue()) {
+            return 8;
+        }
+        return 0;
+    }
+
+    @Override // com.ss.android.ugc.aweme.kiwi.ui.QUIModule
+    public final View onCreateView(Context context, ViewGroup viewGroup) {
+        Intrinsics.checkNotNullParameter(context, "context");
+        C2266508nc c2266508nc = new C2266508nc(context);
+        C2266508nc.LIZJ(c2266508nc, R.drawable.__res_0x7f082f0c, null, 14);
+        FontMode fontMode = FontMode.LargeFont115;
+        ILargeFontModeService iLargeFontModeServiceLIZ = LargeFontModeService.LIZ();
+        if (iLargeFontModeServiceLIZ.isLargeFontMode() || iLargeFontModeServiceLIZ.isElderModeEnable()) {
+            float fontScale = fontMode.getFontScale() * TypedValue.applyDimension(1, 24, GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ResourcesLancet_getSystem().getDisplayMetrics());
+            c2266508nc.LIZLLL(fontScale, fontScale);
+            C2266508nc.LJ(c2266508nc, MathKt__MathJVMKt.roundToInt(TypedValue.applyDimension(1, (float) 19.5d, GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ResourcesLancet_getSystem().getDisplayMetrics())), MathKt__MathJVMKt.roundToInt(TypedValue.applyDimension(1, (float) 12.8d, GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ResourcesLancet_getSystem().getDisplayMetrics())));
+            C2266508nc.LIZJ(c2266508nc, R.drawable.__res_0x7f082f11, new RectF(fontScale - MathKt__MathJVMKt.roundToInt(TypedValue.applyDimension(1, 14, GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ResourcesLancet_getSystem().getDisplayMetrics())), fontScale - MathKt__MathJVMKt.roundToInt(TypedValue.applyDimension(1, (float) 15.5d, GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ResourcesLancet_getSystem().getDisplayMetrics())), fontScale, fontScale), 12);
+        }
+        c2266508nc.getRootFrameLayout().setMinimumHeight(0);
+        c2266508nc.getRootFrameLayout().setMinimumWidth(C2297808sf.LJIIL);
+        c2266508nc.getTextView().setMaxLines(1);
+        c2266508nc.getTextView().LJIJJ();
+        FrameLayout rootFrameLayout = c2266508nc.getRootFrameLayout();
+        ViewGroup.LayoutParams layoutParams = rootFrameLayout.getLayoutParams();
+        if (layoutParams != null) {
+            layoutParams.width = -2;
+            GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ViewInflateLancet_setLayoutParams(rootFrameLayout, layoutParams);
+            FrameLayout.LayoutParams layoutParams2 = new FrameLayout.LayoutParams(-2, -2);
+            int i = C2297808sf.LIZIZ;
+            layoutParams2.setMargins(0, i, C2297808sf.LJIILIIL, i);
+            GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ViewInflateLancet_setLayoutParams(c2266508nc, layoutParams2);
+            return c2266508nc;
+        }
+        throw new NullPointerException("null cannot be cast to non-null type android.view.ViewGroup.LayoutParams");
+    }
+}

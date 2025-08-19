@@ -1,0 +1,12 @@
+package com.ss.android.ugc.aweme.feed.controller;
+
+import com.bytedance.ies.abmock.annotations.ABKey;
+import kotlin.Lazy;
+import kotlin.LazyKt__LazyJVMKt;
+import kotlin.jvm.internal.AFLambdaS338S0000000_40;
+
+@ABKey("player_prerender_preload_done_check")
+/* loaded from: classes36.dex */
+public final class PreloadDoneCheckExp {
+    public static final Lazy LIZ = LazyKt__LazyJVMKt.lazy(AFLambdaS338S0000000_40.get$arr$(361));
+}

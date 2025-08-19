@@ -1,0 +1,51 @@
+package com.bytedance.locallife.cube.impl;
+
+import com.bytedance.locallife.cube.api.i.IPoiLynxKitDelegate;
+import com.bytedance.locallife.cube.api.model.CubeInternalSchemaModel;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.BaseContinuationImpl;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function2;
+import kotlinx.coroutines.CoroutineScope;
+
+@DebugMetadata(c = "com.bytedance.locallife.cube.impl.CubeDelegateManager$startPreload$1$2$2", f = "CubeDelegateManager.kt", i = {}, l = {}, m = "invokeSuspend", n = {}, s = {})
+/* loaded from: classes5.dex */
+public final class CubeDelegateManager$startPreload$1$2$2 extends SuspendLambda implements Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+    public final /* synthetic */ IPoiLynxKitDelegate $it;
+    public final /* synthetic */ int $key;
+    public final /* synthetic */ CubeInternalSchemaModel $schemaModel;
+    public int label;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public CubeDelegateManager$startPreload$1$2$2(int i, CubeInternalSchemaModel cubeInternalSchemaModel, IPoiLynxKitDelegate iPoiLynxKitDelegate, Continuation<? super CubeDelegateManager$startPreload$1$2$2> continuation) {
+        super(2, continuation);
+        this.$key = i;
+        this.$schemaModel = cubeInternalSchemaModel;
+        this.$it = iPoiLynxKitDelegate;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+        return new CubeDelegateManager$startPreload$1$2$2(this.$key, this.$schemaModel, this.$it, continuation);
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(CoroutineScope coroutineScope, Continuation<? super Unit> continuation) {
+        return ((BaseContinuationImpl) create(coroutineScope, continuation)).invokeSuspend(Unit.INSTANCE);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        if (this.label == 0) {
+            ResultKt.throwOnFailure(obj);
+            CubeDelegateManager.LJIIJ(this.$key, this.$schemaModel, this.$it);
+            return Unit.INSTANCE;
+        }
+        throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+    }
+}

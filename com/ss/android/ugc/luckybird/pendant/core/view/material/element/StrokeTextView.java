@@ -1,0 +1,209 @@
+package com.ss.android.ugc.luckybird.pendant.core.view.material.element;
+
+import X.C0XNL;
+import X.C818160VwR;
+import android.content.Context;
+import android.graphics.Canvas;
+import android.graphics.Paint;
+import android.graphics.Typeface;
+import android.os.Looper;
+import android.text.TextPaint;
+import android.util.AttributeSet;
+import android.view.MotionEvent;
+import android.view.ViewGroup;
+import androidx.appcompat.widget.AppCompatTextView;
+import com.GlobalProxyLancet;
+import com.bytedance.android.replay.ReplayContext;
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.dux.text.DuxTextView;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import defpackage.v2;
+import kotlin.jvm.internal.Intrinsics;
+
+/* loaded from: classes12.dex */
+public class StrokeTextView extends DuxTextView {
+    public AppCompatTextView i;
+    public float j;
+    public int k;
+    public boolean l;
+
+    /* renamed from: m, reason: collision with root package name */
+    public boolean f14052m;
+
+    public AppCompatTextView getOutlineTextView() {
+        return this.i;
+    }
+
+    public final void init() {
+        TextPaint paint;
+        if (this.j > 0.0f) {
+            this.l = true;
+            AppCompatTextView outlineTextView = getOutlineTextView();
+            if (outlineTextView != null && (paint = outlineTextView.getPaint()) != null) {
+                paint.setStrokeWidth(this.j);
+                paint.setStyle(Paint.Style.STROKE);
+            }
+            AppCompatTextView outlineTextView2 = getOutlineTextView();
+            if (outlineTextView2 != null) {
+                outlineTextView2.setTextColor(this.k);
+            }
+            AppCompatTextView outlineTextView3 = getOutlineTextView();
+            if (outlineTextView3 != null) {
+                outlineTextView3.setGravity(getGravity());
+                return;
+            }
+            return;
+        }
+        this.l = false;
+    }
+
+    public void setOutlineTextView(AppCompatTextView appCompatTextView) {
+        this.i = appCompatTextView;
+    }
+
+    @Override // android.widget.TextView
+    public void setTypeface(Typeface typeface) {
+        super.setTypeface(typeface);
+        AppCompatTextView outlineTextView = getOutlineTextView();
+        if (outlineTextView != null) {
+            outlineTextView.setTypeface(typeface);
+        }
+    }
+
+    @Override // android.widget.TextView, android.view.View
+    public final void onDraw(Canvas canvas) {
+        AppCompatTextView outlineTextView;
+        Intrinsics.checkNotNullParameter(canvas, "canvas");
+        if (this.l && (outlineTextView = getOutlineTextView()) != null) {
+            outlineTextView.draw(canvas);
+        }
+        super.onDraw(canvas);
+    }
+
+    @Override // com.bytedance.dux.text.DuxTextView, android.widget.TextView
+    public void setTextSize(float f) {
+        super.setTextSize(f);
+        AppCompatTextView outlineTextView = getOutlineTextView();
+        if (outlineTextView != null) {
+            outlineTextView.setTextSize(f);
+        }
+        this.f14052m = true;
+    }
+
+    @Override // com.bytedance.dux.text.DuxTextView, androidx.appcompat.widget.AppCompatTextView, android.widget.TextView, android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        Boolean boolValueOf = Boolean.valueOf(super.onTouchEvent(motionEvent));
+        if (boolValueOf != null) {
+            boolean zBooleanValue = boolValueOf.booleanValue();
+            try {
+                if (ReplayContext.LJFF.LIZIZ && C0XNL.LIZLLL.LIZIZ()) {
+                    v2.LIZJ(zBooleanValue, motionEvent, this);
+                    return zBooleanValue;
+                }
+            } catch (Exception e) {
+                CatcherTrace.reportThrowable(e, "c.s.a.u.luckybird.pen1.co.v.mat.el.StrokeTextView", "com_ss_android_ugc_luckybird_pendant_core_view_material_element_StrokeTextView_com_bytedance_android_replay_business_touch_TouchEventLancet_onTouchEvent", "java/lang/Exception", ProfileManager.VERSION);
+            }
+            return zBooleanValue;
+        }
+        throw new NullPointerException("null cannot be cast to non-null type kotlin.Boolean");
+    }
+
+    @Override // android.view.View
+    public void setLayoutParams(ViewGroup.LayoutParams params) {
+        Intrinsics.checkNotNullParameter(params, "params");
+        if (Looper.getMainLooper() != Looper.myLooper() && (this instanceof ViewGroup)) {
+            synchronized (C818160VwR.g) {
+                super.setLayoutParams(params);
+            }
+        } else {
+            super.setLayoutParams(params);
+        }
+        AppCompatTextView outlineTextView = getOutlineTextView();
+        if (outlineTextView != null) {
+            GlobalProxyLancet.com_ss_android_ugc_aweme_lancet_ViewInflateLancet_setLayoutParams(outlineTextView, params);
+        }
+    }
+
+    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
+    public StrokeTextView(Context context, AttributeSet attributeSet) {
+        this(context, attributeSet, 0);
+        Intrinsics.checkNotNullParameter(context, "context");
+    }
+
+    @Override // androidx.appcompat.widget.AppCompatTextView, android.widget.TextView
+    public final void setTextSize(int i, float f) {
+        super.setTextSize(i, f);
+        AppCompatTextView outlineTextView = getOutlineTextView();
+        if (outlineTextView != null) {
+            outlineTextView.setTextSize(i, f);
+        }
+        this.f14052m = true;
+    }
+
+    @Override // androidx.appcompat.widget.AppCompatTextView, android.widget.TextView
+    public final void setTypeface(Typeface typeface, int i) {
+        super.setTypeface(typeface, i);
+        AppCompatTextView outlineTextView = getOutlineTextView();
+        if (outlineTextView != null) {
+            outlineTextView.setTypeface(typeface, i);
+        }
+    }
+
+    @Override // androidx.appcompat.widget.AppCompatTextView, android.widget.TextView, android.view.View
+    public final void onMeasure(int i, int i2) {
+        AppCompatTextView outlineTextView;
+        CharSequence text;
+        super.onMeasure(i, i2);
+        if (this.l) {
+            AppCompatTextView outlineTextView2 = getOutlineTextView();
+            if (outlineTextView2 != null) {
+                text = outlineTextView2.getText();
+            } else {
+                text = null;
+            }
+            if (!Intrinsics.areEqual(text, getText())) {
+                AppCompatTextView outlineTextView3 = getOutlineTextView();
+                if (outlineTextView3 != null) {
+                    outlineTextView3.setText(getText());
+                }
+                postInvalidate();
+                AppCompatTextView outlineTextView4 = getOutlineTextView();
+                if (outlineTextView4 != null) {
+                    outlineTextView4.measure(i, i2);
+                    return;
+                }
+                return;
+            }
+        }
+        if (!this.f14052m || (outlineTextView = getOutlineTextView()) == null) {
+            return;
+        }
+        outlineTextView.measure(i, i2);
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public StrokeTextView(Context context, AttributeSet attributeSet, int i) {
+        super(context, attributeSet, 0);
+        Intrinsics.checkNotNullParameter(context, "context");
+        setOutlineTextView(new AppCompatTextView(context, attributeSet, 0));
+        init();
+    }
+
+    @Override // android.widget.TextView, android.view.View
+    public final void setPadding(int i, int i2, int i3, int i4) {
+        super.setPadding(i, i2, i3, i4);
+        AppCompatTextView outlineTextView = getOutlineTextView();
+        if (outlineTextView != null) {
+            outlineTextView.setPadding(i, i2, i3, i4);
+        }
+    }
+
+    @Override // androidx.appcompat.widget.AppCompatTextView, android.widget.TextView, android.view.View
+    public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        AppCompatTextView outlineTextView;
+        super.onLayout(z, i, i2, i3, i4);
+        if (this.l && (outlineTextView = getOutlineTextView()) != null) {
+            outlineTextView.layout(i, i2, i3, i4);
+        }
+    }
+}

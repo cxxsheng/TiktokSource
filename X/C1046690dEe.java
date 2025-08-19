@@ -1,0 +1,75 @@
+package X;
+
+import androidx.fragment.app.FragmentActivity;
+import com.ss.android.ugc.aweme.comment.root.CommentRoot;
+import com.ss.android.ugc.aweme.feedliveshare.model.FeedLiveShareParams;
+
+/* renamed from: X.0dEe, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes18.dex */
+public final class C1046690dEe {
+    public String LIZ;
+    public String LIZIZ;
+    public String LIZJ;
+    public String LIZLLL;
+    public String LJ;
+    public String LJFF;
+    public int LJI;
+    public String LJII;
+    public int LJIIIIZZ;
+    public long LJIIIZ;
+    public String LJIIJ;
+    public String LJIIJJI;
+    public int LJIIL;
+    public String LJIILIIL;
+    public String LJIILJJIL;
+    public String LJIILL;
+    public String LJIILLIIL;
+    public Integer LJIIZILJ;
+    public FeedLiveShareParams LJIJ;
+    public String LJIJI;
+    public int LJIJJ;
+    public Integer LJIJJLI;
+    public String LJIL;
+    public int LJJ;
+    public boolean LJJI;
+    public int LJJIFFI;
+    public int LJJII;
+    public int LJJIII;
+    public int LJJIIJ;
+    public int LJJIIJZLJL;
+    public int LJJIIZ;
+    public int LJJIIZI;
+    public int LJJIJ;
+    public int LJJIJIIJI;
+    public String LJJIJIIJIL;
+    public String LJJIJIL;
+    public Integer LJJIJL;
+    public String LJJIJLIJ;
+    public String LJJIL;
+    public Long LJJIZ;
+    public String LJJJ;
+    public Integer LJJJI;
+    public String LJJJIL;
+    public Long LJJJJ;
+    public boolean LJJJJI;
+    public int LJJJJIZL;
+    public String LJJJJJ;
+    public boolean LJJJJJL;
+    public Integer LJJJJL;
+    public String LJJJJLI;
+    public String LJJJJLL;
+    public String LJJJJZ;
+    public String LJJJJZI;
+    public String LJJJLIIL;
+    public Integer LJJJLL;
+    public Integer LJJJLZIJ;
+    public String LJJJZ;
+    public Long LJJL;
+    public int LJJLI;
+    public String LJJLIIIIJ;
+    public boolean LJJLIIIJ;
+    public boolean LJJLIIIJILLIZJL;
+    public InterfaceC1051350dMA LJJLIIIJJI;
+    public CommentRoot<?> LJJLIIIJJIZ;
+    public FragmentActivity LJJLIIIJL;
+}

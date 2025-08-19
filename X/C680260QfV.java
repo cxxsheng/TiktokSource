@@ -1,0 +1,44 @@
+package X;
+
+import com.bytedance.objectcontainer.ObjectContainer;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.properties.ReadOnlyProperty;
+import kotlin.reflect.KProperty;
+
+/* renamed from: X.0QfV, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes9.dex */
+public final class C680260QfV implements ReadOnlyProperty<Object, C0RHL> {
+    public C0RHL a;
+    public final /* synthetic */ ObjectContainer b;
+
+    public C680260QfV(ObjectContainer objectContainer) {
+        this.b = objectContainer;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r0v11 */
+    /* JADX WARN: Type inference failed for: r0v12 */
+    /* JADX WARN: Type inference failed for: r0v7, types: [X.0RHL] */
+    @Override // kotlin.properties.ReadOnlyProperty
+    public final C0RHL getValue(Object thisRef, KProperty property) {
+        Intrinsics.checkNotNullParameter(thisRef, "thisRef");
+        Intrinsics.checkNotNullParameter(property, "property");
+        C0RHL c0rhl = this.a;
+        if (c0rhl == null) {
+            Object objLJII = this.b.LJII(null, InterfaceC419010GOi.class);
+            Intrinsics.checkNotNullExpressionValue(objLJII, "this.get(ALSInternalLazy…ApiComponent::class.java)");
+            InterfaceC383470Ety interfaceC383470EtyB41 = ((InterfaceC419010GOi) objLJII).B41(C0RHL.class);
+            ?? r0 = interfaceC383470EtyB41;
+            if (interfaceC383470EtyB41 == null) {
+                InterfaceC383470Ety interfaceC383470Ety = (InterfaceC383470Ety) this.b.LJIILIIL(null, C0RHL.class);
+                r0 = interfaceC383470Ety;
+                if (interfaceC383470Ety == null) {
+                    return null;
+                }
+            }
+            this.a = r0;
+            return r0;
+        }
+        return c0rhl;
+    }
+}

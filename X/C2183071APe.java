@@ -1,0 +1,41 @@
+package X;
+
+import android.animation.ValueAnimator;
+import android.graphics.Matrix;
+
+/* renamed from: X.1APe, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes42.dex */
+public class C2183071APe extends ValueAnimator implements ValueAnimator.AnimatorUpdateListener {
+    public final float[] a;
+    public final float[] b;
+    public final float[] c = new float[9];
+    public final /* synthetic */ C2183041APb d;
+
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        float fFloatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+        int i = 0;
+        do {
+            float[] fArr = this.c;
+            float f = this.a[i];
+            fArr[i] = f + ((this.b[i] - f) * fFloatValue);
+            i++;
+        } while (i < 9);
+        this.d.c.setValues(this.c);
+        this.d.LJ();
+        this.d.invalidate();
+    }
+
+    public C2183071APe(C2183041APb c2183041APb, Matrix matrix, Matrix matrix2) {
+        this.d = c2183041APb;
+        float[] fArr = new float[9];
+        this.a = fArr;
+        float[] fArr2 = new float[9];
+        this.b = fArr2;
+        setFloatValues(0.0f, 1.0f);
+        setDuration(200L);
+        addUpdateListener(this);
+        matrix.getValues(fArr);
+        matrix2.getValues(fArr2);
+    }
+}

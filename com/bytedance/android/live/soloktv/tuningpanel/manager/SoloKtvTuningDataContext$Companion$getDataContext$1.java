@@ -1,0 +1,19 @@
+package com.bytedance.android.live.soloktv.tuningpanel.manager;
+
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.internal.FunctionReferenceImpl;
+
+/* loaded from: classes8.dex */
+public /* synthetic */ class SoloKtvTuningDataContext$Companion$getDataContext$1 extends FunctionReferenceImpl implements Function0<SoloKtvTuningDataContext> {
+    public static final SoloKtvTuningDataContext$Companion$getDataContext$1 INSTANCE = new SoloKtvTuningDataContext$Companion$getDataContext$1();
+
+    public SoloKtvTuningDataContext$Companion$getDataContext$1() {
+        super(0, SoloKtvTuningDataContext.class, "<init>", "<init>()V", 0);
+    }
+
+    /* JADX WARN: Can't rename method to resolve collision */
+    @Override // kotlin.jvm.functions.Function0
+    public final SoloKtvTuningDataContext invoke() {
+        return new SoloKtvTuningDataContext();
+    }
+}

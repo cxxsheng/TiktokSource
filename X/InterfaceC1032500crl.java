@@ -1,0 +1,9 @@
+package X;
+
+/* renamed from: X.0crl, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes18.dex */
+public interface InterfaceC1032500crl {
+    void LIZIZ(String str);
+
+    void LIZJ(boolean z);
+}

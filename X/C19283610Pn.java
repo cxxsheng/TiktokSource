@@ -1,0 +1,8 @@
+package X;
+
+/* renamed from: X.10Pn, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes33.dex */
+public final class C19283610Pn {
+    public static boolean LIZ;
+    public static boolean LIZIZ;
+}

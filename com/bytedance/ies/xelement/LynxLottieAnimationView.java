@@ -1,0 +1,67 @@
+package com.bytedance.ies.xelement;
+
+import X.C0XNL;
+import android.content.Context;
+import android.view.MotionEvent;
+import com.airbnb.lottie.LottieAnimationView;
+import com.bytedance.android.replay.ReplayContext;
+import com.bytedance.common.profilesdk.ProfileManager;
+import com.bytedance.qss.common.catcher.CatcherTrace;
+import com.ss.android.ugc.aweme.lancet.ImageStopLossLanect;
+import defpackage.v2;
+import java.util.LinkedHashMap;
+
+/* loaded from: classes12.dex */
+public final class LynxLottieAnimationView extends LottieAnimationView {
+    public boolean a;
+    public boolean b;
+
+    public final boolean getMAutoPlay() {
+        return this.a;
+    }
+
+    @Override // com.airbnb.lottie.LottieAnimationView, android.widget.ImageView, android.view.View
+    public final void onAttachedToWindow() {
+        super.onAttachedToWindow();
+        if (this.a && this.b && !isAnimating()) {
+            playAnimation();
+        }
+    }
+
+    @Override // com.airbnb.lottie.LottieAnimationView, android.widget.ImageView, android.view.View
+    public final void onDetachedFromWindow() {
+        if (isAnimating()) {
+            this.b = true;
+        }
+        super.onDetachedFromWindow();
+        cancelAnimation();
+        ImageStopLossLanect.clearImage(this);
+    }
+
+    public final void setMAutoPlay(boolean z) {
+        this.a = z;
+    }
+
+    public LynxLottieAnimationView(Context context) {
+        new LinkedHashMap();
+        super(context);
+    }
+
+    @Override // com.airbnb.lottie.LottieAnimationView, androidx.appcompat.widget.AppCompatImageView, android.view.View
+    public final boolean onTouchEvent(MotionEvent motionEvent) {
+        Boolean boolValueOf = Boolean.valueOf(super.onTouchEvent(motionEvent));
+        if (boolValueOf != null) {
+            boolean zBooleanValue = boolValueOf.booleanValue();
+            try {
+                if (ReplayContext.LJFF.LIZIZ && C0XNL.LIZLLL.LIZIZ()) {
+                    v2.LIZJ(zBooleanValue, motionEvent, this);
+                    return zBooleanValue;
+                }
+            } catch (Exception e) {
+                CatcherTrace.reportThrowable(e, "c.b.ie.xe.LynxLottieAnimationView", "com_bytedance_ies_xelement_LynxLottieAnimationView_com_bytedance_android_replay_business_touch_TouchEventLancet_onTouchEvent", "java/lang/Exception", ProfileManager.VERSION);
+            }
+            return zBooleanValue;
+        }
+        throw new NullPointerException("null cannot be cast to non-null type kotlin.Boolean");
+    }
+}

@@ -1,0 +1,13 @@
+package com.ss.android.ugc.aweme.im.service.experiment;
+
+import com.bytedance.ies.abmock.settings.SettingsKey;
+import kotlin.Lazy;
+import kotlin.LazyKt__LazyJVMKt;
+import kotlin.jvm.internal.AFLambdaS338S0000000_40;
+
+@SettingsKey("im_audio_kit_rebuild_opt")
+/* loaded from: classes36.dex */
+public final class ABAudioKitRebuildSetting {
+    public static final Lazy LIZ = LazyKt__LazyJVMKt.lazy(AFLambdaS338S0000000_40.get$arr$(579));
+    public static final Lazy LIZIZ = LazyKt__LazyJVMKt.lazy(AFLambdaS338S0000000_40.get$arr$(578));
+}

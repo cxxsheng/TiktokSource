@@ -1,0 +1,6 @@
+package X;
+
+/* renamed from: X.0MvN, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes7.dex */
+public interface InterfaceC588180MvN {
+}

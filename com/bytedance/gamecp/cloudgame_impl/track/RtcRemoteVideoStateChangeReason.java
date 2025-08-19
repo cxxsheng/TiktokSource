@@ -1,0 +1,19 @@
+package com.bytedance.gamecp.cloudgame_impl.track;
+
+/* loaded from: classes31.dex */
+public enum RtcRemoteVideoStateChangeReason {
+    REMOTE_VIDEO_STATE_CHANGE_REASON_INTERNAL(0),
+    REMOTE_VIDEO_STATE_CHANGE_REASON_NETWORK_CONGESTION(1),
+    REMOTE_VIDEO_STATE_CHANGE_REASON_NETWORK_RECOVERY(2),
+    REMOTE_VIDEO_STATE_CHANGE_REASON_LOCAL_MUTED(3),
+    REMOTE_VIDEO_STATE_CHANGE_REASON_LOCAL_UNMUTED(4),
+    REMOTE_VIDEO_STATE_CHANGE_REASON_REMOTE_MUTED(5),
+    REMOTE_VIDEO_STATE_CHANGE_REASON_REMOTE_UNMUTED(6),
+    REMOTE_VIDEO_STATE_CHANGE_REASON_REMOTE_OFFLINE(7);
+
+    public int code;
+
+    RtcRemoteVideoStateChangeReason(int i) {
+        this.code = i;
+    }
+}

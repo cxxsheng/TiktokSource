@@ -1,0 +1,10 @@
+package com.ss.android.ugc.aweme.dialogdefine;
+
+/* loaded from: classes4.dex */
+public enum DialogTag {
+    DIALOG_REQUEST_FOLLOW_FOR_PRIVACY_ACCOUNT,
+    DIALOG_EDIT_REMARK_AFTER_FOLLOW,
+    DIALOG_EDIT_POSTSCRIPT_AFTER_FOLLOW,
+    DIALOG_REMIND_USER_COMPLETE_PROFILE_AFTER_FOLLOW,
+    DIALOG_UID_CONTACT_PERMISSION
+}

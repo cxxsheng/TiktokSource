@@ -1,0 +1,51 @@
+package com.ss.android.ugc.aweme.homepage.tetris.social.mainpagefragment;
+
+import X.AbstractC21647719h2;
+import X.C039G;
+import X.C0O4K;
+import X.C565630M0g;
+import Y.AObjectS141S0100000_1;
+import Y.AObjectS280S0000000_1;
+import android.os.Bundle;
+import androidx.fragment.app.FragmentActivity;
+import androidx.lifecycle.ViewModel;
+import com.ss.android.ugc.aweme.tetris.BaseComponent;
+import com.ss.android.ugc.aweme.tetris.State;
+import java.util.ArrayList;
+import java.util.Collection;
+
+/* loaded from: classes12.dex */
+public final class MPFLauncherPageStateComponent extends BaseComponent<ViewModel> {
+    public static final /* synthetic */ Collection b;
+    public String a = "";
+
+    static {
+        ArrayList arrayList = new ArrayList(1);
+        b = arrayList;
+        arrayList.add(new C0O4K(101, 0, State.ON_CREATE, false, "onCreate"));
+    }
+
+    @Override // com.ss.android.ugc.aweme.tetris.BaseComponent, X.C0O4J
+    public final Collection<C0O4K<State>> getComponentMessages() {
+        return b;
+    }
+
+    @Override // com.ss.android.ugc.aweme.tetris.BaseComponent, X.C0O4J
+    public final String key() {
+        return "MPFLauncherPageStateComponent";
+    }
+
+    @Override // com.ss.android.ugc.aweme.tetris.BaseComponent
+    public final void run(int i, State state, Bundle bundle, C039G c039g, boolean z) {
+        super.run(i, state, bundle, c039g, z);
+        if (i == 101) {
+            C565630M0g c565630M0g = AbstractC21647719h2.w;
+            FragmentActivity activity = getActivity();
+            c565630M0g.getClass();
+            AbstractC21647719h2 abstractC21647719h2LIZ = C565630M0g.LIZ(activity);
+            abstractC21647719h2LIZ.rl1(getActivity(), new AObjectS280S0000000_1(3));
+            abstractC21647719h2LIZ.Al1(getActivity(), new AObjectS280S0000000_1(4));
+            abstractC21647719h2LIZ.ql1(getActivity(), new AObjectS141S0100000_1(this, 47));
+        }
+    }
+}

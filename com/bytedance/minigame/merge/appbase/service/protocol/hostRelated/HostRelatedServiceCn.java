@@ -1,0 +1,16 @@
+package com.bytedance.minigame.merge.appbase.service.protocol.hostRelated;
+
+import com.bytedance.bdp.appbase.context.BdpAppContext;
+import com.bytedance.bdp.appbase.context.service.ContextService;
+import kotlin.jvm.internal.Intrinsics;
+
+/* loaded from: classes4.dex */
+public abstract class HostRelatedServiceCn extends ContextService<BdpAppContext> {
+    public abstract long getUseDuration();
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public HostRelatedServiceCn(BdpAppContext context) {
+        super(context);
+        Intrinsics.checkNotNullParameter(context, "context");
+    }
+}

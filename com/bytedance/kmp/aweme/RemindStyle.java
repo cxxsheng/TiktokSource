@@ -1,0 +1,54 @@
+package com.bytedance.kmp.aweme;
+
+import X.C0E83;
+import X.C364590EBa;
+import com.ss.android.ugc.aweme.base.model.UrlModel;
+import kotlin.jvm.internal.Reflection;
+import kotlinx.serialization.ContextualSerializer;
+import kotlinx.serialization.KSerializer;
+import kotlinx.serialization.Serializable;
+import kotlinx.serialization.builtins.BuiltinSerializersKt;
+import kotlinx.serialization.internal.PluginExceptionsKt;
+
+@Serializable
+/* loaded from: classes54.dex */
+public final class RemindStyle {
+    public static final Companion Companion = new Companion();
+    public static final KSerializer<Object>[] LIZLLL = {null, null, new ContextualSerializer(Reflection.getOrCreateKotlinClass(UrlModel.class), BuiltinSerializersKt.getNullable(C0E83.LIZLLL), new KSerializer[0])};
+    public final String LIZ;
+    public final String LIZIZ;
+    public final UrlModel LIZJ;
+
+    public static final class Companion {
+        public final KSerializer<RemindStyle> serializer() {
+            return C364590EBa.LIZ;
+        }
+    }
+
+    public RemindStyle() {
+        this.LIZ = null;
+        this.LIZIZ = null;
+        this.LIZJ = null;
+    }
+
+    public RemindStyle(int i, UrlModel urlModel, String str, String str2) {
+        if (0 != 0) {
+            PluginExceptionsKt.throwMissingFieldException(i, 0, C364590EBa.LIZIZ);
+        }
+        if ((i & 1) == 0) {
+            this.LIZ = null;
+        } else {
+            this.LIZ = str;
+        }
+        if ((i & 2) == 0) {
+            this.LIZIZ = null;
+        } else {
+            this.LIZIZ = str2;
+        }
+        if ((i & 4) == 0) {
+            this.LIZJ = null;
+        } else {
+            this.LIZJ = urlModel;
+        }
+    }
+}

@@ -1,0 +1,196 @@
+package X;
+
+import android.os.Parcelable;
+import android.view.Surface;
+import com.ss.texturerender.VideoSurface;
+import com.ss.ttvideoengine.Resolution;
+import com.ss.ttvideoengine.TTVideoEngine;
+import com.ss.ttvideoengine.VideoEngineCallback;
+import com.ss.ttvideoengine.utils.Error;
+import java.util.Map;
+
+/* renamed from: X.0QZt, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes9.dex */
+public final class C676780QZt extends C20049813Qf {
+    @Override // X.C20049813Qf, X.InterfaceC20067413Wz
+    public final void LJIILIIL() {
+        C13XJ player = this.b.getPlayer();
+        if (player == null) {
+            return;
+        }
+        player.LIZ(new VideoEngineCallback() { // from class: X.0QZs
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ String getEncryptedLocalTime() {
+                return VideoEngineCallback.CC.$default$getEncryptedLocalTime(this);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onABRPredictBitrate(int i, int i2) {
+                VideoEngineCallback.CC.$default$onABRPredictBitrate(this, i, i2);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onAVBadInterlaced(Map map) {
+                VideoEngineCallback.CC.$default$onAVBadInterlaced(this, map);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onBufferEnd(int i) {
+                VideoEngineCallback.CC.$default$onBufferEnd(this, i);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onBufferStart(int i, int i2, int i3) {
+                VideoEngineCallback.CC.$default$onBufferStart(this, i, i2, i3);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onBufferingUpdate(TTVideoEngine tTVideoEngine, int i) {
+                VideoEngineCallback.CC.$default$onBufferingUpdate(this, tTVideoEngine, i);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onCompletion(TTVideoEngine tTVideoEngine) {
+                VideoEngineCallback.CC.$default$onCompletion(this, tTVideoEngine);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onCurrentPlaybackTimeUpdate(TTVideoEngine tTVideoEngine, int i) {
+                VideoEngineCallback.CC.$default$onCurrentPlaybackTimeUpdate(this, tTVideoEngine, i);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onError(Error error) {
+                VideoEngineCallback.CC.$default$onError(this, error);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onFirstAVSyncFrame(TTVideoEngine tTVideoEngine) {
+                VideoEngineCallback.CC.$default$onFirstAVSyncFrame(this, tTVideoEngine);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onFirstFrameAfterSurfaceChanged(TTVideoEngine tTVideoEngine) {
+                VideoEngineCallback.CC.$default$onFirstFrameAfterSurfaceChanged(this, tTVideoEngine);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onFrameAboutToBeRendered(TTVideoEngine tTVideoEngine, int i, long j, long j2, Map map) {
+                VideoEngineCallback.CC.$default$onFrameAboutToBeRendered(this, tTVideoEngine, i, j, j2, map);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onFrameDraw(int i, Map map) {
+                VideoEngineCallback.CC.$default$onFrameDraw(this, i, map);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onInfoIdChanged(int i) {
+                VideoEngineCallback.CC.$default$onInfoIdChanged(this, i);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onLoadStateChanged(TTVideoEngine tTVideoEngine, int i) {
+                VideoEngineCallback.CC.$default$onLoadStateChanged(this, tTVideoEngine, i);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onPlaybackStateChanged(TTVideoEngine tTVideoEngine, int i) {
+                VideoEngineCallback.CC.$default$onPlaybackStateChanged(this, tTVideoEngine, i);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onPrepare(TTVideoEngine tTVideoEngine) {
+                VideoEngineCallback.CC.$default$onPrepare(this, tTVideoEngine);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onPrepared(TTVideoEngine tTVideoEngine) {
+                VideoEngineCallback.CC.$default$onPrepared(this, tTVideoEngine);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onReadyForDisplay(TTVideoEngine tTVideoEngine) {
+                VideoEngineCallback.CC.$default$onReadyForDisplay(this, tTVideoEngine);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onSARChanged(int i, int i2) {
+                VideoEngineCallback.CC.$default$onSARChanged(this, i, i2);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ int onSetSurface(TTVideoEngine tTVideoEngine, VideoSurface videoSurface, Surface surface) {
+                return VideoEngineCallback.CC.$default$onSetSurface(this, tTVideoEngine, videoSurface, surface);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onStreamChanged(TTVideoEngine tTVideoEngine, int i) {
+                VideoEngineCallback.CC.$default$onStreamChanged(this, tTVideoEngine, i);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onVideoEngineAutoReleased(TTVideoEngine tTVideoEngine, int i) {
+                VideoEngineCallback.CC.$default$onVideoEngineAutoReleased(this, tTVideoEngine, i);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onVideoSecondFrame(TTVideoEngine tTVideoEngine) {
+                VideoEngineCallback.CC.$default$onVideoSecondFrame(this, tTVideoEngine);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onVideoSizeChanged(TTVideoEngine tTVideoEngine, int i, int i2) {
+                VideoEngineCallback.CC.$default$onVideoSizeChanged(this, tTVideoEngine, i, i2);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onVideoStatusException(int i) {
+                VideoEngineCallback.CC.$default$onVideoStatusException(this, i);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onVideoStreamBitrateChanged(Resolution resolution, int i) {
+                VideoEngineCallback.CC.$default$onVideoStreamBitrateChanged(this, resolution, i);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final /* synthetic */ void onVideoURLRouteFailed(Error error, String str) {
+                VideoEngineCallback.CC.$default$onVideoURLRouteFailed(this, error, str);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final void onRefreshSurface(TTVideoEngine tTVideoEngine) {
+                this.a.LJFF("onRefreshSurface", false);
+            }
+
+            @Override // com.ss.ttvideoengine.VideoEngineCallback
+            public final void onRenderStart(TTVideoEngine tTVideoEngine) {
+                C676780QZt c676780QZt = this.a;
+                C13XJ player2 = c676780QZt.b.getPlayer();
+                if (player2 != null) {
+                    if (player2.getIntOption(43) == 2) {
+                        c676780QZt.LJFF("Render-Hardware", true);
+                    } else {
+                        c676780QZt.LJFF("Render-Software", false);
+                    }
+                }
+            }
+        });
+    }
+
+    public C676780QZt(InterfaceC20049613Qd interfaceC20049613Qd) {
+        super(interfaceC20049613Qd);
+    }
+
+    public final void LJFF(String str, boolean z) {
+        C13XJ player = this.b.getPlayer();
+        if (player == null) {
+            return;
+        }
+        Parcelable surface = player.getSurface();
+        if (surface instanceof InterfaceC20067813Xd) {
+            ((InterfaceC20067813Xd) surface).LJIILIIL(str, z);
+        }
+    }
+}

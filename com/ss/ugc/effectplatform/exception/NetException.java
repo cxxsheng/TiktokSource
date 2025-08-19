@@ -1,0 +1,19 @@
+package com.ss.ugc.effectplatform.exception;
+
+/* loaded from: classes47.dex */
+public class NetException extends Exception {
+    public int status_code;
+
+    public final int getStatus_code() {
+        return this.status_code;
+    }
+
+    public final void setStatus_code(int i) {
+        this.status_code = i;
+    }
+
+    public NetException(int i, String str) {
+        super(str);
+        this.status_code = i;
+    }
+}

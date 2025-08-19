@@ -1,0 +1,7 @@
+package X;
+
+/* renamed from: X.18y1, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes40.dex */
+public interface InterfaceC21498218y1 {
+    void LIZ();
+}

@@ -1,0 +1,61 @@
+package com.ss.android.ugc.aweme.feed.danmaku.ultra.async;
+
+import android.view.Surface;
+import android.view.SurfaceHolder;
+import com.bytedance.skity.adapter.SurfaceCanvasAdapter;
+import kotlin.ResultKt;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsKt;
+import kotlin.coroutines.jvm.internal.BaseContinuationImpl;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function2;
+import kotlin.jvm.internal.Intrinsics;
+import kotlinx.coroutines.CoroutineScope;
+
+@DebugMetadata(c = "com.ss.android.ugc.aweme.feed.danmaku.ultra.async.DanmakuSurfaceViewRenderAdapter$surfaceChanged$$inlined$runOnDriverThread$1", f = "DanmakuSurfaceViewRenderAdapter.kt", i = {}, l = {}, m = "invokeSuspend", n = {}, s = {})
+/* loaded from: classes14.dex */
+public final class DanmakuSurfaceViewRenderAdapter$surfaceChanged$$inlined$runOnDriverThread$1 extends SuspendLambda implements Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+    public final /* synthetic */ int $height$inlined;
+    public final /* synthetic */ SurfaceHolder $holder$inlined;
+    public final /* synthetic */ int $width$inlined;
+    public int label;
+    public final /* synthetic */ DanmakuSurfaceViewRenderAdapter this$0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public DanmakuSurfaceViewRenderAdapter$surfaceChanged$$inlined$runOnDriverThread$1(Continuation continuation, DanmakuSurfaceViewRenderAdapter danmakuSurfaceViewRenderAdapter, SurfaceHolder surfaceHolder, int i, int i2) {
+        super(2, continuation);
+        this.this$0 = danmakuSurfaceViewRenderAdapter;
+        this.$holder$inlined = surfaceHolder;
+        this.$width$inlined = i;
+        this.$height$inlined = i2;
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+        return new DanmakuSurfaceViewRenderAdapter$surfaceChanged$$inlined$runOnDriverThread$1(continuation, this.this$0, this.$holder$inlined, this.$width$inlined, this.$height$inlined);
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(CoroutineScope coroutineScope, Continuation<? super Unit> continuation) {
+        return ((BaseContinuationImpl) create(coroutineScope, continuation)).invokeSuspend(Unit.INSTANCE);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        SurfaceCanvasAdapter surfaceCanvasAdapter;
+        IntrinsicsKt__IntrinsicsKt.getCOROUTINE_SUSPENDED();
+        if (this.label == 0) {
+            ResultKt.throwOnFailure(obj);
+            this.this$0.LIZ();
+            if (this.this$0.b && this.$holder$inlined.getSurface().isValid() && (surfaceCanvasAdapter = this.this$0.e) != null) {
+                Surface surface = this.$holder$inlined.getSurface();
+                Intrinsics.checkNotNullExpressionValue(surface, "getSurface(...)");
+                surfaceCanvasAdapter.onSurfaceChanged(surface, this.$width$inlined, this.$height$inlined);
+            }
+            return Unit.INSTANCE;
+        }
+        throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+    }
+}

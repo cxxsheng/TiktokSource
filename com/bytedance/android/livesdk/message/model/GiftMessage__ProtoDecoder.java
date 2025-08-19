@@ -1,0 +1,178 @@
+package com.bytedance.android.livesdk.message.model;
+
+import X.AnonymousClass1823;
+import X.C0A2Z;
+import X.C1607280rop;
+import X.C21247617yh;
+import X.C21247817yj;
+import X.C21247917yk;
+import X.C260330A2a;
+import X.C260360A2d;
+import X.C260390A2g;
+import X.InterfaceC21248117ym;
+import X.InterfaceC21252217zR;
+import com.bytedance.android.tools.pbadapter.runtime.IProtoDecoder;
+import com.bytedance.android.tools.pbadapter.runtime.ProtoReader;
+import com.bytedance.tools.kcp.modelx.runtime.FlexDataNode;
+import java.util.ArrayList;
+import kotlin.jvm.internal.AFLambdaS301S0000000_5;
+import kotlin.jvm.internal.AFLambdaS330S0000000_32;
+import kotlin.jvm.internal.AFLambdaS350S0000000_52;
+import kotlin.jvm.internal.Intrinsics;
+
+/* loaded from: classes39.dex */
+public final class GiftMessage__ProtoDecoder implements IProtoDecoder<GiftMessage> {
+    public static final AnonymousClass1823 Companion;
+    public static final InterfaceC21248117ym<GiftMessage> META;
+    public static final InterfaceC21252217zR meta_anchor_gift;
+    public static final InterfaceC21252217zR meta_asset_effect_mix_info;
+    public static final InterfaceC21252217zR meta_banned_display_effects;
+    public static final InterfaceC21252217zR meta_client_gift_source;
+    public static final InterfaceC21252217zR meta_combo_count;
+    public static final InterfaceC21252217zR meta_common;
+    public static final InterfaceC21252217zR meta_display_for_self;
+    public static final InterfaceC21252217zR meta_diy_item_info;
+    public static final InterfaceC21252217zR meta_effect_display_ts;
+    public static final InterfaceC21252217zR meta_extra_effect;
+    public static final InterfaceC21252217zR meta_fan_ticket_count;
+    public static final InterfaceC21252217zR meta_force_display_effects;
+    public static final InterfaceC21252217zR meta_gift;
+    public static final InterfaceC21252217zR meta_gift_id;
+    public static final InterfaceC21252217zR meta_group_count;
+    public static final InterfaceC21252217zR meta_group_id;
+    public static final InterfaceC21252217zR meta_interact_gift_info;
+    public static final InterfaceC21252217zR meta_log_id;
+    public static final InterfaceC21252217zR meta_min_asset_set;
+    public static final InterfaceC21252217zR meta_multi_send_effect_level;
+    public static final InterfaceC21252217zR meta_priority;
+    public static final InterfaceC21252217zR meta_public_area_common;
+    public static final InterfaceC21252217zR meta_repeat_count;
+    public static final InterfaceC21252217zR meta_repeat_end;
+    public static final InterfaceC21252217zR meta_room_fan_ticket_count;
+    public static final InterfaceC21252217zR meta_room_hot_info;
+    public static final InterfaceC21252217zR meta_send_time;
+    public static final InterfaceC21252217zR meta_send_together;
+    public static final InterfaceC21252217zR meta_series_gift_data;
+    public static final InterfaceC21252217zR meta_text_effect;
+    public static final InterfaceC21252217zR meta_to_openids;
+    public static final InterfaceC21252217zR meta_to_user;
+    public static final InterfaceC21252217zR meta_to_user_ids;
+    public static final InterfaceC21252217zR meta_total_count;
+    public static final InterfaceC21252217zR meta_trace_id;
+    public static final InterfaceC21252217zR meta_tray_display_text;
+    public static final InterfaceC21252217zR meta_tray_info;
+    public static final InterfaceC21252217zR meta_use_room_message;
+    public static final InterfaceC21252217zR meta_user;
+    public final long __Kcp__timeStamp = 1754540366239L;
+
+    static {
+        AnonymousClass1823 anonymousClass1823 = new AnonymousClass1823();
+        Companion = anonymousClass1823;
+        C0A2Z c0a2z = C0A2Z.LIZJ;
+        C21247917yk c21247917yk = new C21247917yk("gift_id", 2, c0a2z, null);
+        meta_gift_id = c21247917yk;
+        C21247917yk c21247917yk2 = new C21247917yk("repeat_count", 5, c0a2z, null);
+        meta_repeat_count = c21247917yk2;
+        C21247917yk c21247917yk3 = new C21247917yk("fan_ticket_count", 3, c0a2z, null);
+        meta_fan_ticket_count = c21247917yk3;
+        C21247917yk c21247917yk4 = new C21247917yk("room_fan_ticket_count", 13, c0a2z, null);
+        meta_room_fan_ticket_count = c21247917yk4;
+        C260330A2a c260330A2a = C260330A2a.LIZJ;
+        C21247917yk c21247917yk5 = new C21247917yk("repeat_end", 9, c260330A2a, null);
+        meta_repeat_end = c21247917yk5;
+        C21247917yk c21247917yk6 = new C21247917yk("combo_count", 6, c0a2z, null);
+        meta_combo_count = c21247917yk6;
+        C21247917yk c21247917yk7 = new C21247917yk("group_count", 4, c0a2z, null);
+        meta_group_count = c21247917yk7;
+        C21247917yk c21247917yk8 = new C21247917yk("group_id", 11, c0a2z, null);
+        meta_group_id = c21247917yk8;
+        C21247917yk c21247917yk9 = new C21247917yk("text_effect", 10, new C21247617yh("webcast.im.GiftMessage.TextEffect"), AFLambdaS301S0000000_5.get$arr$(1516));
+        meta_text_effect = c21247917yk9;
+        C21247917yk c21247917yk10 = new C21247917yk("public_area_common", 18, new C21247617yh("webcast.im.PublicAreaCommon"), AFLambdaS301S0000000_5.get$arr$(1514));
+        meta_public_area_common = c21247917yk10;
+        C21247917yk c21247917yk11 = new C21247917yk("priority", 14, new C21247617yh("webcast.data.GiftIMPriority"), AFLambdaS301S0000000_5.get$arr$(1513));
+        meta_priority = c21247917yk11;
+        C21247917yk c21247917yk12 = new C21247917yk("gift", 15, new C21247617yh("webcast.data.GiftStruct"), AFLambdaS301S0000000_5.get$arr$(1512));
+        meta_gift = c21247917yk12;
+        C21247917yk c21247917yk13 = new C21247917yk("tray_display_text", 19, new C21247617yh("webcast.data.Text"), AFLambdaS350S0000000_52.get$arr$(149));
+        meta_tray_display_text = c21247917yk13;
+        C21247917yk c21247917yk14 = new C21247917yk("banned_display_effects", 20, c0a2z, null);
+        meta_banned_display_effects = c21247917yk14;
+        C21247917yk c21247917yk15 = new C21247917yk("asset_effect_mix_info", 24, new C21247617yh("webcast.data.AssetEffectMixInfo"), AFLambdaS330S0000000_32.get$arr$(408));
+        meta_asset_effect_mix_info = c21247917yk15;
+        C21247917yk c21247917yk16 = new C21247917yk("tray_info", 21, new C21247617yh("webcast.data.GiftTrayInfo"), AFLambdaS301S0000000_5.get$arr$(1517));
+        meta_tray_info = c21247917yk16;
+        C260360A2d c260360A2d = C260360A2d.LIZJ;
+        C21247917yk c21247917yk17 = new C21247917yk("display_for_self", 25, c260360A2d, null);
+        meta_display_for_self = c21247917yk17;
+        C260390A2g c260390A2g = C260390A2g.LIZJ;
+        C21247917yk c21247917yk18 = new C21247917yk("interact_gift_info", 26, c260390A2g, null);
+        meta_interact_gift_info = c21247917yk18;
+        C21247917yk c21247917yk19 = new C21247917yk("diy_item_info", 27, c260390A2g, null);
+        meta_diy_item_info = c21247917yk19;
+        C21247917yk c21247917yk20 = new C21247917yk("total_count", 29, c0a2z, null);
+        meta_total_count = c21247917yk20;
+        C21247917yk c21247917yk21 = new C21247917yk("min_asset_set", 28, new C1607280rop(c0a2z), null);
+        meta_min_asset_set = c21247917yk21;
+        C21247917yk c21247917yk22 = new C21247917yk("trace_id", 35, c260390A2g, null);
+        meta_trace_id = c21247917yk22;
+        C21247917yk c21247917yk23 = new C21247917yk("client_gift_source", 30, c260330A2a, null);
+        meta_client_gift_source = c21247917yk23;
+        C21247917yk c21247917yk24 = new C21247917yk("anchor_gift", 31, new C21247617yh("webcast.data.AnchorGiftData"), AFLambdaS301S0000000_5.get$arr$(1511));
+        meta_anchor_gift = c21247917yk24;
+        C21247917yk c21247917yk25 = new C21247917yk("to_openids", 5000, new C1607280rop(c260390A2g), null);
+        meta_to_openids = c21247917yk25;
+        C21247917yk c21247917yk26 = new C21247917yk("to_user_ids", 32, new C1607280rop(c0a2z), null);
+        meta_to_user_ids = c21247917yk26;
+        C21247917yk c21247917yk27 = new C21247917yk("send_time", 33, c0a2z, null);
+        meta_send_time = c21247917yk27;
+        C21247917yk c21247917yk28 = new C21247917yk("force_display_effects", 34, c0a2z, null);
+        meta_force_display_effects = c21247917yk28;
+        C21247917yk c21247917yk29 = new C21247917yk("effect_display_ts", 36, c0a2z, null);
+        meta_effect_display_ts = c21247917yk29;
+        C21247917yk c21247917yk30 = new C21247917yk("send_together", 37, new C21247617yh("webcast.data.SendTogether"), AFLambdaS330S0000000_32.get$arr$(411));
+        meta_send_together = c21247917yk30;
+        C21247917yk c21247917yk31 = new C21247917yk("extra_effect", 38, new C21247617yh("webcast.data.ExtraEffect"), AFLambdaS330S0000000_32.get$arr$(410));
+        meta_extra_effect = c21247917yk31;
+        C21247917yk c21247917yk32 = new C21247917yk("room_hot_info", 39, new C21247617yh("webcast.im.RoomHotInfo"), AFLambdaS301S0000000_5.get$arr$(1515));
+        meta_room_hot_info = c21247917yk32;
+        C21247917yk c21247917yk33 = new C21247917yk("multi_send_effect_level", 41, c260330A2a, null);
+        meta_multi_send_effect_level = c21247917yk33;
+        C21247917yk c21247917yk34 = new C21247917yk("use_room_message", 43, c260360A2d, null);
+        meta_use_room_message = c21247917yk34;
+        C21247917yk c21247917yk35 = new C21247917yk("series_gift_data", 42, new C1607280rop(new C21247617yh("webcast.data.SeriesPlayGift")), AFLambdaS330S0000000_32.get$arr$(412));
+        meta_series_gift_data = c21247917yk35;
+        C21247917yk c21247917yk36 = new C21247917yk("log_id", 16, c260390A2g, null);
+        meta_log_id = c21247917yk36;
+        C21247917yk c21247917yk37 = new C21247917yk("user", 7, new C21247617yh("webcast.data.User"), AFLambdaS350S0000000_52.get$arr$(150));
+        meta_user = c21247917yk37;
+        C21247917yk c21247917yk38 = new C21247917yk("to_user", 8, new C21247617yh("webcast.data.User"), AFLambdaS350S0000000_52.get$arr$(148));
+        meta_to_user = c21247917yk38;
+        C21247917yk c21247917yk39 = new C21247917yk("common", 1, new C21247617yh("webcast.im.Common"), AFLambdaS330S0000000_32.get$arr$(409));
+        meta_common = c21247917yk39;
+        InterfaceC21252217zR[] interfaceC21252217zRArr = {c21247917yk12, c21247917yk7, c21247917yk28, c21247917yk33, c21247917yk26, c21247917yk2, c21247917yk34, c21247917yk10, c21247917yk25, c21247917yk31, c21247917yk4, c21247917yk24, c21247917yk39, c21247917yk5, c21247917yk23, c21247917yk32, c21247917yk29, c21247917yk3, c21247917yk30, c21247917yk36, c21247917yk38, c21247917yk15, c21247917yk22, c21247917yk20, c21247917yk, c21247917yk6, c21247917yk11, c21247917yk18, c21247917yk9, c21247917yk19, c21247917yk21, c21247917yk27, c21247917yk8, c21247917yk13, c21247917yk17, c21247917yk35, c21247917yk16, c21247917yk37, c21247917yk14};
+        GiftMessage__ProtoDecoder$Companion$META$1 giftMessage__ProtoDecoder$Companion$META$1 = new GiftMessage__ProtoDecoder$Companion$META$1(anonymousClass1823);
+        C21247617yh c21247617yh = new C21247617yh("webcast.im.GiftMessage");
+        ArrayList arrayList = new ArrayList();
+        ArrayList arrayList2 = new ArrayList();
+        int i = 0;
+        do {
+            InterfaceC21252217zR interfaceC21252217zR = interfaceC21252217zRArr[i];
+            if (interfaceC21252217zR instanceof C21247917yk) {
+                arrayList2.add(interfaceC21252217zR);
+            }
+            i++;
+        } while (i < 39);
+        META = new C21247817yj(GiftMessage.class, c21247617yh, arrayList, arrayList2, giftMessage__ProtoDecoder$Companion$META$1);
+    }
+
+    /* JADX WARN: Can't rename method to resolve collision */
+    @Override // com.bytedance.android.tools.pbadapter.runtime.IProtoDecoder
+    public GiftMessage decode(ProtoReader reader) {
+        Companion.getClass();
+        Intrinsics.checkNotNullParameter(reader, "reader");
+        FlexDataNode flexDataNode = new FlexDataNode();
+        flexDataNode.initWith(reader, META);
+        return AnonymousClass1823.LIZ(flexDataNode);
+    }
+}
